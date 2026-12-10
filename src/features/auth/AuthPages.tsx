@@ -42,12 +42,6 @@ export function WelcomeGatePage() {
             <PWAInstallButton />
             <AudioControlPopover />
             <LanguageSwitcher variant="dark" size="compact" />
-            <Link
-              to="/login"
-              className="inline-flex items-center min-h-[44px] px-3 sm:px-3.5 rounded-md border border-[#C7A96B]/50 text-xs font-medium text-[#E4C88B] hover:bg-[#192742] transition-colors whitespace-nowrap"
-            >
-              {t('nav.signIn')}
-            </Link>
           </div>
         </div>
       </header>

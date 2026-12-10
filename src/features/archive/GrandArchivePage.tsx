@@ -118,7 +118,7 @@ export function GrandArchivePage() {
         aria-label={t('archive.roomAria')}
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
-        className="relative flex-1 min-h-[calc(100dvh-4rem)] overflow-x-clip flex flex-col justify-between pb-6"
+        className="relative flex-1 min-h-[calc(100dvh-4rem)] overflow-x-clip flex flex-col justify-start pb-8"
       >
         {/* DEPTH LAYER 1 — BACKGROUND: Moonlit Hall & Vignette */}
         <div
@@ -420,7 +420,7 @@ export function GrandArchivePage() {
 
         {/* TABLET & DESKTOP 2.5D ARCHIVE ROOM (md+) */}
         <div
-          className="hidden md:flex relative z-10 max-w-[1360px] w-full mx-auto px-6 pt-2 flex-1 flex-col justify-between gap-6 transition-transform duration-300 ease-out"
+          className="hidden md:flex relative z-10 max-w-[1360px] w-full mx-auto px-6 pt-2 flex-col gap-6 lg:gap-7 transition-transform duration-300 ease-out"
           style={{
             perspective: '1200px',
             transform: canHoverParallax
@@ -474,7 +474,7 @@ export function GrandArchivePage() {
                             />
                             <div
                               aria-hidden="true"
-                              className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#080E1A]/95 via-[#080E1A]/75 to-transparent p-2.5 pt-8"
+                              className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#080E1A]/90 via-[#080E1A]/55 to-transparent px-2.5 pb-2 pt-6"
                             >
                               <p className="text-[10px] uppercase tracking-[0.16em] text-[#E4C88B]">
                                 {book.volumeLabel.split('·')[0].trim()}
