@@ -1,0 +1,340 @@
+# **THE MARGIN — Blueprint 01: Product Foundation**
+
+Project 2 · Web App Project · Translating Course
+
+Kita tetapkan fondasi The Margin sebagai **hybrid learning platform** yang menggabungkan perpustakaan materi interaktif, pembelajaran terstruktur, dan writing lab. Arahnya elegan dan immersive dengan atmosfer library, tetapi tetap praktis untuk digunakan belajar.
+
+Prinsip utamanya: **library menjadi identitas pengalaman, sedangkan peningkatan kemampuan academic writing menjadi tujuan produknya.**
+
+## **1. Product overview**
+
+# **The Margin**
+
+Working brand name
+
+*Make Your Ideas Flow.*
+
+PRODUCT TYPE
+
+**Hybrid learning platform**
+
+CORE SUBJECT
+
+**Linking & Transition Words**
+
+PRIMARY AUDIENCE
+
+Pembelajar academic writing
+
+PLATFORM
+
+Static web app
+
+**Deskripsi produk**
+
+The Margin adalah platform belajar berbasis web yang membantu pembelajar memahami dan menerapkan linking dan transition words untuk membangun tulisan akademik yang lebih jelas, terstruktur, dan koheren. Platform ini menggabungkan eksplorasi materi, pembelajaran bertahap, latihan interaktif, dan penerapan dalam konteks tulisan.
+
+Nama *The Margin* terinspirasi dari margin halaman buku—ruang yang diasosiasikan dengan membaca, membuat catatan, dan mengembangkan ide. Hubungan ini merupakan konsep branding, bukan klaim bahwa istilah *margin* secara linguistik berarti linking words.
+
+## **2. Problem statement**
+
+### **Masalah yang ingin diselesaikan**
+
+Linking dan transition words membantu menunjukkan hubungan antargagasan dalam tulisan. Namun, pembelajar tidak cukup hanya menghafal daftar kata. Mereka juga perlu memahami fungsi, konteks, dan hubungan logis yang ingin disampaikan.
+
+Beberapa masalah yang ingin ditangani The Margin:
+
+- **Memahami fungsi:** pembelajar kesulitan membedakan fungsi connector, misalnya penambahan, kontras, sebab-akibat, dan kesimpulan.
+- **Memilih kata yang tepat:** pembelajar mengetahui arti suatu kata, tetapi belum tentu tahu kapan kata tersebut sesuai digunakan.
+- **Menerapkan pada tulisan:** pembelajar membutuhkan latihan yang menghubungkan pemahaman materi dengan penyusunan kalimat dan paragraf.
+- **Belajar secara terarah:** materi, contoh, dan latihan perlu disusun dalam alur yang mudah diikuti.
+- **Mengetahui perkembangan:** pembelajar membutuhkan umpan balik agar bisa mengenali kesalahan dan mengetahui materi yang perlu dipelajari kembali.
+
+Problem statement utama
+
+Pembelajar yang ingin meningkatkan kualitas tulisan akademik membutuhkan cara belajar linking dan transition words yang terstruktur, kontekstual, dan praktis agar dapat menghubungkan gagasan secara tepat, bukan sekadar menghafal kata penghubung.
+
+Ini merupakan hipotesis awal produk yang nantinya bisa divalidasi lewat observasi atau pengujian pengguna.
+
+## **3. Product vision**
+
+> To help learners become more confident academic writers by making linking words easier to understand, practice, and apply through an engaging and structured learning experience.
+
+Versi Bahasa Indonesia:
+
+Membantu pembelajar menjadi lebih percaya diri dalam menulis akademik melalui pengalaman belajar linking words yang mudah dipahami, terstruktur, interaktif, dan dapat diterapkan dalam tulisan.
+
+### **Product principles**
+
+Ada lima prinsip yang harus menjadi pegangan setiap keputusan desain dan fitur.
+
+**Learning first**
+
+Setiap halaman dan interaksi harus mendukung tujuan belajar, bukan sekadar terlihat menarik.
+
+**Structured learning**
+
+Materi disusun dari pemahaman dasar menuju penerapan dalam konteks kalimat dan paragraf.
+
+**Library-inspired experience**
+
+Suasana perpustakaan membentuk identitas visual dan atmosfer belajar tanpa menghambat navigasi.
+
+**Learn by applying**
+
+Pengguna tidak hanya membaca teori, tetapi juga berlatih memilih dan menggunakan connector.
+
+**Clarity over decoration**
+
+Keterbacaan, kemudahan penggunaan, dan aksesibilitas lebih penting daripada efek visual yang berlebihan.
+
+## **4. Product goals**
+
+Tujuan produk dibagi menjadi tiga kategori agar kita bisa membedakan keberhasilan belajar, keberhasilan pengalaman pengguna, dan keberhasilan teknis.
+
+| Kategori         | Tujuan                                                                          |
+| ---------------- | ------------------------------------------------------------------------------- |
+| Learning goals   | Membantu pengguna memahami fungsi dan konteks penggunaan linking words.         |
+| Experience goals | Menyediakan pengalaman belajar yang terarah, nyaman, dan menarik.               |
+| Product goals    | Menghasilkan web app yang berfungsi, responsif, dan memenuhi persyaratan tugas. |
+
+### **Prioritas tujuan**
+
+### **P0**
+
+Wajib
+
+**Core learning**
+
+Materi akurat, contoh kontekstual, navigasi yang jelas, latihan interaktif, skor, dan feedback jawaban.
+
+### **P1**
+
+Penting
+
+**Learning continuity**
+
+Progres belajar lokal, penanda materi selesai, pencarian connector, serta ringkasan hasil latihan.
+
+### **P2**
+
+Opsional
+
+**Enhanced experience**
+
+Animasi dekoratif yang ringan, efek suara opsional, atau fitur tambahan untuk eksplorasi materi.
+
+Pembagian prioritas ini adalah usulan kita, bukan ketentuan dari dosen. P0 harus selesai lebih dahulu agar deadline tidak terganggu oleh dekorasi.
+
+## **5. Learning outcomes**
+
+Setelah menyelesaikan rangkaian pembelajaran, pengguna diharapkan mampu:
+
+1. **Identify** — mengidentifikasi linking words berdasarkan fungsi hubungan antargagasan.
+2. **Explain** — menjelaskan fungsi connector dalam contoh kalimat.
+3. **Differentiate** — membedakan connector yang memiliki fungsi atau konteks penggunaan berbeda.
+4. **Select** — memilih connector yang sesuai berdasarkan makna dan konteks.
+5. **Apply** — menggunakan connector dalam kalimat dan paragraf akademik.
+6. **Evaluate** — meninjau apakah connector yang dipilih sudah mendukung kejelasan dan koherensi tulisan.
+
+Learning outcomes ini menjadi dasar untuk menentukan isi materi dan bentuk soal di bagian blueprint berikutnya.
+
+Penting: menyelesaikan kuis saja belum membuktikan seseorang mampu menulis dengan lebih baik. Karena itu, kalau memungkinkan, evaluasi juga perlu mencakup tugas penerapan pada paragraf.
+
+## **6. Target-user needs**
+
+### **Primary user**
+
+Pembelajar yang ingin meningkatkan kualitas esai dan tulisan akademik, terutama dalam menghubungkan kalimat dan gagasan menggunakan linking atau transition words.
+
+### **User persona sementara**
+
+The Academic Learner
+
+Ingin menulis esai yang lebih runtut, tetapi membutuhkan penjelasan dan latihan yang mudah dipahami serta bisa dipelajari secara mandiri.
+
+Needs
+
+- Penjelasan fungsi connector yang sederhana tetapi akurat.
+- Contoh kalimat yang memperlihatkan konteks penggunaan.
+- Perbandingan connector yang mirip.
+- Latihan dengan pembahasan, bukan hanya skor.
+- Materi yang mudah dicari dan dipelajari ulang.
+- Progres belajar yang bisa dipantau.
+
+### **User pain points dan respons produk**
+
+| Pain point                                   | Respons The Margin                        |
+| -------------------------------------------- | ----------------------------------------- |
+| Sulit menemukan connector berdasarkan fungsi | Kategori dan pencarian berdasarkan fungsi |
+| Bingung kapan suatu connector digunakan      | Contoh kontekstual dan catatan penggunaan |
+| Hanya menghafal kata                         | Latihan berbasis kalimat dan paragraf     |
+| Tidak tahu alasan jawaban salah              | Feedback dengan penjelasan                |
+| Kesulitan melanjutkan belajar                | Materi terstruktur dan progres lokal      |
+
+Persona ini masih berupa asumsi desain. Kita tidak perlu menganggapnya sebagai hasil riset pengguna sebelum benar-benar melakukan wawancara atau pengujian.
+
+## **7. Value proposition**
+
+**Core value proposition:**
+
+*The Margin helps learners understand not only which linking words to use, but also why and when they should use them in academic writing.*
+
+Keunggulan yang ingin dibangun bukan jumlah fitur sebanyak mungkin, melainkan hubungan yang jelas antara materi, latihan, dan penerapan.
+
+VALUE 01
+
+**Understand the connection**
+
+Pengguna belajar berdasarkan hubungan logis, bukan sekadar menghafal daftar kata.
+
+VALUE 02
+
+**Practice with context**
+
+Latihan membantu pengguna memilih connector berdasarkan maksud dan konteks kalimat.
+
+VALUE 03
+
+**Apply to writing**
+
+Pengguna mendapatkan kesempatan menerapkan materi pada tulisan akademik.
+
+VALUE 04
+
+**Enjoy a focused learning space**
+
+Visual library memberikan identitas dan suasana belajar yang khas tanpa mengorbankan kemudahan penggunaan.
+
+## **8. Product scope**
+
+Bagian ini menetapkan batas produk yang realistis untuk tugas individu dengan deadline satu minggu.
+
+### **In scope — termasuk dalam proyek**
+
+| Area                 | Cakupan                                                |
+| -------------------- | ------------------------------------------------------ |
+| Learning library     | Materi dikelompokkan berdasarkan fungsi linking words. |
+| Structured lessons   | Penjelasan, contoh, dan catatan penggunaan.            |
+| Connector explorer   | Pencarian, filter, dan detail connector.               |
+| Interactive practice | Kuis, validasi jawaban, skor, dan pembahasan.          |
+| Writing lab          | Latihan penerapan connector dalam konteks tulisan.     |
+| Progress tracking    | Progres dan hasil belajar yang tersimpan secara lokal. |
+| Responsive UI        | Layout yang nyaman di desktop dan perangkat mobile.    |
+| Deployment           | Website statis yang bisa diakses melalui Vercel.       |
+
+### **Out of scope — bukan prioritas versi pertama**
+
+- Akun pengguna dan autentikasi sungguhan.
+- Sinkronisasi progres antarperangkat.
+- Database dan backend.
+- Kolaborasi tulisan secara real-time.
+- Penilaian esai otomatis berbasis AI.
+- Sistem multiplayer atau kompetisi langsung.
+- Panel administrasi untuk mengelola materi.
+
+Fitur di luar cakupan bukan berarti tidak mungkin dibuat selamanya. Kita hanya tidak menjadikannya kebutuhan versi pertama.
+
+### **Batasan teknis**
+
+Karena hasil akhir harus berupa static HTML, CSS, dan JavaScript:
+
+- Materi dan soal dapat disimpan dalam file JavaScript atau JSON.
+- `localStorage` dapat digunakan untuk menyimpan progres pada browser yang sama.
+- Kuis dapat dinilai secara lokal menggunakan kunci jawaban.
+- Penilaian tulisan otomatis oleh AI membutuhkan layanan tambahan dan biasanya memerlukan backend atau API; fitur itu tidak perlu untuk MVP.
+- Data lokal dapat hilang jika penyimpanan browser dibersihkan dan tidak otomatis tersedia di perangkat lain.
+
+## **9. Non-goals dan design boundaries**
+
+Bagian ini penting supaya konsep The Margin tidak melebar ke mana-mana.
+
+**The Margin bukan:**
+
+- Kamus bahasa Inggris umum untuk semua kosakata.
+- Kursus bahasa Inggris lengkap yang mencakup seluruh keterampilan bahasa.
+- Aplikasi perpustakaan untuk meminjam atau membaca buku secara penuh.
+- Game petualangan dengan dunia virtual yang harus dijelajahi.
+- Alat yang menjamin sebuah esai akan mendapatkan nilai tertentu.
+
+**Batasan desainnya:**
+
+1. Suasana library harus mendukung kegiatan belajar, bukan menjadi pusat perhatian.
+2. Animasi dan gamification harus memiliki tujuan yang jelas.
+3. Materi akademik harus tetap menjadi fokus utama.
+4. Navigasi harus mudah dipahami tanpa perlu mempelajari mekanisme khusus.
+5. Setiap fitur harus bisa dijelaskan manfaatnya bagi proses belajar.
+
+Dengan batasan ini, The Margin tetap punya identitas visual yang kuat tanpa kehilangan fungsi edukasinya.
+
+## **10. Success criteria**
+
+Kita membutuhkan kriteria yang bisa diuji, bukan hanya pernyataan bahwa website terlihat bagus.
+
+Target angka berikut adalah **target awal yang kita tetapkan untuk proyek**, bukan standar resmi dari dosen atau hasil pengujian yang sudah dilakukan.
+
+**Content quality**
+
+Seluruh materi dan contoh diperiksa terhadap sumber referensi. Setiap kategori memiliki penjelasan yang memadai.
+
+**Functional completeness**
+
+100% fitur inti yang direncanakan berhasil melewati pengujian fungsi sebelum dikumpulkan.
+
+**Responsive experience**
+
+Halaman utama, materi, dan latihan dapat digunakan tanpa masalah layout yang menghalangi fungsi pada layar mobile dan desktop.
+
+**Learning effectiveness**
+
+Dalam uji coba kecil, pengguna dapat menemukan materi, memahami feedback, dan menyelesaikan latihan. Jika memungkinkan, bandingkan hasil pre-test dan post-test.
+
+**Submission readiness**
+
+Website berhasil dipublikasikan, semua file proyek tersedia, footer wajib tercantum persis, dan `prompts.txt` berisi prompt yang benar-benar digunakan.
+
+## **Ringkasan keputusan Product Foundation**
+
+Brand
+
+**The Margin**
+
+Tagline
+
+**Make Your Ideas Flow.**
+
+Product model
+
+**Hybrid learning platform**
+
+Primary audience
+
+Academic writing learners
+
+Core learning cycle
+
+Discover → Learn → Practice → Apply → Review
+
+Visual direction
+
+Elegant, immersive, practical
+
+Technical format
+
+**Static HTML/CSS/JS**
+
+Ini adalah **draft Product Foundation v1**, belum berarti semua keputusan sudah final.
+
+## **Berikutnya: 02 — Learning Content Blueprint**
+
+Sebelum kita beralih ke bagian kedua, ada satu hal yang perlu dipastikan karena akan menentukan kedalaman materi, jumlah lesson, dan desain fitur belajar.
+
+Seberapa luas cakupan materi The Margin yang kamu inginkan?
+
+**Focused** — fokus pada kategori linking words inti dan latihan dasar sampai menengah.
+
+**Comprehensive** — materi mencakup kategori utama, contoh kontekstual, perbedaan penggunaan, dan latihan paragraf.
+
+**Advanced** — lebih mendalam, termasuk nuansa penggunaan, formalitas, punctuation, dan evaluasi tulisan akademik.
+
+Lanjut ke Learning Content Blueprint

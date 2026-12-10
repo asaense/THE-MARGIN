@@ -1,0 +1,1465 @@
+WKWKWK iyaaa, nih lanjutannya 😭👇
+
+# **Screen Blueprint 05 — The Scholar’s Journal**
+
+[How to Write a Plot Twist That Actually Works (Without Cheating Your Reader)](https://images.openai.com/static-rsc-4/fQ24iFCMmYeOwEeGZ-TKpyPW5wKi_C7ghI8tciZ4dNZRACh0D_fduLfCchy_vf60Ag-ovXcVhj0HGAhuFMHmfekBxZcazqU5SGry5uMFjRLb6yltzF_3B_cleFyXbbNcrUR4VrkXJbiCDE2dw_Hvs5XALZSieuheJCSeZDBWurk?purpose=inline)
+
+[The Archivist Translator: Cyber Storytelling Tool — Victoria Mosby](https://images.openai.com/static-rsc-4/A8f2i9xtxSIcc-VmZnd1niWi-1gZRDjpJKF_WpykbG8pHJpFXscSrfRkn1qIwml09w9RYcsux5_0CTNKuMEv07AVlc57VaPh8gCFbLtrJpYMeIIf4C4O1UHZDDuhcJFCGPhxAajm3EjORGU1qs-3ZnwM8M-LQihQ2Jvs92sLSKA?purpose=inline)
+
+[Secrets of the Mystic: A Witch's Diary](https://images.openai.com/static-rsc-4/66-IUFKNEd9DZ3Q5e0S8TsTIyZJRGwu4ZTId0tO6fdVXzT4AARI1IAvAzVwim30kRRqpQ3XiBNOtsXT-98d52K4ox17KZfkUf5cxXNSTNxKV9J16qxWb05Pr0Hcamj20SYRGb6u5f8HKXTycxnjRGvPj7mThGutlhz45ihqdEUc?purpose=inline)
+
+10
+
+## **1. Konsep utama**
+
+**The Scholar’s Journal** adalah jurnal pribadi user di dalam The Margin. Di sini user bisa melihat perkembangan belajar, menyimpan linking words yang sudah ditemukan, dan mengetahui materi mana yang masih perlu dipelajari.
+
+Bayangin buku catatan penyihir di game RPG, tetapi isinya adalah perjalanan user menguasai academic writing.
+
+Targetnya bukan sekadar menampilkan statistik, melainkan membuat user merasa bahwa setiap sesi belajar menghasilkan sesuatu.
+
+## **2. Tampilan layar**
+
+[There is a book with a key and a bookmark on it - SeaArt AI](https://images.openai.com/static-rsc-4/st-gARVo9cnAQJsUHm03XrQMEnDnYZpesW0J14_lmY0TsHl9NJeFGAkA6siAxk_UebERKAMgPV6RQH5Bf1sVe2fQYHPDodkjXI-WYBkEEimduL8u8dTfR_I9YYPm5HII4Ji87aHycvmrjsgWodQHDISM063ALjyfgQjmNYKFtEc?purpose=inline)
+
+**A. Learning Chronicle**
+
+Catatan perjalanan belajar.
+
+- Jumlah lesson yang selesai.
+- Quest yang sudah dituntaskan.
+- Total connector yang ditemukan.
+- Tombol untuk melanjutkan lesson terakhir.
+
+Visualnya berupa halaman jurnal dengan ornamen emas, bukan kumpulan kartu dashboard standar.
+
+[Best Fantasy Alphabet Generator | Vondy](https://images.openai.com/static-rsc-4/FVCxmN9r6nIZgBdlkBaheuTc02Zmjq1LdmVqyG8kv3Hmwsn3a8fH1iK4R0QeS-jWeixaegEwKykSXZrpngCJV4IIv-wQSwtdTafFP-PYJ2bofZue6v5O_JxGdzJFo8g0evgpoFiEZOPhy5H3Fcwqc-rCYPTfaPp3cnvjkqFYeCI?purpose=inline)
+
+**B. Connector Collection**
+
+Koleksi linking words yang ditemukan saat belajar.
+
+Contohnya:
+
+- *Furthermore* — Addition.
+- *However* — Contrast.
+- *Therefore* — Effect/Result.
+- *For example* — Examples.
+
+Setiap kata dapat dibuka untuk melihat fungsi, arti, contoh kalimat, dan catatan penggunaannya.
+
+[Grim Tides - Old School RPG on Steam](https://images.openai.com/static-rsc-4/-SGEyZEyxFhJKni6xkOCwSExqr779qHS-FhRL22OJWfR-ALj0xoAyp1q8bL1cRQvnxTFA1ZUqIbZzTtq6tCB91ugG6HBSiw3PH_Z-8SWCu6O9lLp9fY4hzuUIAaYMuqSnTv48XwWP6DAytW7WFBDLfgCAvafO3s2xxmA8rSP6pM?purpose=inline)
+
+**C. Mastery Records**
+
+Riwayat penguasaan materi berdasarkan aktivitas yang sudah dilakukan.
+
+- Materi yang sudah selesai.
+- Hasil latihan terakhir.
+- Topik yang perlu diulang.
+- Progress setiap buku.
+
+## **3. Contoh interaksi**
+
+Coba bayangkan jurnal ini sudah terisi sebagian.
+
+THE MARGIN
+
+# **The Scholar’s Journal**
+
+Your journey through the art of academic writing.
+
+Chronicle
+
+Collection
+
+Mastery
+
+# **4/12**
+
+Lessons completed
+
+# **12**
+
+Connectors discovered
+
+Latest journey
+
+**The Art of Contrast**
+
+Last lesson · In progress
+
+Continue where you left off.
+
+Prototype interaktif untuk menggambarkan konsep jurnal. Data di atas masih berupa contoh.
+
+## **4. Sistem progress**
+
+Biar sistemnya nggak terasa seperti angka kosong, setiap data harus punya fungsi yang jelas.
+
+| Data                  | Cara menghitung                                            |
+| --------------------- | ---------------------------------------------------------- |
+| Lessons completed     | Lesson yang sudah ditandai selesai                         |
+| Connectors discovered | Connector yang sudah ditemukan melalui lesson atau latihan |
+| Quest completion      | Tantangan yang sudah dituntaskan                           |
+| Mastery status        | Berdasarkan hasil latihan yang tersimpan                   |
+| Resume learning       | Membuka lesson terakhir yang belum selesai                 |
+
+Status penguasaan materi jangan hanya ditentukan dari satu jawaban benar. Untuk versi awal, gunakan status sederhana seperti **Not started**, **In progress**, dan **Practised**.
+
+## **5. Perilaku dan navigasi**
+
+- Klik connector untuk membuka detailnya.
+- Klik lesson untuk melanjutkan atau mengulang.
+- Klik kategori materi untuk melihat topik yang belum dipelajari.
+- Progress otomatis tersimpan setelah aktivitas penting.
+- Jika data lokal belum ada, tampilkan kondisi awal dengan ajakan memulai, bukan statistik palsu.
+- Sediakan tombol kembali ke **The Grand Archive**.
+
+## **6. Implementasi teknis**
+
+| Fitur             | Implementasi                      |
+| ----------------- | --------------------------------- |
+| Menyimpan progres | `localStorage`                    |
+| Koleksi connector | Data connector dalam JavaScript   |
+| Riwayat lesson    | ID lesson dan status penyelesaian |
+| Resume learning   | Menyimpan ID lesson terakhir      |
+| Filter kategori   | JavaScript                        |
+| Animasi jurnal    | CSS transitions                   |
+| Layout HP         | Responsive CSS                    |
+
+Pastikan nama connector, status, dan skor diambil dari data aplikasi yang sebenarnya. Contoh visual di atas tidak boleh dijadikan progress permanen.
+
+## **7. Checklist desain**
+
+**Journal checklist**
+
+0/6
+
+Progress sesuai aktivitas nyata pengguna.
+
+Connector bisa dibuka untuk melihat penjelasan.
+
+Lesson terakhir bisa dilanjutkan.
+
+Pengguna dapat mengulang materi.
+
+Tampilan awal tetap informatif saat belum ada progress.
+
+Jurnal tetap nyaman digunakan di layar HP.
+
+**Blueprint berikutnya: Screen Blueprint 06 — The Visual System.**
+
+Kita tentukan identitas visual The Margin secara konsisten: gaya ilustrasi, palet warna, tipografi, tombol, ikon, animasi, serta cara bikin suasana fantasy RPG yang terasa premium tanpa membuat proses belajar berantakan.
+
+WKWKWK IYAA 😭😭 tadi aku malah lompat ke profil sama Firebase. Maaf, kita balik ke urutan yang bener.
+
+# **Screen Blueprint 06 — The Visual System**
+
+Bagian ini menentukan **gaya visual keseluruhan The Margin** supaya semua layar—Grand Archive, buku, lesson, Trial Chamber, Journal, profil, sampai settings—terasa berasal dari satu dunia yang sama.
+
+## **1. Arah visual: The Enchanted Archive**
+
+[Hydall's Library Building / Landmark in Golwildom, The Broken Kingdom | World Anvil](https://images.openai.com/static-rsc-4/lYkxS0sGWbO1DzU8SwTmPyx-yCJVDaTVchCw8ZH5nZB9MZUgbf6caITe4YI1i5TanAjdAzeGVbUWA-yHz4zcoaH7pGrKqa9xLT8BB6l3kf9MZ4C8WGQyED_BSDExqF7jHDlV5Yd1bG6Q2gZvyE5vfluNl1TJSPCvybx0sKf-uJA?purpose=inline)
+
+[Fantasy game UI by Imogia on DeviantArt](https://images.openai.com/static-rsc-4/SdESKC6_p_OYXETLJvyi1bRyCIL0NrCHyJwWNYGxzWEi1QUZ1MyjugcY2xFhrXwyRug5yp95YQ84SbZiqyNjyhjReZmWDJerlpv5z2ZqjnABGbXUgApgYx3L_p3O6m6FbqWGIfKx724jk_AcB-0KzhucfclVH4ufy_SfMyng230?purpose=inline)
+
+[Temple to Ilmater Building / Landmark in Ethelas | World Anvil](https://images.openai.com/static-rsc-4/S-FkIX-qZwE9lFWCOUYARmzWGTUwfivDnpp0V1raLtLJjdxTNK7IxytIh2zkq_9UrfBRkWqWWvGnJLAHL4PYTRzTvwCR02S3VnAKBshV3EWbW1sPpfsAeGGyMmffxTtTwWjWAcmSy7fYYhIq3ZQUkcXYtGu7UjRXiDZbKSZban0?purpose=inline)
+
+13
+
+Arah desain yang kita pilih:
+
+- **Fantasy RPG:** terinspirasi atmosfer dan detail environment game seperti Genshin Impact, tanpa menyalin karakter, aset, atau UI aslinya.
+- **Hybrid 2.5D:** ilustrasi berlapis dengan efek kedalaman, parallax, cahaya, dan partikel.
+- **Interactive exploration:** user menjelajahi area dengan menekan objek yang relevan, bukan mengendalikan karakter bebas.
+- **Academic fantasy:** buku, jurnal, perkamen, simbol pengetahuan, dan artefak magis menjadi bagian dari identitas produk.
+
+Targetnya bukan sekadar website yang punya background perpustakaan, tetapi **aplikasi belajar yang terasa seperti memasuki dunia RPG**.
+
+## **2. Color system**
+
+**Midnight Navy**
+
+`#111C30`
+
+Background utama dan suasana malam.
+
+**Paper Cream**
+
+`#F3EBDD`
+
+Halaman lesson dan permukaan untuk membaca.
+
+**Antique Gold**
+
+`#C7A96B`
+
+Highlight, progress, reward, dan elemen interaktif.
+
+**Sage Green**
+
+`#65786B`
+
+Status positif dan aksen alami.
+
+Warna ini masih rancangan awal. Teks harus tetap punya kontras yang baik, terutama ketika dibaca di layar HP.
+
+## **3. Typography**
+
+DISPLAY / HEADINGS
+
+# The Enchanted Archive
+
+Serif elegan untuk judul area, nama buku, dan judul lesson.
+
+BODY / INTERFACE
+
+## **Continue your learning journey**
+
+Gunakan sans-serif yang jelas untuk penjelasan materi, soal, tombol, navigasi, dan pengaturan.
+
+Contoh pasangan font yang bisa diuji nanti adalah **Cormorant Garamond** untuk heading dan **Inter** untuk teks antarmuka. Kita tidak perlu memaksakan font dekoratif ke seluruh teks karena materi akademik harus nyaman dibaca.
+
+## **4. Komponen UI utama**
+
+**A. Magical buttons**
+
+Open Book
+
+Explore
+
+Tombol utama berwarna emas; tombol sekunder memakai outline atau permukaan gelap. Setiap tombol harus punya hover, focus, pressed, dan disabled state.
+
+**B. Book & artifact**
+
+[Unlock the Secrets of the Ancients: A Mysterious, Glowing Tome](https://images.openai.com/static-rsc-4/Q14AzHeIitcUxxfAq478hFIugpGx22E_YeWTn1yfS14qqEFM2tKq7C_0qMmMjOua_lNrxe0aYUAAFdxhLmyFPUyDqiNX_ki5oHThV7UNYwtGr9TbQyY_jg09lWiTGmIYgwzyLFsmEcd7CfJAviaTr-zl8FzkOtqa0ZUxH48-Ffw?purpose=inline)
+
+**The Foundations**
+
+Buku mewakili kelompok materi. Detail ornamen membedakan buku, tetapi judul dan fungsi tetap terbaca jelas.
+
+**C. Learning panels**
+
+DISCOVER
+
+## **Contrast & Alternatives**
+
+Use a connector to show a contrast between two related ideas.
+
+The method is inexpensive. However, it requires more time.
+
+Panel materi memakai warna terang agar teks akademik mudah dibaca, meskipun environment di belakangnya gelap.
+
+**D. Progress & rewards**
+
+**Knowledge Unlocked**
+
+Animasi singkat saat connector baru ditemukan atau lesson selesai. Efek harus bisa dikurangi melalui pengaturan aksesibilitas.
+
+## **5. Motion & interaction**
+
+| Elemen            | Perilaku                                                                      |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Background        | Parallax halus saat pointer bergerak atau perangkat digerakkan jika didukung. |
+| Buku              | Sedikit menonjol ketika dipilih.                                              |
+| Hotspot           | Glow halus dan label yang jelas.                                              |
+| Perpindahan layar | Fade atau slide singkat.                                                      |
+| Jawaban benar     | Highlight positif dan feedback penjelasan.                                    |
+| Reward            | Animasi penemuan singkat.                                                     |
+| Reduced motion    | Mengurangi atau menonaktifkan gerakan dekoratif.                              |
+
+Animasi tidak boleh menghambat navigasi, mengganggu pembacaan, atau membuat user menunggu terlalu lama.
+
+## **6. Responsive design**
+
+[Fantasy Game Loading Screen by Kish Visuals on Dribbble](https://images.openai.com/static-rsc-4/Xct5ZcL_yCTyE531cwCR5Nr96Oxw2_UZNzv-igAPopUHvJiUmTV5IOq0onifvY0LA1WfjZx6HitdZVf6lSvH7aJj8Y50uqfsQwHReYS7Sv23aIEWTokF9tVRWPqJ2-ROG6tpZfX6JXyln9-0aros7HDOVTSCD6be7KiLBQ-fEBc?purpose=inline)
+
+**Mobile**
+
+- Scene memenuhi layar.
+- Panel detail berupa bottom sheet.
+- Tombol cukup besar untuk disentuh.
+- Lesson memakai satu kolom.
+
+[AIゲームの自動生成！世界観の設定｜クロノス@無限AIダンジョン創造主](https://images.openai.com/static-rsc-4/k7I2OTN3u-5H-kk4QWNpma7wSixOvbEaGUaDcp7u9cqx4JInV2xYZUBdqwuQE9PuuT4cfgAnrUKOLRoMPaPDcgzlc19RqMLu3-5tb98h_tZhkPVRjpoC3-O5nAtHYs627btRYrbuPEUM8h8OfNucyg6oTx8oNzOSR62DQVlDPIY?purpose=inline)
+
+**Desktop**
+
+- Environment lebih luas.
+- Detail bisa muncul sebagai panel samping.
+- Materi dibatasi lebar bacanya.
+- Hotspot tidak menutupi teks penting.
+
+## **7. Design rules yang wajib konsisten**
+
+- Satu jenis tombol memiliki fungsi dan tampilan yang konsisten di seluruh aplikasi.
+- Semua objek yang bisa diklik harus bisa dikenali dan digunakan dengan keyboard.
+- Teks materi memakai warna dan ukuran yang nyaman dibaca.
+- Jangan menaruh semua informasi dalam bentuk kartu; gunakan buku, jurnal, panel, dan objek interaktif sesuai konteks.
+- Ikon harus punya makna yang jelas, dengan label ketika fungsinya belum familiar.
+- Tampilan fantasy adalah pembungkus pengalaman; kualitas materi tetap menjadi prioritas.
+
+## **8. Checklist Visual System**
+
+**Visual system checklist**
+
+0/6
+
+Palet warna dan font sudah ditentukan.
+
+Gaya tombol dan panel konsisten.
+
+Environment 2.5D punya kedalaman visual.
+
+Tampilan mobile dan desktop sudah direncanakan.
+
+Animasi tidak mengganggu aksesibilitas.
+
+Semua elemen interaktif memiliki state yang jelas.
+
+**Setelah Blueprint 06 ini**, baru kita susun blueprint berikutnya secara urut. Profil, Settings, dan Firebase yang tadi kamu minta tetap masuk, tetapi kita tempatkan pada nomor setelah desain visual supaya struktur dokumennya nggak loncat-loncat lagi.
+
+# THE MARGIN
+# SCREEN BLUEPRINT 07 — PROFILE & ACCOUNT CENTER
+
+**Product:** The Margin — The Enchanted Archive  
+**Module:** Profile & Account Center  
+**Platform:** Responsive Web App / PWA  
+**Technology:** HTML, CSS, JavaScript, Firebase Authentication, Cloud Firestore  
+**Status:** Product Blueprint — Pre-Development  
+**Visual Direction:** Fantasy RPG, 2.5D-inspired environment, elegant dark academia, antique gold, parchment, deep teal, and midnight navy.
+
+---
+
+## 1. PRODUCT PURPOSE
+
+Profile & Account Center adalah pusat identitas pengguna di dalam The Margin.
+
+Halaman ini bukan sekadar halaman profil biasa. Profil harus menjadi bagian dari pengalaman fantasy RPG yang sudah dibangun melalui The Grand Archive, The Foundations, The Learning Sanctum, The Trial Chamber, dan The Scholar’s Journal.
+
+Profil menggabungkan tiga kebutuhan utama:
+
+1. **User Identity:** pengguna bisa melihat dan mengelola identitas akunnya.
+2. **Learning Identity:** pengguna bisa melihat perkembangan belajarnya.
+3. **Account Management:** pengguna dapat mengakses pengaturan akun, logout, dan penghapusan akun.
+
+Pengguna harus dapat membedakan informasi akun yang bersifat pribadi dari pencapaian belajar yang dapat ditampilkan di dalam aplikasi.
+
+### Product Objectives
+
+- Membuat pengguna merasa memiliki identitas sendiri di dunia The Margin.
+- Memudahkan pengguna menemukan informasi akun.
+- Menampilkan progres belajar yang benar-benar berasal dari aktivitas pengguna.
+- Menghubungkan profil dengan Scholar’s Journal dan Settings.
+- Menjaga konsistensi desain dengan seluruh environment The Margin.
+- Memastikan data profil tersimpan dan diperbarui melalui Firebase.
+- Memberikan pengalaman yang baik di desktop, tablet, dan smartphone.
+
+---
+
+## 2. USER ENTRY POINTS
+
+Pengguna dapat membuka Profile & Account Center melalui beberapa titik navigasi.
+
+### A. The Grand Archive
+
+Terdapat tombol atau ikon profil pada area navigasi utama.
+
+Ketika diklik:
+- Aplikasi membuka Profile Overview.
+- Data profil dimuat dari sumber data akun.
+- Indikator loading muncul jika data belum selesai dimuat.
+- Jika data gagal dimuat, tampilkan pesan error dan opsi untuk mencoba kembali.
+
+### B. The Scholar’s Journal
+
+Pengguna dapat membuka profil melalui akses identitas Scholar, tetapi halaman Journal tetap menjadi tempat utama untuk eksplorasi progres dan koleksi connector.
+
+### C. Settings
+
+Settings dapat dibuka dari profil melalui tombol khusus.
+
+Profil dan Settings merupakan dua halaman yang berbeda:
+- Profile berisi identitas dan ringkasan pencapaian.
+- Settings berisi preferensi aplikasi serta pengaturan akun.
+
+---
+
+## 3. PROFILE INFORMATION ARCHITECTURE
+
+Profile Center memiliki struktur berikut.
+
+### Section A — Scholar Identity
+
+Menampilkan identitas utama pengguna.
+
+Informasi:
+- Avatar.
+- Display name.
+- Email akun.
+- Tanggal bergabung.
+- Status akun jika diperlukan.
+
+Display name merupakan nama yang terlihat pada antarmuka. Email merupakan identitas akun yang digunakan untuk autentikasi.
+
+Email tidak perlu ditampilkan pada halaman yang bersifat publik atau pada elemen dekoratif di environment.
+
+### Section B — Learning Overview
+
+Menampilkan ringkasan aktivitas belajar.
+
+Metrik yang direncanakan:
+- Lessons completed.
+- Learning paths completed.
+- Connector collection.
+- Trial Chamber completion.
+- Last learning activity.
+
+Semua angka harus dihitung berdasarkan data yang benar-benar tersimpan. Jangan menampilkan angka contoh sebagai progres pengguna yang sesungguhnya.
+
+### Section C — Achievements
+
+Menampilkan pencapaian yang didapat melalui aktivitas belajar.
+
+Contoh achievement:
+- First Discovery — menyelesaikan lesson pertama.
+- Connecting Ideas — menyelesaikan lesson Addition.
+- Trial Beginner — menyelesaikan tantangan pertama.
+- Consistent Scholar — memenuhi kriteria aktivitas belajar yang ditentukan.
+
+Achievement hanya diberikan ketika syaratnya terpenuhi. Jangan memberikan badge hanya berdasarkan kunjungan ke halaman.
+
+### Section D — Quick Actions
+
+Akses cepat menuju:
+- Edit Profile.
+- The Scholar’s Journal.
+- Settings.
+- Help & About.
+- Log Out.
+
+Delete Account ditempatkan di pengaturan akun dengan konfirmasi tambahan agar tidak mudah tertekan secara tidak sengaja.
+
+---
+
+## 4. SCREEN LAYOUT SPECIFICATION
+
+### 4.1 Profile Overview
+
+Komposisi layar:
+
+**Top Navigation**
+- Tombol Back to Archive.
+- Label halaman: Scholar Profile.
+- Tombol Settings.
+
+**Identity Header**
+- Avatar pengguna.
+- Display name.
+- Label Scholar.
+- Tanggal bergabung.
+- Tombol Edit Profile.
+
+**Learning Summary**
+- Lesson completion.
+- Connector discoveries.
+- Trial completion.
+- Learning activity.
+
+**Achievement Gallery**
+- Daftar badge yang telah diperoleh.
+- Badge yang belum diperoleh ditampilkan sebagai locked jika mekanisme tersebut sudah diterapkan.
+- Setiap badge memiliki nama dan penjelasan kriteria.
+
+**Account Shortcuts**
+- View Journal.
+- Account Settings.
+- Help & About.
+- Log Out.
+
+### 4.2 Visual Composition
+
+Profil harus terlihat seperti halaman identitas karakter dalam fantasy RPG, tetapi tetap menjadi aplikasi pembelajaran yang jelas.
+
+Gunakan:
+- Background midnight navy.
+- Ornamen antique gold.
+- Panel informasi menyerupai halaman jurnal atau perkamen.
+- Frame avatar yang sederhana.
+- Ikon bergaya fantasy yang konsisten.
+- Efek cahaya lembut pada bagian penting.
+- Tipografi serif untuk judul dan sans-serif untuk informasi.
+
+Hindari:
+- Ornamen berlebihan di belakang teks.
+- Informasi penting yang hanya dibedakan dengan warna.
+- Statistik palsu.
+- Terlalu banyak panel dekoratif.
+- Efek animasi yang memperlambat interaksi.
+
+---
+
+## 5. EDIT PROFILE FLOW
+
+Ketika pengguna memilih Edit Profile, aplikasi membuka halaman atau modal edit.
+
+### Editable Fields
+
+**Display Name**
+- Wajib diisi.
+- Memiliki batas panjang yang ditentukan.
+- Menghapus spasi berlebihan di awal dan akhir.
+- Menampilkan validasi jika kosong.
+- Perubahan tidak disimpan sebelum pengguna menekan Save Changes.
+
+**Avatar**
+- Pengguna dapat memilih dari koleksi avatar bawaan.
+- Avatar memiliki ID yang stabil, misalnya `scholar_01`.
+- Aplikasi menyimpan avatar ID, bukan mengandalkan URL acak.
+- Jika gambar avatar gagal dimuat, tampilkan fallback.
+
+### Non-editable Fields
+
+Email dan tanggal bergabung tidak diedit melalui form profil biasa.
+
+Perubahan email, jika diimplementasikan, harus mengikuti mekanisme Firebase Authentication yang sesuai dan dapat memerlukan autentikasi ulang atau verifikasi email.
+
+### Save Changes Interaction
+
+1. Pengguna membuka Edit Profile.
+2. Aplikasi menampilkan data terbaru.
+3. Pengguna mengubah display name atau avatar.
+4. Aplikasi memvalidasi input.
+5. Tombol Save Changes menampilkan loading.
+6. Perubahan disimpan ke Firestore.
+7. Profil diperbarui setelah penyimpanan berhasil.
+8. Tampilkan pesan keberhasilan.
+9. Jika gagal, pertahankan input pengguna dan tampilkan pesan error.
+
+### Cancel Interaction
+
+Jika pengguna membatalkan perubahan:
+- Kembali ke Profile Overview.
+- Perubahan yang belum disimpan tidak diterapkan.
+- Jika ada perubahan yang belum disimpan, aplikasi dapat meminta konfirmasi.
+
+---
+
+## 6. AVATAR SYSTEM
+
+Untuk versi pertama, gunakan avatar bawaan agar implementasi lebih sederhana dan konsisten.
+
+### Requirements
+
+- Minimal beberapa pilihan avatar yang memiliki gaya visual sama.
+- Setiap avatar memiliki ID unik.
+- Avatar terpilih mempunyai indikator visual.
+- Avatar dapat diubah kapan saja.
+- Avatar yang dipilih tetap muncul setelah login kembali.
+- Avatar harus memiliki fallback jika aset gagal dimuat.
+
+Upload gambar sendiri tidak wajib untuk versi pertama. Jika fitur upload ditambahkan di masa mendatang, penyimpanan file memerlukan layanan penyimpanan seperti Firebase Storage, validasi file, serta aturan akses tambahan.
+
+---
+
+## 7. LEARNING STATISTICS
+
+Profil menampilkan ringkasan belajar, bukan menggantikan Scholar’s Journal.
+
+### Lessons Completed
+
+Menghitung jumlah lesson yang statusnya sudah completed.
+
+Sebuah lesson baru dihitung setelah syarat penyelesaian lesson dipenuhi dan statusnya berhasil disimpan.
+
+### Connector Discoveries
+
+Menghitung connector unik yang sudah ditemukan pengguna.
+
+Satu connector tidak boleh dihitung berkali-kali hanya karena pengguna mengulang lesson.
+
+### Trial Completion
+
+Menghitung tantangan yang sudah diselesaikan berdasarkan kriteria completion.
+
+Jika suatu tantangan dapat diulang, jumlah completion dan jumlah attempts harus dibedakan.
+
+### Last Learning Activity
+
+Menampilkan waktu aktivitas belajar terakhir berdasarkan timestamp yang tersimpan.
+
+### Data Integrity
+
+- Jangan mengarang data progres.
+- Jangan mengandalkan angka yang hanya berada di tampilan.
+- Jangan membiarkan pengguna menentukan sendiri nilai achievement melalui input profil.
+- Data hasil belajar sebaiknya berasal dari alur pembelajaran yang divalidasi aplikasi.
+- Jika data belum tersedia, tampilkan empty state yang informatif.
+
+---
+
+## 8. ACHIEVEMENT SYSTEM
+
+Achievement merupakan fitur tambahan yang dapat memperkuat pengalaman RPG.
+
+### Achievement Data
+
+Setiap achievement memiliki:
+- `achievementId`
+- `title`
+- `description`
+- `iconId`
+- `unlockCondition`
+- `unlockedAt`
+
+### Example Achievements
+
+**First Discovery**
+- Kriteria: menyelesaikan lesson pertama.
+- Reward: badge pertama.
+
+**Connector Explorer**
+- Kriteria: menemukan sejumlah connector unik sesuai aturan yang ditetapkan.
+
+**Trial Beginner**
+- Kriteria: menyelesaikan Trial Chamber pertama.
+
+**Archive Explorer**
+- Kriteria: menyelesaikan learning path tertentu.
+
+### Rules
+
+- Achievement tidak boleh diberikan sebelum kriteria terpenuhi.
+- Achievement yang sudah diperoleh tidak boleh hilang akibat pengulangan lesson.
+- Reward harus dijelaskan kepada pengguna.
+- Sistem achievement tidak boleh membuat pengguna harus menyelesaikan tantangan dalam waktu yang tidak realistis.
+- Achievement bersifat edukatif, bukan penilaian akademik resmi.
+
+Jika sistem achievement belum masuk prioritas versi pertama, struktur UI dapat disiapkan tetapi fitur tidak boleh ditampilkan sebagai sudah aktif.
+
+---
+
+## 9. ACCOUNT ACTIONS
+
+### A. Settings
+
+Membuka Settings Screen.
+
+### B. Log Out
+
+Flow:
+1. Pengguna memilih Log Out.
+2. Aplikasi menampilkan konfirmasi.
+3. Pengguna mengonfirmasi.
+4. Firebase Authentication mengakhiri sesi.
+5. Data privat yang tersimpan sementara dalam state aplikasi dibersihkan.
+6. Pengguna diarahkan ke halaman Login.
+
+Jangan menghapus data akun atau progres cloud ketika pengguna logout.
+
+### C. Delete Account
+
+Flow:
+1. Pengguna membuka Account Settings.
+2. Pengguna memilih Delete Account.
+3. Aplikasi menjelaskan konsekuensi penghapusan.
+4. Pengguna harus mengonfirmasi tindakan secara eksplisit.
+5. Jika diperlukan, pengguna melakukan autentikasi ulang.
+6. Akun Firebase Authentication dihapus melalui alur yang aman.
+7. Data Firestore terkait akun dihapus melalui mekanisme yang dirancang untuk penghapusan akun.
+8. Pengguna menerima status keberhasilan atau error.
+
+Penghapusan akun tidak boleh dianggap berhasil hanya karena tombol sudah ditekan. Jika operasi belum selesai, tampilkan status yang sesuai.
+
+---
+
+## 10. FIREBASE DATA MODEL
+
+### User Document
+
+Path:
+
+`users/{uid}`
+
+Fields yang direncanakan:
+- `displayName`
+- `email`
+- `avatarId`
+- `createdAt`
+- `updatedAt`
+- `preferences`
+
+UID berasal dari Firebase Authentication. Jangan menggunakan email sebagai document ID utama karena email dapat berubah.
+
+### Learning Data
+
+Progres belajar, hasil kuis, dan koleksi connector dapat ditempatkan di subcollection pengguna atau struktur koleksi lain yang sesuai kebutuhan.
+
+Contoh:
+
+`users/{uid}/progress/{lessonId}`
+
+Fields:
+- `status`
+- `completedAt`
+- `lastAccessedAt`
+- `updatedAt`
+
+Struktur akhir perlu diselaraskan dengan blueprint pembelajaran dan sistem penilaian.
+
+### Security Requirements
+
+- Pengguna hanya dapat membaca dan mengubah data yang menjadi haknya.
+- Firestore Security Rules harus memeriksa autentikasi dan UID.
+- Validasi field penting dilakukan di rules atau melalui mekanisme backend yang sesuai.
+- Jangan menaruh private service account credentials di frontend.
+- Data profil tidak boleh menjadi tempat pengguna mengubah hasil kuis atau achievement secara bebas.
+- Jika operasi membutuhkan hak administratif, gunakan lingkungan backend tepercaya.
+
+---
+
+## 11. LOADING, ERROR, AND EMPTY STATES
+
+### Loading State
+
+Saat profil dimuat:
+- Tampilkan skeleton atau indikator loading.
+- Hindari menampilkan data pengguna lain atau data lama yang belum tervalidasi.
+- Nonaktifkan tindakan yang belum dapat dilakukan.
+
+### Empty State
+
+Jika pengguna belum memiliki progres:
+- Tampilkan pesan sambutan.
+- Tampilkan tombol Start Learning.
+- Tampilkan statistik awal sebagai nol jika sesuai.
+- Jangan mengarang achievement.
+
+### Error State
+
+Jika profil gagal dimuat:
+- Tampilkan pesan yang mudah dimengerti.
+- Sediakan Retry.
+- Jangan menghapus data secara otomatis.
+
+Jika perubahan profil gagal:
+- Pertahankan input.
+- Tampilkan error.
+- Izinkan pengguna mencoba lagi.
+
+---
+
+## 12. RESPONSIVE BEHAVIOR
+
+### Desktop
+
+- Profil menggunakan layout dua kolom jika ruang memadai.
+- Identity Header berada di bagian atas.
+- Learning Summary dan Achievement Gallery dapat ditempatkan berdampingan.
+- Quick Actions tersedia melalui panel atau navigasi yang jelas.
+
+### Tablet
+
+- Layout dapat berubah menjadi satu atau dua kolom sesuai lebar.
+- Panel tidak boleh terlalu sempit.
+
+### Mobile
+
+- Semua bagian tersusun satu kolom.
+- Avatar dan nama tampil di bagian atas.
+- Statistik memakai grid ringkas.
+- Tombol memiliki area sentuh yang memadai.
+- Modal edit tidak boleh melebihi viewport.
+- Hindari horizontal scrolling yang tidak diperlukan.
+
+---
+
+## 13. ACCEPTANCE CRITERIA
+
+Blueprint 07 dianggap siap diimplementasikan ketika:
+
+1. Profil menampilkan identitas akun yang benar.
+2. Display name dan avatar dapat diubah.
+3. Perubahan profil tersimpan di Firestore.
+4. Profil tetap konsisten setelah pengguna login kembali.
+5. Statistik berasal dari data belajar yang benar.
+6. Achievement hanya terbuka jika syaratnya terpenuhi.
+7. Logout mengakhiri sesi tanpa menghapus progres cloud.
+8. Delete Account memiliki konfirmasi dan penanganan data yang benar.
+9. Loading, empty, dan error states tersedia.
+10. Semua fitur utama dapat digunakan di desktop dan mobile.
+11. Data satu pengguna tidak dapat diakses oleh pengguna lain.
+12. Tampilan tetap konsisten dengan visual identity The Margin.
+
+---
+
+# THE MARGIN
+# SCREEN BLUEPRINT 08 — AUTHENTICATION & FIREBASE INTEGRATION
+
+**Module:** Authentication, Session Management, Cloud Data, and Access Control  
+**Platform:** Responsive Web App / PWA  
+**Technology:** HTML, CSS, JavaScript, Firebase Authentication, Cloud Firestore, Vercel  
+**Status:** Product Blueprint — Pre-Development
+
+---
+
+## 1. PRODUCT PURPOSE
+
+Blueprint 08 menentukan sistem autentikasi dan penyimpanan cloud yang akan digunakan The Margin.
+
+Karena The Margin direncanakan sebagai aplikasi dengan akun pengguna, sistem login harus menjadi fondasi sebelum seluruh halaman pembelajaran dihubungkan dengan data pribadi.
+
+Sistem harus mampu:
+- Mendaftarkan pengguna baru.
+- Mengautentikasi pengguna yang sudah memiliki akun.
+- Menangani sesi login.
+- Memulihkan akses ketika pengguna lupa password.
+- Menghubungkan akun dengan profil dan progres.
+- Menyimpan data di cloud.
+- Melindungi data setiap pengguna.
+- Menangani kondisi jaringan dan error.
+- Menjaga agar halaman privat tidak bisa digunakan tanpa autentikasi.
+
+### Architecture Principle
+
+Frontend bertanggung jawab atas tampilan dan interaksi pengguna.
+
+Firebase Authentication bertanggung jawab atas identitas dan sesi autentikasi.
+
+Cloud Firestore bertanggung jawab atas data aplikasi yang tersimpan di cloud.
+
+Vercel bertanggung jawab atas hosting frontend.
+
+Firebase Security Rules bertanggung jawab membatasi akses data sesuai aturan keamanan.
+
+---
+
+## 2. AUTHENTICATION FLOW
+
+### Application Entry
+
+Ketika aplikasi dibuka:
+
+1. Muat aplikasi dan konfigurasi Firebase.
+2. Inisialisasi Firebase Authentication.
+3. Periksa status autentikasi melalui mekanisme observer yang sesuai.
+4. Tampilkan loading screen selama status belum diketahui.
+5. Jika pengguna sudah login, muat data profil dan kebutuhan awal aplikasi.
+6. Jika pengguna belum login, arahkan ke Authentication Screen.
+7. Jika terjadi error, tampilkan kondisi error yang sesuai.
+
+Jangan langsung menganggap pengguna belum login sebelum pemeriksaan sesi selesai. Hal tersebut dapat menyebabkan pengguna yang sudah login melihat halaman login secara tidak perlu.
+
+### Route Protection
+
+Halaman privat meliputi:
+- The Grand Archive.
+- Book Selection.
+- Interactive Lessons.
+- Trial Chamber.
+- The Scholar’s Journal.
+- Profile & Account Center.
+- Settings.
+
+Jika pengguna belum login:
+- Jangan tampilkan data privat.
+- Arahkan ke halaman Login.
+- Setelah login berhasil, pengguna dapat masuk ke halaman tujuan yang diizinkan.
+
+Aplikasi juga harus memvalidasi akses data melalui Firebase Security Rules. Menyembunyikan halaman di frontend saja tidak cukup untuk melindungi database.
+
+---
+
+## 3. AUTHENTICATION SCREENS
+
+### Screen A — Welcome / Login
+
+Komponen:
+
+**Brand Header**
+- Logo The Margin.
+- Nama produk.
+- Tagline: Make Your Ideas Flow.
+
+**Login Form**
+- Email.
+- Password.
+- Toggle Show/Hide Password.
+- Forgot Password.
+- Tombol Sign In.
+
+**Alternative Authentication**
+- Continue with Google.
+
+**Secondary Navigation**
+- Create an Account.
+- Link ke informasi privasi bila diperlukan.
+
+### Visual Direction
+
+Login harus terasa seperti pintu masuk menuju The Enchanted Archive.
+
+Gunakan:
+- Midnight navy sebagai background utama.
+- Antique gold untuk tombol utama.
+- Parchment atau panel terang untuk form jika meningkatkan keterbacaan.
+- Ilustrasi environment yang tidak menghalangi form.
+- Ornamen fantasy secukupnya.
+
+Login tidak boleh menjadi halaman yang penuh dekorasi tetapi sulit digunakan.
+
+### Login Validation
+
+Email:
+- Wajib diisi.
+- Format harus valid.
+- Spasi yang tidak diperlukan dibersihkan.
+
+Password:
+- Wajib diisi.
+- Tidak boleh otomatis diubah atau dipotong oleh frontend.
+- Dapat ditampilkan atau disembunyikan melalui kontrol yang jelas.
+
+### Login Result
+
+Jika berhasil:
+- Perbarui status autentikasi.
+- Muat profil pengguna.
+- Arahkan ke halaman tujuan.
+- Jika tidak ada tujuan sebelumnya, buka The Grand Archive.
+
+Jika gagal:
+- Tampilkan pesan yang relevan.
+- Jangan menghapus email yang sudah diinput.
+- Jangan menampilkan detail teknis sensitif.
+- Berikan kesempatan untuk mencoba kembali.
+
+---
+
+## 4. SCREEN B — CREATE ACCOUNT
+
+### Purpose
+
+Memungkinkan pengguna membuat akun The Margin.
+
+### Form Fields
+
+**Display Name**
+- Nama yang akan ditampilkan pada profil.
+- Wajib diisi.
+- Memiliki batas panjang yang ditetapkan.
+
+**Email**
+- Wajib diisi.
+- Format harus valid.
+
+**Password**
+- Wajib diisi.
+- Mengikuti kebijakan password yang ditentukan.
+- Memiliki indikator persyaratan jika diperlukan.
+
+**Confirm Password**
+- Harus sama dengan password.
+- Validasi dilakukan sebelum permintaan pembuatan akun dikirim.
+
+**Terms & Privacy**
+- Pengguna diberi akses ke informasi privasi.
+- Jika persetujuan formal diperlukan, mekanisme persetujuan harus dirancang secara eksplisit.
+
+### Registration Flow
+
+1. Pengguna membuka Create Account.
+2. Pengguna mengisi seluruh field.
+3. Frontend memvalidasi input.
+4. Firebase Authentication membuat akun menggunakan email dan password.
+5. Aplikasi memperoleh UID akun.
+6. Aplikasi membuat dokumen profil awal di Firestore.
+7. Jika email verification diaktifkan, kirim email verifikasi.
+8. Tampilkan status yang sesuai.
+9. Setelah alur yang diperlukan selesai, pengguna diarahkan ke The Grand Archive.
+
+### Duplicate Account Handling
+
+Jika email sudah terdaftar:
+- Jangan membuat akun duplikat.
+- Tampilkan pesan bahwa pengguna dapat login atau menggunakan alur pemulihan password.
+- Hindari menghapus data atau mengganti akun yang sudah ada.
+
+### Partial Failure Handling
+
+Pembuatan akun Authentication dan pembuatan profil Firestore merupakan operasi yang berbeda.
+
+Jika akun berhasil dibuat tetapi pembuatan dokumen profil gagal:
+- Jangan menganggap seluruh proses sukses.
+- Tampilkan status yang dapat dipahami.
+- Sediakan mekanisme retry atau pemulihan untuk pembuatan profil.
+- Jangan membuat akun baru lagi hanya karena pembuatan profil mengalami kegagalan.
+
+Aplikasi perlu memastikan bahwa pengguna yang sudah terdaftar tetap bisa melanjutkan proses pembuatan profilnya.
+
+---
+
+## 5. SCREEN C — FORGOT PASSWORD
+
+### Purpose
+
+Membantu pengguna memulihkan akses ketika lupa password.
+
+### Screen Components
+
+- Judul: Reset Your Password.
+- Input email.
+- Tombol Send Reset Link.
+- Tombol kembali ke Login.
+- Pesan status pengiriman.
+
+### Interaction Flow
+
+1. Pengguna membuka Forgot Password.
+2. Memasukkan email.
+3. Aplikasi memvalidasi format.
+4. Firebase mengirim instruksi reset password melalui mekanisme yang tersedia.
+5. Aplikasi menampilkan pesan hasil.
+
+Jangan pernah meminta pengguna mengirim password lama melalui email atau menyimpannya ke database sendiri.
+
+Pesan kepada pengguna harus mengikuti kebijakan keamanan Firebase dan tidak membocorkan informasi akun secara berlebihan.
+
+---
+
+## 6. GOOGLE SIGN-IN
+
+Google Sign-in merupakan metode autentikasi alternatif.
+
+### Requirements
+
+- Google provider diaktifkan dalam Firebase Console.
+- Domain aplikasi dikonfigurasi sesuai kebutuhan Firebase.
+- OAuth flow bekerja di lingkungan deployment.
+- Aplikasi menangani pembatalan login.
+- Aplikasi menangani akun yang sudah terhubung dengan provider lain.
+- Setelah autentikasi berhasil, aplikasi menggunakan UID Firebase untuk mengakses profil dan progres.
+
+Google Sign-in tidak boleh mengabaikan route protection atau aturan akses Firestore.
+
+Pengguna yang login menggunakan Google dan pengguna yang login menggunakan email harus memperoleh struktur profil yang konsisten.
+
+---
+
+## 7. SESSION MANAGEMENT
+
+### Session Persistence
+
+Aplikasi harus menggunakan mekanisme persistence Firebase Authentication yang sesuai dengan perilaku PWA yang ditargetkan.
+
+Ketika pengguna:
+- Membuka aplikasi kembali.
+- Melakukan refresh halaman.
+- Membuka halaman lain di domain yang sama.
+- Kembali setelah menutup browser.
+
+Status login ditentukan oleh Firebase Authentication, bukan oleh variabel frontend buatan sendiri.
+
+### Logout
+
+Logout harus:
+1. Meminta konfirmasi jika diperlukan.
+2. Memanggil proses sign-out Firebase.
+3. Membersihkan state privat yang berada di memori aplikasi.
+4. Menghentikan listener yang tidak lagi diperlukan.
+5. Mengarahkan pengguna ke Login.
+
+Logout tidak menghapus dokumen profil atau progres yang tersimpan di cloud.
+
+### Session Error
+
+Jika sesi tidak lagi valid:
+- Hentikan operasi privat.
+- Perbarui status autentikasi.
+- Arahkan pengguna ke Login jika diperlukan.
+- Hindari menampilkan data akun sebelumnya setelah sesi berakhir.
+
+---
+
+## 8. CLOUD FIRESTORE DATA ARCHITECTURE
+
+### User Profile
+
+Path yang direncanakan:
+
+`users/{uid}`
+
+Contoh field:
+- `displayName`
+- `avatarId`
+- `email`
+- `createdAt`
+- `updatedAt`
+- `preferences`
+
+Data email pada dokumen profil harus dikelola secara konsisten dengan Firebase Authentication. Jika ada perbedaan atau email berubah, aplikasi harus memiliki aturan sinkronisasi yang jelas.
+
+### Lesson Progress
+
+Path contoh:
+
+`users/{uid}/progress/{lessonId}`
+
+Fields:
+- `status`
+- `completedAt`
+- `lastAccessedAt`
+- `updatedAt`
+
+Status dapat berupa:
+- `not_started`
+- `in_progress`
+- `completed`
+
+Tidak semua status harus disimpan sebagai dokumen sejak awal. Struktur dapat disesuaikan agar pembacaan data tetap efisien.
+
+### Quiz Results
+
+Path contoh:
+
+`users/{uid}/results/{resultId}`
+
+Fields:
+- `quizId`
+- `score`
+- `totalQuestions`
+- `attemptNumber`
+- `completedAt`
+
+Hasil latihan harus mempunyai hubungan yang jelas dengan soal atau quiz yang dikerjakan.
+
+Jika validitas skor penting, frontend tidak boleh dipercaya sebagai satu-satunya pihak yang menentukan hasil. Untuk proyek statis sederhana, batasan ini perlu dijelaskan dan disesuaikan dengan tingkat keamanan yang dibutuhkan.
+
+### Connector Collection
+
+Path contoh:
+
+`users/{uid}/collection/{connectorId}`
+
+Fields:
+- `connectorId`
+- `discoveredAt`
+- `masteryStatus`
+
+Connector unik tidak boleh dihitung berkali-kali hanya karena pengguna membuka lesson yang sama berulang kali.
+
+### Learning Preferences
+
+Preferensi dapat disimpan pada dokumen pengguna, misalnya:
+- `reducedMotion`
+- `soundEnabled`
+- `selectedAvatarId`
+- Preferensi tampilan yang benar-benar didukung aplikasi.
+
+Jangan menyimpan preferensi yang belum mempunyai fungsi nyata.
+
+---
+
+## 9. FIRESTORE SECURITY RULES
+
+Keamanan data harus dirancang bersamaan dengan model database.
+
+### Minimum Requirements
+
+- Request yang mengakses data privat harus terautentikasi.
+- Pengguna hanya boleh membaca data yang menjadi haknya.
+- Pengguna hanya boleh menulis data sesuai aturan yang ditentukan.
+- UID dokumen harus sesuai dengan identitas pengguna yang sedang login.
+- Field yang boleh diubah harus dibatasi.
+- Validasi tipe data dan format field penting diterapkan.
+- Pengguna tidak boleh memodifikasi field administratif yang tidak semestinya dapat diubah.
+- Koleksi hasil belajar dan achievement tidak boleh dapat diubah tanpa batas.
+
+### Important Distinction
+
+Frontend route protection mengatur pengalaman pengguna.
+
+Firestore Security Rules mengatur izin akses database.
+
+Keduanya wajib diterapkan. Jangan mengandalkan pemeriksaan frontend sebagai perlindungan database.
+
+### Testing
+
+Security Rules harus diuji dengan setidaknya dua identitas berbeda.
+
+Pengujian harus memastikan:
+- User A dapat membaca data miliknya.
+- User B dapat membaca data miliknya.
+- User A tidak dapat membaca data privat User B.
+- User A tidak dapat mengubah profil User B.
+- Request tanpa autentikasi ditolak untuk data privat.
+
+---
+
+## 10. DATA SYNCHRONIZATION
+
+### Purpose
+
+Memastikan progres pengguna dapat diakses dari perangkat lain setelah login menggunakan akun yang sama.
+
+### Initial Data Load
+
+Setelah autentikasi berhasil:
+1. Ambil UID dari sesi Firebase.
+2. Ambil dokumen profil.
+3. Muat data progres yang diperlukan.
+4. Muat preferensi.
+5. Bangun state aplikasi berdasarkan data yang berhasil dimuat.
+6. Buka The Grand Archive setelah keadaan awal siap.
+
+### Saving Progress
+
+Setelah event penting:
+- Lesson dimulai.
+- Lesson selesai.
+- Quiz diselesaikan.
+- Connector ditemukan.
+- Preferensi diubah.
+- Profil diedit.
+
+Aplikasi menyimpan data yang relevan ke Firestore.
+
+### Network Failure
+
+Jika koneksi gagal:
+- Tampilkan status penyimpanan yang jelas.
+- Jangan mengklaim data sudah tersimpan jika belum dikonfirmasi.
+- Tangani retry sesuai mekanisme yang digunakan.
+- Hindari penulisan berulang yang menghasilkan data duplikat.
+- Gunakan ID dokumen yang stabil untuk data yang secara logis hanya boleh ada satu.
+
+Firestore memiliki kemampuan offline tertentu, tetapi implementasi, cache, dan status sinkronisasinya harus diuji secara khusus. Aplikasi tidak boleh menganggap setiap operasi sudah tersinkron hanya karena UI berubah.
+
+---
+
+## 11. ACCOUNT DELETION
+
+Penghapusan akun harus memperhitungkan Firebase Authentication dan data Firestore.
+
+### Flow
+
+1. Pengguna membuka Account Settings.
+2. Memilih Delete Account.
+3. Aplikasi menampilkan penjelasan konsekuensi.
+4. Pengguna memberikan konfirmasi eksplisit.
+5. Jika diperlukan, Firebase meminta autentikasi ulang.
+6. Sistem menghapus data yang terkait sesuai kebijakan penghapusan.
+7. Akun Authentication dihapus melalui alur yang aman.
+8. Aplikasi membersihkan state dan mengakhiri sesi.
+9. Pengguna melihat hasil proses.
+
+### Technical Considerations
+
+Penghapusan akun Authentication tidak otomatis menjamin semua dokumen dalam subcollection Firestore terhapus.
+
+Karena itu, desain harus menyediakan mekanisme penghapusan data yang menyeluruh, misalnya melalui backend tepercaya atau proses administratif yang aman.
+
+Jangan memberikan hak administratif kepada frontend untuk menghapus data pengguna lain.
+
+---
+
+## 12. FIREBASE CONFIGURATION
+
+Sebelum implementasi, proyek Firebase harus disiapkan.
+
+### Setup Requirements
+
+- Buat Firebase project.
+- Daftarkan web app.
+- Aktifkan metode Authentication yang dipilih.
+- Buat Cloud Firestore database.
+- Konfigurasikan Security Rules.
+- Tambahkan domain deployment yang dibutuhkan.
+- Siapkan konfigurasi environment sesuai cara build yang dipilih.
+- Uji koneksi lokal dan deployment.
+
+### Credential Safety
+
+Konfigurasi Firebase web yang digunakan oleh frontend bukanlah pengganti sistem otorisasi. Keamanan tetap bergantung pada Security Rules dan konfigurasi provider yang benar.
+
+Private service account keys, server credentials, dan rahasia administratif tidak boleh dimasukkan ke source code frontend atau repository publik.
+
+---
+
+## 13. VERCEL DEPLOYMENT REQUIREMENTS
+
+The Margin akan di-deploy melalui Vercel.
+
+### Requirements
+
+- Build atau file frontend dapat dijalankan oleh platform.
+- Firebase Authentication berjalan di domain deployment.
+- Domain diizinkan oleh konfigurasi Firebase.
+- OAuth redirect bekerja di production.
+- Route refresh tidak menyebabkan halaman aplikasi gagal dimuat.
+- HTTPS tersedia untuk mendukung pengalaman PWA.
+- Service worker, jika digunakan, tidak menyimpan data privat secara tidak aman.
+- Perubahan konfigurasi Firebase diikuti pengujian ulang.
+
+Domain proyek mengikuti nama deployment yang dipilih dan ketersediaannya, bukan dijamin tersedia hanya karena nama sudah direncanakan.
+
+---
+
+## 14. ERROR HANDLING
+
+### Authentication Errors
+
+Contoh kondisi:
+- Email tidak valid.
+- Password tidak sesuai.
+- Akun belum terdaftar.
+- Email sudah digunakan.
+- Login dibatalkan.
+- Jaringan gagal.
+- Provider belum dikonfigurasi.
+
+Tampilkan pesan yang jelas dan tindakan berikutnya yang relevan.
+
+### Firestore Errors
+
+Contoh kondisi:
+- Permission denied.
+- Profil belum tersedia.
+- Koneksi terputus.
+- Penyimpanan gagal.
+- Data tidak sesuai format.
+
+Aplikasi harus membedakan antara loading, empty state, dan error state.
+
+Jangan menampilkan empty state ketika sebenarnya permintaan data gagal.
+
+### Retry Behavior
+
+Retry hanya boleh dijalankan untuk operasi yang aman diulang atau yang sudah memiliki mekanisme pencegahan duplikasi.
+
+---
+
+## 15. ACCESSIBILITY & RESPONSIVENESS
+
+- Form dapat digunakan dengan keyboard.
+- Setiap field mempunyai label yang jelas.
+- Pesan error terkait dengan field yang bermasalah.
+- Tombol mempunyai focus state yang terlihat.
+- Password dapat ditampilkan atau disembunyikan melalui kontrol yang dapat diakses.
+- Kontras teks memenuhi kebutuhan keterbacaan.
+- Tampilan menyesuaikan desktop dan mobile.
+- Loading state tidak menyebabkan layout bergeser secara berlebihan.
+- Pengguna dapat memahami hasil login tanpa bergantung pada animasi atau warna saja.
+
+---
+
+## 16. TESTING PLAN
+
+### Authentication Testing
+
+- Pendaftaran akun baru.
+- Login dengan akun yang benar.
+- Login dengan kredensial yang salah.
+- Email yang sudah digunakan.
+- Reset password.
+- Google Sign-in jika diaktifkan.
+- Refresh halaman ketika login.
+- Logout.
+- Sesi kedaluwarsa.
+- Penanganan koneksi gagal.
+
+### Data Testing
+
+- Pembuatan profil.
+- Pengubahan profil.
+- Penyimpanan progress.
+- Pemulihan progress setelah login kembali.
+- Sinkronisasi pada perangkat lain.
+- Penanganan profil yang belum ada.
+- Penanganan kegagalan penyimpanan.
+
+### Security Testing
+
+- Akses tanpa login.
+- Akses data oleh pengguna yang berbeda.
+- Perubahan field yang tidak diizinkan.
+- Penolakan request yang melanggar Security Rules.
+- Penghapusan akun dan data terkait.
+
+### Deployment Testing
+
+- Pengujian lokal.
+- Pengujian production di Vercel.
+- Pemeriksaan domain Authentication.
+- Pengujian redirect OAuth.
+- Pengujian refresh route.
+- Pengujian pengalaman mobile.
+
+---
+
+## 17. ACCEPTANCE CRITERIA
+
+Blueprint 08 dinyatakan siap diimplementasikan jika:
+
+1. Pengguna dapat membuat akun.
+2. Pengguna dapat login dan logout.
+3. Reset password berfungsi jika fitur tersebut diaktifkan.
+4. Google Sign-in berfungsi jika provider dipilih.
+5. Status autentikasi dipulihkan dengan benar.
+6. Halaman privat dilindungi.
+7. Profil dibuat dan dikaitkan dengan UID.
+8. Progress belajar disimpan ke cloud.
+9. Progress dapat dipulihkan setelah login kembali.
+10. Data dapat disinkronkan lintas perangkat.
+11. Security Rules mencegah akses silang antar-akun.
+12. Kegagalan jaringan ditangani dengan benar.
+13. Penghapusan akun mempunyai alur dan pembersihan data yang tepat.
+14. Aplikasi dapat berjalan pada domain Vercel.
+15. Semua alur penting diuji di desktop dan mobile.
+
+---
+
+## 18. IMPLEMENTATION PRIORITY
+
+### P0 — Required
+
+- Firebase Authentication.
+- Email/password registration and login.
+- Session management.
+- Route protection.
+- Profile creation.
+- Cloud Firestore.
+- Basic progress synchronization.
+- Security Rules.
+- Logout.
+- Loading and error states.
+
+### P1 — Important
+
+- Forgot password.
+- Edit profile.
+- Avatar selection.
+- Google Sign-in.
+- Achievement data.
+- Data sync status.
+- Account deletion flow.
+
+### P2 — Enhancement
+
+- Advanced avatar customization.
+- More elaborate achievement animations.
+- Additional account personalization.
+- Enhanced offline behavior.
+
+Prioritas akhir perlu disesuaikan dengan persyaratan proyek dan waktu implementasi. Fitur yang ditampilkan sebagai tersedia harus benar-benar berfungsi.
+
+---
+
+# BLUEPRINT 07–08 COMPLETION GOAL
+
+Setelah kedua modul diimplementasikan, The Margin harus mempunyai sistem identitas dan autentikasi yang terintegrasi, profil yang konsisten dengan data belajar, serta penyimpanan cloud yang dapat digunakan lintas perangkat.
+
+Pengguna dapat mendaftar, masuk, belajar, menyimpan progres, melihat pencapaian, mengubah profil, mengatur preferensi, dan keluar dari akun tanpa kehilangan progres cloud.
+
+Semua fitur harus mengikuti prinsip utama The Margin: **immersive fantasy experience, clear academic learning, reliable user data, and secure account access.**

@@ -1,0 +1,6 @@
+{
+  "name": "CONNEXT — The Margin",
+  "description": "An interactive academic writing and linking words archive set inside The Enchanted Archive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

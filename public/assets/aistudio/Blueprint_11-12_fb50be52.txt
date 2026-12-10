@@ -1,0 +1,673 @@
+WKWKWK iyaaa 😭 nih lanjut, **Blueprint 11 — Overall User Flow CONNEXT: The Margin**, lengkap dari pengguna pertama kali masuk sampai progres belajarnya tersimpan.
+
+# **BLUEPRINT 11 — OVERALL USER FLOW**
+
+Project: CONNEXT · Product: The Margin · Phase: Pre-Development · Status: Blueprint
+
+## **11.1 — Peta perjalanan pengguna secara keseluruhan**
+
+**Open The Margin**
+
+PWA dibuka melalui browser atau ikon aplikasi
+
+**Check Authentication Session**
+
+Periksa status login melalui Firebase Auth
+
+**Belum login**
+
+Login / Sign Up
+
+**Sudah login**
+
+Muat profil pengguna
+
+**Profile & Onboarding Check**
+
+Pastikan profil tersedia dan status onboarding terbaca
+
+**Grand Archive**
+
+Pusat navigasi dunia The Margin
+
+**Choose a Book**
+
+Empat buku utama dan aktivitas belajar
+
+**Learn · Practice · Reflect**
+
+Belajar, mengerjakan latihan, atau menulis jurnal
+
+**Save Progress**
+
+Simpan data melalui Firestore sesuai aturan akses
+
+Kembali ke Grand Archive, Profile, atau aktivitas terakhir.
+
+## **11.2 — Flow pengguna baru**
+
+Pengguna yang belum memiliki akun menjalani alur berikut:
+
+01
+
+### **Landing / Welcome**
+
+Pengguna mengenal The Margin.
+
+02
+
+### **Sign Up**
+
+Mengisi display name, email, dan password atau menggunakan Google.
+
+03
+
+### **Firebase Authentication**
+
+Akun dibuat dan identitas diverifikasi sesuai metode login.
+
+04
+
+### **Create Scholar Profile**
+
+Profil awal dibuat berdasarkan UID.
+
+05
+
+### **First-Time Onboarding**
+
+Pengguna mengenal navigasi dan cara menjelajah.
+
+06
+
+### **Grand Archive**
+
+Pengguna memilih buku dan mulai belajar.
+
+**Aturan penting:**
+
+- Profil dibuat dengan UID dari Firebase Authentication, bukan berdasarkan nama atau email.
+- Proses pembuatan profil harus menangani kegagalan dan bisa dilanjutkan tanpa membuat dokumen duplikat.
+- Jika onboarding sudah selesai, pengguna tidak perlu mengulanginya.
+- Jika onboarding dilewati, status tersebut tetap diperlakukan secara konsisten ketika aplikasi dibuka kembali.
+
+## **11.3 — Flow pengguna lama**
+
+**Open PWA**
+
+Pengguna membuka The Margin.
+
+**Restore / Check Session**
+
+Firebase Auth menentukan apakah pengguna masih terautentikasi.
+
+**Load User Profile**
+
+Aplikasi membaca profil dan preferensi.
+
+**Load Learning Progress**
+
+Aplikasi mengambil progres yang diperlukan untuk halaman.
+
+**Grand Archive**
+
+Pengguna melanjutkan perjalanan belajarnya.
+
+Pengguna sebaiknya bisa melanjutkan modul terakhir yang dikerjakan, tetapi posisi terakhir tidak boleh dianggap sebagai modul selesai secara otomatis.
+
+## **11.4 — Flow empat buku utama**
+
+[Cozy Candle-Lit Wooden Desk: A Scholarly Elegance](https://images.openai.com/static-rsc-4/PBkxgZvji1lsQrzMofShX27Fb8xZLpYskO7P_xqilZI5PUInAe4ydM0PzVdmGcn-eA0e1Tvk4WcWW7L3Cld_HkLa8iDEHG3e5ZTm8AkJURoFRn3mSyyc9r-h1rfonBfo7DW7hXrV6fDTJ9LJiYxA0s3rx3pyanqVJgZzW390J9M?purpose=inline)
+
+**The Foundations**
+
+Grand Archive → buka buku → pilih materi → pelajari materi → selesaikan aktivitas → simpan progres modul → kembali ke buku.
+
+[The Red Report Karys  – Trendix](https://images.openai.com/static-rsc-4/TXQoDKsiHsGMnhfGfkkguj11MXrxS-PCwethwYKvRHvUf8CxFyRuAPZ-8Mn-VXmjwA36W8owdN5fxn6c5uZDQQPLnye0_Z_OTgLGJ-P-fGtSfsQn-PhiV4OV7Z7v_-fhDIotVNy_0BOQBvOh5OUd9yiJbgnMopJMZ-vVDVd4vh8?purpose=inline)
+
+**The Art of Connection**
+
+Grand Archive → pilih materi → pelajari konsep komunikasi → lakukan aktivitas → simpan status penyelesaian.
+
+[The Time Travelling Theatre Company | Murder Mystery | Chichester, UK](https://images.openai.com/static-rsc-4/Jg4VLDxxv5h5dg2gRKZXotWsqcv-QbMVjdqWgrEEje7zM8b0rIju8S34BlQWW4x8LQqQrUl5V9q-gIbCcTzi4tdQ8rJ3K9N4_yCtNNa1h5q-DXFqElUtjVat9bQpCq6Zk-6iFjDQXBMsnvE04ou1__8TCFAasOEh4Z0PTqWzJfA?purpose=inline)
+
+**The Writer’s Challenge**
+
+Grand Archive → pilih tantangan → tulis jawaban → simpan draft → submit → lihat hasil atau feedback → simpan riwayat percobaan.
+
+[Tree of Life Leather Journal – 200 Deckle Pages | Leather Village](https://images.openai.com/static-rsc-4/HrvQGh66vLRJkEkXdCVLm2zDRTbn0cfU6BH9qKED82M_esrLgDqri50M2C7FQHKiXHfbfRbryzk4NQ8XuS2IhmR4AtBSd3UyJgJytua12FKaMJd2x02JO5EeFSzzJf7IqQ5bYlbokzrzE14an8YYX8kwpiwNz5zMX5ePXrNI9p8?purpose=inline)
+
+**Scholar’s Journal**
+
+Grand Archive → buka jurnal → buat catatan → edit atau arsipkan → simpan perubahan → kembali ke daftar jurnal.
+
+Detail modul, aturan penilaian, dan prasyarat penyelesaian tetap harus mengikuti spesifikasi konten masing-masing buku. Flow ini menetapkan perjalanan pengguna, bukan menentukan isi materi baru.
+
+## **11.5 — Flow Profile dan Settings**
+
+**Profile**
+
+Lihat identitas Scholar, pencapaian, dan ringkasan progres.
+
+Edit Profile → validasi perubahan → simpan ke Firestore → perbarui UI.
+
+**Settings**
+
+Kelola preferensi, akun, keamanan, dan sesi.
+
+Change Preferences → validasi → simpan → terapkan preferensi.
+
+Logout → Firebase sign-out → kembali ke halaman autentikasi.
+
+Navigasi dari Profile dan Settings harus menyediakan jalan kembali yang konsisten. Setelah logout, halaman privat tidak boleh tetap menampilkan data lama seolah-olah pengguna masih login.
+
+## **11.6 — Error flows dan kondisi alternatif**
+
+Blueprint user flow juga harus mencakup kegagalan, bukan hanya jalur ideal.
+
+| Kondisi                             | Alur yang ditetapkan                                               |
+| ----------------------------------- | ------------------------------------------------------------------ |
+| Login gagal                         | Tetap di halaman login dan tampilkan pesan yang sesuai             |
+| Session tidak valid                 | Hentikan akses privat dan minta autentikasi ulang                  |
+| Profil belum ada                    | Coba inisialisasi profil secara aman atau tampilkan recovery state |
+| Firestore gagal dimuat              | Tampilkan error dan tombol retry                                   |
+| Internet terputus                   | Tampilkan status koneksi dan data cache yang tersedia              |
+| Penyimpanan ditolak                 | Jangan menandai perubahan sebagai tersimpan                        |
+| Pengguna membatalkan Google Sign-In | Kembali ke halaman sebelumnya tanpa error fatal                    |
+| Submit dilakukan berulang kali      | Cegah operasi ganda atau tangani secara idempoten                  |
+| Akun logout                         | Bersihkan state privat dari UI dan navigasi ke halaman publik      |
+
+Untuk operasi yang mungkin terulang akibat retry, gunakan ID dokumen dan logika penulisan yang konsisten. Ini membantu menghindari duplikasi jurnal, percobaan, atau pencapaian.
+
+## **11.7 — Aturan navigasi global**
+
+1. Halaman publik hanya boleh menampilkan informasi yang memang ditujukan untuk publik.
+2. Halaman privat menunggu status autentikasi diketahui sebelum menampilkan data pengguna.
+3. Semua navigasi ke buku dan aktivitas mempertahankan konteks yang relevan, seperti ID modul.
+4. Progres dibaca dari sumber data yang konsisten, bukan dari nilai UI yang belum tersimpan.
+5. Tombol Back tidak boleh menyebabkan pengiriman form atau pembuatan data berulang.
+6. Setelah logout, navigasi kembali ke halaman privat harus tetap ditolak.
+7. Loading, empty state, error state, dan success state dirancang untuk setiap operasi penting.
+
+## **11.8 — Kriteria penerimaan Blueprint 11**
+
+### **User Flow Checklist**
+
+0/8
+
+Alur pengguna baru dari Sign Up sampai Grand Archive
+
+Alur pengguna lama dan pemulihan session
+
+Navigasi lengkap empat buku utama
+
+Flow penyimpanan progres dan riwayat latihan
+
+Flow Profile, Settings, dan logout
+
+Penanganan jaringan, autentikasi, dan database error
+
+Aturan akses halaman privat
+
+Penanganan retry dan operasi duplikat
+
+Salin checklist
+
+Checklist ini dapat digunakan saat audit desain dan pengujian implementasi.
+
+# **Hasil Blueprint 11**
+
+Sekarang kita sudah memiliki rancangan perjalanan pengguna dari pembukaan aplikasi sampai login, onboarding, pembelajaran, penyimpanan progres, pengelolaan akun, dan logout.
+
+Tahap berikutnya adalah **BLUEPRINT 12 — Technical Blueprint**, yang menyatukan semua keputusan sebelumnya ke dalam arsitektur implementasi: struktur folder, pembagian komponen, routing, state management, integrasi Firebase, konfigurasi Vercel, keamanan, serta urutan coding dan pengujian.
+
+Blueprint 12 akan menjadi dasar teknis terakhir sebelum kita mulai mengaudit source code CONNEXT dan mengimplementasikan fitur satu per satu.
+
+Okeee, sekarang kita masuk ke blueprint terakhir sebelum coding dimulai. 🔥
+
+# **BLUEPRINT 12 — TECHNICAL BLUEPRINT**
+
+Project: CONNEXT · Product: The Margin · Phase: Pre-Development Architecture
+
+Tujuan blueprint ini adalah menyatukan Blueprint 01–11 menjadi satu rancangan teknis yang bisa diterapkan pada source code yang sudah kamu buat melalui **AI Studio → GitHub → Vercel**, dengan Firebase sebagai backend autentikasi dan database.
+
+Prinsip pentingnya: kita tidak akan langsung membongkar atau menulis ulang project yang sudah ada. Kita audit struktur aktualnya terlebih dahulu, lalu menyesuaikan implementasi dengan arsitektur yang sudah disepakati.
+
+## **12.1 — Arsitektur sistem**
+
+**Frontend — The Margin PWA**
+
+UI, navigasi, animasi, interaksi, state tampilan
+
+**Application Layer**
+
+Routing, autentikasi, layanan data, validasi, dan pengelolaan state
+
+**Firebase Auth**
+
+Identitas dan sesi pengguna
+
+**Cloud Firestore**
+
+Profil dan progres belajar
+
+**GitHub**
+
+**Vercel**
+
+Version control, build, deployment, dan hosting frontend.
+
+Pembagian tanggung jawabnya:
+
+- **Frontend:** menampilkan dunia The Margin dan interaksi pengguna.
+- **Application layer:** mengatur perpindahan halaman, validasi, dan komunikasi ke Firebase.
+- **Firebase:** mengelola identitas dan menyimpan data.
+- **Security Rules:** memutuskan apakah akses database diizinkan.
+- **GitHub dan Vercel:** mengelola source code serta distribusi versi aplikasi.
+
+Frontend tidak boleh dianggap sebagai tempat yang aman untuk menyimpan rahasia atau menentukan sendiri izin akses data.
+
+## **12.2 — Technology stack**
+
+Berikut stack yang direkomendasikan untuk The Margin. Ini adalah target arsitektur, bukan klaim bahwa semua teknologi ini sudah digunakan di repository kamu.
+
+| Bagian          | Rekomendasi                                          | Fungsi                            |
+| --------------- | ---------------------------------------------------- | --------------------------------- |
+| UI              | React + TypeScript                                   | Komponen dan halaman              |
+| Build tool      | Vite, jika sesuai dengan project saat ini            | Build aplikasi web                |
+| Styling         | CSS atau sistem styling yang sudah ada               | Tema visual dan responsivitas     |
+| Routing         | React Router, jika dibutuhkan oleh struktur aplikasi | Navigasi dan halaman privat       |
+| Authentication  | Firebase Auth                                        | Login, registrasi, dan session    |
+| Database        | Cloud Firestore                                      | Profil dan progres                |
+| Hosting         | Vercel                                               | Deployment frontend               |
+| Version control | GitHub                                               | Riwayat perubahan kode            |
+| PWA             | Web App Manifest + Service Worker                    | Instalasi dan pengalaman aplikasi |
+
+**Aturan utama:** jangan mengganti framework, sistem styling, atau library yang sudah berjalan dengan baik hanya karena ada rekomendasi di atas. Kita harus memeriksa `package.json`, struktur `src`, dan konfigurasi build terlebih dahulu.
+
+## **12.3 — Struktur folder proyek**
+
+Jika project saat ini memakai React, TypeScript, dan Vite, struktur target yang disarankan adalah sebagai berikut.
+
+**connext/**
+
+src/app/
+
+Routing, providers, dan konfigurasi aplikasi
+
+src/components/
+
+Komponen UI yang digunakan ulang
+
+src/features/auth/
+
+Login, Sign Up, reset password
+
+src/features/archive/
+
+Grand Archive dan navigasi buku
+
+src/features/foundations/
+
+Fitur The Foundations
+
+src/features/connection/
+
+Fitur The Art of Connection
+
+src/features/writers-challenge/
+
+Editor dan latihan menulis
+
+src/features/journal/
+
+Scholar’s Journal
+
+src/features/profile/
+
+Profil Scholar dan pencapaian
+
+src/features/settings/
+
+Preferensi, akun, dan logout
+
+src/lib/firebase/
+
+Inisialisasi Firebase dan akses SDK
+
+src/services/
+
+Operasi data dan aturan bisnis
+
+src/hooks/
+
+Custom React hooks
+
+src/types/
+
+Tipe data TypeScript
+
+src/utils/
+
+Helper dan fungsi murni
+
+src/styles/
+
+Token desain dan stylesheet global
+
+public/
+
+Aset statis dan file PWA
+
+File root yang perlu diperiksa mencakup `package.json`, file lock dependency, konfigurasi Vite, `tsconfig`, konfigurasi deployment, dan file entry point aplikasi.
+
+Folder di atas adalah usulan pemisahan tanggung jawab. Tidak harus dibuat semuanya sekaligus, dan kita tidak perlu memindahkan file sebelum mengetahui struktur yang sekarang.
+
+## **12.4 — Pembagian tanggung jawab kode**
+
+Supaya kode tidak menumpuk di satu file, setiap lapisan mempunyai tanggung jawab jelas.
+
+**Components & Pages**
+
+Menampilkan UI, menerima input, dan mengatur tampilan loading, error, empty, serta success state. Tidak berisi aturan akses database.
+
+**Routing & Auth Guard**
+
+Menentukan halaman yang boleh dibuka dan menangani transisi ketika status login berubah.
+
+**Services & Repository**
+
+Menangani operasi Firestore, pemetaan data, query, dan pembaruan dokumen.
+
+**Validation & Security**
+
+Memvalidasi input, membatasi perubahan yang diizinkan, dan mengandalkan Security Rules untuk melindungi data di server.
+
+Contohnya, halaman Scholar’s Journal tidak seharusnya mengatur seluruh detail query Firestore secara langsung. Halaman memanggil service jurnal, service menangani operasi data, lalu hasilnya dikembalikan ke UI.
+
+## **12.5 — Sistem routing**
+
+Rute berikut adalah rancangan awal yang harus dicocokkan dengan delapan bagian UI/UX sebelumnya.
+
+| Route                      | Halaman                | Akses  |
+| -------------------------- | ---------------------- | ------ |
+| `/`                        | Welcome / entry point  | Publik |
+| `/login`                   | Login                  | Publik |
+| `/signup`                  | Sign Up                | Publik |
+| `/forgot-password`         | Reset password         | Publik |
+| `/archive`                 | Grand Archive          | Privat |
+| `/books/foundations`       | The Foundations        | Privat |
+| `/books/connection`        | The Art of Connection  | Privat |
+| `/books/writers-challenge` | The Writer’s Challenge | Privat |
+| `/books/scholars-journal`  | Scholar’s Journal      | Privat |
+| `/profile`                 | Scholar Profile        | Privat |
+| `/settings`                | Settings               | Privat |
+
+Rute detail seperti `/books/foundations/:moduleId` atau `/books/writers-challenge/:challengeId` ditambahkan jika struktur konten memerlukannya.
+
+Aturan routing:
+
+- Saat status autentikasi masih diperiksa, tampilkan loading state.
+- Pengguna yang belum login tidak boleh melihat halaman privat.
+- Setelah login, arahkan pengguna ke halaman tujuan semula jika aman dan valid; jika tidak, arahkan ke Grand Archive.
+- Route yang tidak ditemukan menampilkan halaman 404.
+- Jangan menganggap menyembunyikan link sudah cukup untuk melindungi data.
+
+## **12.6 — State management**
+
+Kita tidak perlu langsung menambahkan library state management baru jika React dan struktur yang ada sudah mencukupi.
+
+State dibagi menjadi tiga kategori:
+
+| Jenis state      | Contoh                                       | Penyimpanan                                        |
+| ---------------- | -------------------------------------------- | -------------------------------------------------- |
+| UI state         | Modal terbuka, tab aktif, animasi            | React state                                        |
+| Session state    | Status login, UID, profil yang sedang dimuat | Auth listener dan context/provider jika diperlukan |
+| Persistent state | Progres modul, jurnal, preferensi tersimpan  | Firestore                                          |
+
+Data dari Firestore bisa disimpan sementara di memori untuk menghindari fetch berulang. Namun, cache UI tidak menggantikan database dan tidak boleh menjadi sumber kebenaran untuk data yang memerlukan validasi server.
+
+**Contoh alur:** pengguna menyelesaikan modul → aplikasi memvalidasi penyelesaian → service menyimpan progres → hasil penyimpanan ditangani → UI memperbarui status modul.
+
+## **12.7 — Integrasi Firebase**
+
+Buat satu titik inisialisasi Firebase agar konfigurasi tidak diduplikasi di berbagai halaman.
+
+Contoh struktur file:
+
+```
+src/lib/firebase/
+├── config.ts
+├── auth.ts
+└── firestore.ts
+
+src/services/
+├── profile.service.ts
+├── progress.service.ts
+├── journal.service.ts
+└── challenge.service.ts
+```
+
+Tanggung jawab setiap file:
+
+- `config.ts`: menginisialisasi Firebase App dan instance yang dibutuhkan.
+- `auth.ts`: menyediakan akses ke Firebase Authentication.
+- `firestore.ts`: menyediakan instance Firestore.
+- `profile.service.ts`: membaca dan memperbarui profil.
+- `progress.service.ts`: menyimpan serta mengambil progres buku.
+- `journal.service.ts`: mengelola catatan pengguna.
+- `challenge.service.ts`: mengelola draft dan percobaan tantangan.
+
+Inisialisasi harus menghindari pembuatan Firebase App berulang kali ketika modul diimpor. Gunakan pola yang sesuai dengan versi SDK yang terpasang.
+
+## **12.8 — Environment variables dan konfigurasi Vercel**
+
+Firebase Web SDK membutuhkan konfigurasi project. Untuk aplikasi Vite, konfigurasi biasanya dibaca dari environment variables dengan prefix `VITE_`.
+
+Contoh nama variabel:
+
+```
+VITE_FIREBASE_API_KEY
+VITE_FIREBASE_AUTH_DOMAIN
+VITE_FIREBASE_PROJECT_ID
+VITE_FIREBASE_STORAGE_BUCKET
+VITE_FIREBASE_MESSAGING_SENDER_ID
+VITE_FIREBASE_APP_ID
+```
+
+Nilai sebenarnya harus berasal dari Firebase project CONNEXT milikmu. Jangan menebak atau menggunakan kredensial project lain.
+
+Hal yang perlu dipahami:
+
+- Variabel dengan prefix `VITE_` dapat masuk ke bundle frontend. Jangan pernah menyimpan private key atau service account credential di sana.
+- Firebase Web API key memang digunakan oleh aplikasi client; keamanan database tetap bergantung pada Authentication, Security Rules, dan konfigurasi layanan.
+- Konfigurasi environment lokal dan production perlu diselaraskan.
+- Setelah mengubah environment variables di Vercel, lakukan deployment ulang agar build baru menggunakan konfigurasi tersebut.
+- Domain produksi perlu ditambahkan pada konfigurasi Firebase Authentication jika diperlukan oleh metode login yang dipakai.
+
+## **12.9 — PWA dan pengalaman mobile**
+
+The Margin dirancang sebagai PWA, sehingga kita perlu menentukan perilaku instalasi dan pembaruan aplikasi.
+
+**Web App Manifest**
+
+Nama aplikasi, ikon, warna tema, dan mode tampilan.
+
+**Service Worker**
+
+Caching aset yang tepat dan pengelolaan versi aplikasi.
+
+**Responsive Layout**
+
+Tampilan HP, tablet, dan desktop.
+
+**Install Experience**
+
+Pengguna dapat memasang aplikasi ketika browser mendukungnya.
+
+**Offline State**
+
+Menjelaskan data mana yang tersedia offline dan mana yang membutuhkan koneksi.
+
+Jangan menyimpan seluruh halaman privat atau data sensitif ke cache statis tanpa strategi yang jelas. Service worker juga harus memiliki mekanisme pembaruan agar pengguna tidak terjebak pada versi UI lama setelah deployment.
+
+## **12.10 — Testing dan quality assurance**
+
+Sebelum fitur dinyatakan selesai, lakukan pengujian pada empat lapisan.
+
+**Unit tests**
+
+Menguji validasi input, perhitungan progres, pemetaan data, dan fungsi helper.
+
+**Integration tests**
+
+Menguji hubungan UI dengan service, Authentication, dan Firestore. Firebase Emulator Suite dapat digunakan untuk pengujian yang sesuai.
+
+**UI & responsive tests**
+
+Memastikan layout, navigasi, form, animasi, dan status error berjalan pada layar mobile dan desktop.
+
+**Security tests**
+
+Memastikan pengguna A tidak dapat membaca atau mengubah data privat pengguna B, termasuk melalui request langsung ke Firestore.
+
+### **Skenario pengujian minimum**
+
+- Registrasi berhasil dan gagal.
+- Login dengan kredensial yang salah.
+- Reset password.
+- Login Google di lingkungan yang didukung.
+- Reload halaman ketika pengguna masih login.
+- Akses halaman privat tanpa autentikasi.
+- Penyimpanan progres dan pemuatan ulang.
+- Perubahan profil dan jurnal.
+- Logout lalu menekan tombol Back.
+- Penanganan koneksi terputus dan operasi yang gagal.
+- Build produksi berhasil tanpa error.
+- Security Rules menolak akses lintas pengguna.
+
+## **12.11 — Workflow AI Studio → GitHub → Vercel**
+
+Ini alur kerja yang akan kita gunakan saat implementasi.
+
+01
+
+### **Audit source code**
+
+Periksa struktur file, dependency, dan implementasi yang sudah ada.
+
+02
+
+### **Edit di AI Studio**
+
+Buat perubahan yang terarah berdasarkan blueprint.
+
+03
+
+### **Review perubahan**
+
+Pastikan tidak ada fitur lama yang rusak atau konfigurasi yang hilang.
+
+04
+
+### **Commit ke GitHub**
+
+Simpan perubahan dalam riwayat yang dapat dilacak.
+
+05
+
+### **Build & deploy di Vercel**
+
+Pastikan build dan deployment berhasil.
+
+06
+
+### **Test production**
+
+Periksa UI, autentikasi, database, dan alur pengguna.
+
+**Jangan langsung mengubah banyak bagian sekaligus.** Kita kerjakan per tahap, uji hasilnya, lalu lanjut. Jika deployment bermasalah, riwayat commit membantu mengidentifikasi perubahan yang menyebabkan masalah.
+
+## **12.12 — Urutan implementasi**
+
+Urutan ini menjadi rencana kerja setelah blueprint selesai.
+
+Phase 1
+
+**Audit project existing**
+
+Periksa repository, framework, dependency, routes, dan konfigurasi Vercel.
+
+Phase 2
+
+**Stabilize foundation**
+
+Rapikan struktur seperlunya, routing, design tokens, dan konfigurasi Firebase.
+
+Phase 3
+
+**Authentication**
+
+Implementasikan Login, Sign Up, reset password, Google Sign-In, dan session.
+
+Phase 4
+
+**Database & security**
+
+Buat profil, struktur data, Security Rules, serta pengujian akses.
+
+Phase 5
+
+**Core learning flows**
+
+Hubungkan Grand Archive, empat buku, progres, latihan, dan jurnal.
+
+Phase 6
+
+**Profile & Settings**
+
+Implementasikan pengelolaan profil, preferensi, dan logout.
+
+Phase 7
+
+**PWA & polish**
+
+Periksa instalasi, responsivitas, animasi, aksesibilitas, dan offline behavior.
+
+Phase 8
+
+**QA & production**
+
+Uji alur lengkap, perbaiki bug, deploy, lalu verifikasi versi produksi.
+
+## **12.13 — Definition of Done**
+
+Blueprint 12 dinyatakan siap menjadi dasar implementasi jika:
+
+- Struktur aktual project sudah diaudit dan arsitektur disesuaikan dengan kondisi nyata.
+- Delapan bagian UI/UX sudah dipetakan ke halaman dan komponen.
+- Routing dan authentication flow telah ditentukan.
+- Struktur Firestore dan Security Rules telah divalidasi.
+- Environment variables serta konfigurasi deployment telah diperiksa.
+- Rencana testing dan penanganan error sudah tersedia.
+- Urutan implementasi dan kriteria penerimaan setiap fitur sudah jelas.
+
+Checklist ini belum berarti project telah lolos pengujian; setiap poin harus diverifikasi saat implementasi.
+
+# **STATUS AKHIR — CONNEXT: THE MARGIN**
+
+## **Blueprint 01–12**
+
+Rancangan produk, UI/UX, autentikasi, data, alur pengguna, dan arsitektur teknis.
+
+**Tahap perencanaan sudah mencakup 12 blueprint.**
+
+Implementasi, audit repository, dan pengujian masih menjadi pekerjaan berikutnya.
+
+## **Langkah berikutnya: Audit project CONNEXT**
+
+Sebelum kita mulai coding, aku perlu melihat struktur project yang benar-benar kamu punya agar blueprint tidak berhenti sebagai dokumen.
+
+**Kirim salah satu saja dulu:** file `package.json` dari repository CONNEXT kamu, atau screenshot struktur folder project di GitHub.
+
+Dari situ kita bisa menentukan framework dan dependency yang benar, melihat apa yang sudah tersedia, lalu membuat **Technical Implementation Plan** yang spesifik untuk project-mu—tanpa asal mengganti kode yang sudah berjalan.

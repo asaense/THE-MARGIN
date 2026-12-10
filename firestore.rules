@@ -1,0 +1,342 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function parentUserExists(userId) {
+      return exists(/databases/$(database)/documents/users/$(userId));
+    }
+
+    function isStringRange(val, minLen, maxLen) {
+      return val is string && val.size() >= minLen && val.size() <= maxLen;
+    }
+
+    function isNullableString(val, maxLen) {
+      return val == null || (val is string && val.size() <= maxLen);
+    }
+
+    function isStringArrayBounded(list, maxSize) {
+      return list is list && list.size() <= maxSize && (list.size() == 0 || list[0] is string);
+    }
+
+    function isValidUserProfile(data) {
+      return data.keys().hasAll([
+        'displayName', 'email', 'avatarId', 'photoURL',
+        'onboardingCompleted', 'onboardingSkipped', 'knowledgeShards',
+        'reducedMotion', 'soundEnabled', 'highContrastText',
+        'schemaVersion', 'createdAt', 'updatedAt'
+      ]) && data.keys().hasOnly([
+        'displayName', 'email', 'avatarId', 'photoURL',
+        'onboardingCompleted', 'onboardingSkipped', 'knowledgeShards',
+        'reducedMotion', 'soundEnabled', 'musicEnabled', 'musicVolume', 'highContrastText', 'language',
+        'schemaVersion', 'createdAt', 'updatedAt'
+      ])
+      && isStringRange(data.displayName, 1, 80)
+      && isStringRange(data.email, 3, 160)
+      && isValidId(data.avatarId) && data.avatarId.size() <= 40
+      && isNullableString(data.photoURL, 500)
+      && data.onboardingCompleted is bool
+      && data.onboardingSkipped is bool
+      && data.knowledgeShards is int && data.knowledgeShards >= 0 && data.knowledgeShards <= 50000
+      && data.reducedMotion is bool
+      && data.soundEnabled is bool
+      && (!('musicEnabled' in data) || data.musicEnabled is bool)
+      && (!('musicVolume' in data) || (data.musicVolume is number && data.musicVolume >= 0 && data.musicVolume <= 1))
+      && data.highContrastText is bool
+      && (!('language' in data) || data.language in ['en', 'id'])
+      && data.schemaVersion is int && data.schemaVersion >= 1 && data.schemaVersion <= 10
+      && data.createdAt is timestamp
+      && data.updatedAt is timestamp;
+    }
+
+    function isValidBookProgress(data, bookId) {
+      return data.keys().hasAll(['bookId', 'completedModuleIds', 'lastModuleId', 'status', 'updatedAt'])
+      && data.keys().hasOnly(['bookId', 'completedModuleIds', 'lastModuleId', 'status', 'updatedAt'])
+      && data.bookId == bookId
+      && data.bookId in ['foundations', 'connection', 'writers-challenge', 'scholars-journal']
+      && isStringArrayBounded(data.completedModuleIds, 50)
+      && isNullableString(data.lastModuleId, 64)
+      && data.status in ['not_started', 'in_progress', 'completed']
+      && data.updatedAt is timestamp;
+    }
+
+    function isValidLessonProgress(data, lessonId) {
+      return data.keys().hasAll([
+        'lessonId', 'bookId', 'status', 'masteryStatus', 'currentStep',
+        'bestScore', 'lastScore', 'attemptsCount', 'completedAt', 'lastAccessedAt', 'updatedAt'
+      ]) && data.keys().hasOnly([
+        'lessonId', 'bookId', 'status', 'masteryStatus', 'currentStep',
+        'bestScore', 'lastScore', 'attemptsCount', 'completedAt', 'lastAccessedAt', 'updatedAt'
+      ])
+      && data.lessonId == lessonId
+      && isValidId(data.lessonId) && data.lessonId.size() <= 64
+      && data.bookId in ['foundations', 'writers-challenge']
+      && data.status in ['not_started', 'in_progress', 'completed']
+      && data.masteryStatus in ['not_started', 'in_progress', 'practised']
+      && data.currentStep is int && data.currentStep >= 1 && data.currentStep <= 5
+      && data.bestScore is int && data.bestScore >= 0 && data.bestScore <= 100
+      && (data.lastScore == null || (data.lastScore is int && data.lastScore >= 0 && data.lastScore <= 100))
+      && data.attemptsCount is int && data.attemptsCount >= 0 && data.attemptsCount <= 5000
+      && (data.completedAt == null || data.completedAt is timestamp)
+      && data.lastAccessedAt is timestamp
+      && data.updatedAt is timestamp;
+    }
+
+    function isValidChallengeAttempt(data, attemptId) {
+      return data.keys().hasAll([
+        'attemptId', 'challengeId', 'trialType', 'attemptNumber', 'status',
+        'answers', 'responseText', 'score', 'totalQuestions', 'correctCount',
+        'shardsEarned', 'createdAt', 'updatedAt', 'completedAt'
+      ]) && data.keys().hasOnly([
+        'attemptId', 'challengeId', 'trialType', 'attemptNumber', 'status',
+        'answers', 'responseText', 'score', 'totalQuestions', 'correctCount',
+        'shardsEarned', 'createdAt', 'updatedAt', 'completedAt'
+      ])
+      && data.attemptId == attemptId
+      && isValidId(data.attemptId) && data.attemptId.size() <= 80
+      && isValidId(data.challengeId) && data.challengeId.size() <= 64
+      && data.trialType in ['missing_link', 'broken_sentence', 'fragmented_passage', 'final_trial', 'writing_lab']
+      && data.attemptNumber is int && data.attemptNumber >= 1 && data.attemptNumber <= 5000
+      && data.status in ['draft', 'completed']
+      && data.answers is map && data.answers.keys().size() <= 30
+      && isNullableString(data.responseText, 4000)
+      && data.score is int && data.score >= 0 && data.score <= 100
+      && data.totalQuestions is int && data.totalQuestions >= 0 && data.totalQuestions <= 50
+      && data.correctCount is int && data.correctCount >= 0 && data.correctCount <= 50
+      && data.shardsEarned is int && data.shardsEarned >= 0 && data.shardsEarned <= 250
+      && data.createdAt is timestamp
+      && data.updatedAt is timestamp
+      && (data.completedAt == null || data.completedAt is timestamp);
+    }
+
+    function isValidJournalEntry(data, entryId) {
+      return data.keys().hasAll([
+        'entryId', 'title', 'content', 'linkedConnectorIds', 'isArchived', 'createdAt', 'updatedAt'
+      ]) && data.keys().hasOnly([
+        'entryId', 'title', 'content', 'linkedConnectorIds', 'isArchived', 'createdAt', 'updatedAt'
+      ])
+      && data.entryId == entryId
+      && isValidId(data.entryId) && data.entryId.size() <= 80
+      && isStringRange(data.title, 1, 140)
+      && isStringRange(data.content, 1, 5000)
+      && isStringArrayBounded(data.linkedConnectorIds, 20)
+      && data.isArchived is bool
+      && data.createdAt is timestamp
+      && data.updatedAt is timestamp;
+    }
+
+    function isValidCollectionItem(data, itemId) {
+      return data.keys().hasAll([
+        'itemId', 'itemType', 'targetType', 'targetId', 'masteryStatus', 'discoveredAt', 'updatedAt'
+      ]) && data.keys().hasOnly([
+        'itemId', 'itemType', 'targetType', 'targetId', 'masteryStatus', 'discoveredAt', 'updatedAt'
+      ])
+      && data.itemId == itemId
+      && isValidId(data.itemId) && data.itemId.size() <= 80
+      && data.itemType in ['connector', 'bookmark']
+      && data.targetType in ['connector', 'book', 'lesson']
+      && isValidId(data.targetId) && data.targetId.size() <= 64
+      && (data.masteryStatus == null || data.masteryStatus in ['not_started', 'in_progress', 'practised'])
+      && data.discoveredAt is timestamp
+      && data.updatedAt is timestamp;
+    }
+
+    function isValidUserAchievement(data, achievementId) {
+      return data.keys().hasAll(['achievementId', 'unlockedAt', 'progressSnapshot'])
+      && data.keys().hasOnly(['achievementId', 'unlockedAt', 'progressSnapshot'])
+      && data.achievementId == achievementId
+      && isValidId(data.achievementId) && data.achievementId.size() <= 64
+      && data.unlockedAt is timestamp
+      && data.progressSnapshot is int && data.progressSnapshot >= 0 && data.progressSnapshot <= 10000;
+    }
+
+    match /users/{userId} {
+      allow get: if isOwner(userId) && isValidId(userId);
+      allow list: if false;
+      allow create: if isOwner(userId)
+        && isValidId(userId)
+        && isValidUserProfile(incoming())
+        && incoming().email == request.auth.token.email
+        && incoming().knowledgeShards == 0
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isOwner(userId)
+        && isValidId(userId)
+        && isValidUserProfile(incoming())
+        && incoming().createdAt == existing().createdAt
+        && incoming().email == existing().email
+        && incoming().schemaVersion == existing().schemaVersion
+        && incoming().updatedAt == request.time
+        && (
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'displayName', 'avatarId', 'photoURL', 'onboardingCompleted', 'onboardingSkipped',
+            'reducedMotion', 'soundEnabled', 'musicEnabled', 'musicVolume', 'highContrastText', 'language', 'updatedAt'
+          ])
+          || (
+            incoming().knowledgeShards >= existing().knowledgeShards
+            && incoming().knowledgeShards <= existing().knowledgeShards + 250
+            && incoming().diff(existing()).affectedKeys().hasOnly(['knowledgeShards', 'updatedAt'])
+          )
+        );
+      allow delete: if isOwner(userId) && isValidId(userId);
+
+      match /bookProgress/{bookId} {
+        allow get: if isOwner(userId) && isValidId(bookId);
+        allow list: if isOwner(userId);
+        allow create: if isOwner(userId)
+          && isValidId(bookId)
+          && isValidBookProgress(incoming(), bookId)
+          && incoming().updatedAt == request.time
+          && parentUserExists(userId);
+        allow update: if isOwner(userId)
+          && isValidId(bookId)
+          && isValidBookProgress(incoming(), bookId)
+          && parentUserExists(userId)
+          && incoming().bookId == existing().bookId
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'completedModuleIds', 'lastModuleId', 'status', 'updatedAt'
+          ]);
+        allow delete: if isOwner(userId) && isValidId(bookId);
+      }
+
+      match /lessonProgress/{lessonId} {
+        allow get: if isOwner(userId) && isValidId(lessonId);
+        allow list: if isOwner(userId);
+        allow create: if isOwner(userId)
+          && isValidId(lessonId)
+          && isValidLessonProgress(incoming(), lessonId)
+          && incoming().lastAccessedAt == request.time
+          && incoming().updatedAt == request.time
+          && parentUserExists(userId);
+        allow update: if isOwner(userId)
+          && isValidId(lessonId)
+          && isValidLessonProgress(incoming(), lessonId)
+          && parentUserExists(userId)
+          && incoming().lessonId == existing().lessonId
+          && incoming().bookId == existing().bookId
+          && incoming().attemptsCount >= existing().attemptsCount
+          && incoming().bestScore >= existing().bestScore
+          && incoming().lastAccessedAt == request.time
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'status', 'masteryStatus', 'currentStep', 'bestScore', 'lastScore',
+            'attemptsCount', 'completedAt', 'lastAccessedAt', 'updatedAt'
+          ]);
+        allow delete: if isOwner(userId) && isValidId(lessonId);
+      }
+
+      match /challengeAttempts/{attemptId} {
+        allow get: if isOwner(userId) && isValidId(attemptId);
+        allow list: if isOwner(userId);
+        allow create: if isOwner(userId)
+          && isValidId(attemptId)
+          && isValidChallengeAttempt(incoming(), attemptId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time
+          && parentUserExists(userId);
+        allow update: if isOwner(userId)
+          && isValidId(attemptId)
+          && isValidChallengeAttempt(incoming(), attemptId)
+          && parentUserExists(userId)
+          && existing().status == 'draft'
+          && incoming().attemptId == existing().attemptId
+          && incoming().challengeId == existing().challengeId
+          && incoming().trialType == existing().trialType
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'status', 'answers', 'responseText', 'score', 'totalQuestions',
+            'correctCount', 'shardsEarned', 'updatedAt', 'completedAt'
+          ]);
+        allow delete: if isOwner(userId) && isValidId(attemptId);
+      }
+
+      match /journalEntries/{entryId} {
+        allow get: if isOwner(userId) && isValidId(entryId);
+        allow list: if isOwner(userId);
+        allow create: if isOwner(userId)
+          && isValidId(entryId)
+          && isValidJournalEntry(incoming(), entryId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time
+          && parentUserExists(userId);
+        allow update: if isOwner(userId)
+          && isValidId(entryId)
+          && isValidJournalEntry(incoming(), entryId)
+          && parentUserExists(userId)
+          && incoming().entryId == existing().entryId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && (
+            incoming().diff(existing()).affectedKeys().hasOnly([
+              'title', 'content', 'linkedConnectorIds', 'updatedAt'
+            ])
+            || incoming().diff(existing()).affectedKeys().hasOnly([
+              'isArchived', 'updatedAt'
+            ])
+          );
+        allow delete: if isOwner(userId) && isValidId(entryId);
+      }
+
+      match /collections/{itemId} {
+        allow get: if isOwner(userId) && isValidId(itemId);
+        allow list: if isOwner(userId);
+        allow create: if isOwner(userId)
+          && isValidId(itemId)
+          && isValidCollectionItem(incoming(), itemId)
+          && incoming().discoveredAt == request.time
+          && incoming().updatedAt == request.time
+          && parentUserExists(userId);
+        allow update: if isOwner(userId)
+          && isValidId(itemId)
+          && isValidCollectionItem(incoming(), itemId)
+          && parentUserExists(userId)
+          && incoming().itemId == existing().itemId
+          && incoming().itemType == existing().itemType
+          && incoming().targetType == existing().targetType
+          && incoming().targetId == existing().targetId
+          && incoming().discoveredAt == existing().discoveredAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'masteryStatus', 'updatedAt'
+          ]);
+        allow delete: if isOwner(userId) && isValidId(itemId);
+      }
+
+      match /achievements/{achievementId} {
+        allow get: if isOwner(userId) && isValidId(achievementId);
+        allow list: if isOwner(userId);
+        allow create: if isOwner(userId)
+          && isValidId(achievementId)
+          && isValidUserAchievement(incoming(), achievementId)
+          && incoming().unlockedAt == request.time
+          && parentUserExists(userId);
+        allow update: if false;
+        allow delete: if isOwner(userId) && isValidId(achievementId);
+      }
+    }
+  }
+}

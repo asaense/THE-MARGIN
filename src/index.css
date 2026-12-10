@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+:root {
+  --bg-archive: #111C30;
+  --bg-surface-dark: #192742;
+  --bg-parchment: #F3EBDD;
+  --bg-parchment-alt: #E8DEC9;
+  --text-on-dark: #F5EFE4;
+  --text-muted-dark: #B8C2D4;
+  --text-on-light: #182235;
+  --text-muted-light: #4A5568;
+  --accent-gold: #C7A96B;
+  --accent-gold-text-dark: #E4C88B;
+  --accent-gold-ink: #7A5B21;
+  --accent-sage: #65786B;
+  --status-success-dark: #8FB39A;
+  --status-success-light: #2E4F3A;
+  --status-error-dark: #F28B82;
+  --status-error-light: #A62B21;
+}
+
+html[data-high-contrast="true"] {
+  --bg-archive: #0B1220;
+  --bg-surface-dark: #141F36;
+  --bg-parchment: #FCF8F0;
+  --bg-parchment-alt: #EFE6D5;
+  --text-on-dark: #FFFFFF;
+  --text-muted-dark: #D5DFEE;
+  --text-on-light: #0E1525;
+  --text-muted-light: #2D3748;
+  --accent-gold-text-dark: #F3D999;
+  --accent-gold-ink: #5E4312;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-archive);
+    color: var(--text-on-dark);
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #E4C88B;
+    outline-offset: 2px;
+  }
+}
+
+.parchment-surface {
+  background-color: var(--bg-parchment);
+  color: var(--text-on-light);
+}
+
+.parchment-surface-alt {
+  background-color: var(--bg-parchment-alt);
+  color: var(--text-on-light);
+}
+
+.archive-display-title {
+  font-size: clamp(1.75rem, 2.8vw + 0.85rem, 2.75rem);
+  line-height: 1.1;
+}
+
+.archive-hero-title {
+  font-size: clamp(2.15rem, 4vw + 0.85rem, 3.75rem);
+  line-height: 1.08;
+}
+
+/* Gate hover lift animations strictly to hover-capable fine pointers */
+.archive-book-card {
+  transition: transform 240ms ease, box-shadow 240ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .archive-book-card:hover {
+    transform: translateY(-0.65rem) rotate(0deg);
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .archive-book-card:active {
+    transform: scale(0.98);
+  }
+}
+
+@keyframes float-dust {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate3d(8px, -18px, 0);
+    opacity: 0.7;
+  }
+}
+
+@keyframes candle-breathe {
+  0%, 100% {
+    opacity: 0.65;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.04);
+  }
+}
+
+.animate-float-dust {
+  animation: float-dust 7s ease-in-out infinite;
+}
+
+.animate-candle-breathe {
+  animation: candle-breathe 4.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-dust,
+  .animate-candle-breathe {
+    animation: none !important;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+html[data-reduced-motion="true"] .animate-float-dust,
+html[data-reduced-motion="true"] .animate-candle-breathe {
+  animation: none !important;
+}
+
+html[data-reduced-motion="true"] *,
+html[data-reduced-motion="true"] *::before,
+html[data-reduced-motion="true"] *::after {
+  transition-duration: 0.01ms !important;
+  animation-duration: 0.01ms !important;
+}

@@ -1,0 +1,385 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Scholar profile, preferences, and Knowledge Shards balance.",
+      "type": "object",
+      "properties": {
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "Public display name inside the user's archive."
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 160,
+          "description": "Verified account email address (owner-only PII)."
+        },
+        "avatarId": {
+          "type": "string",
+          "maxLength": 40,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "photoURL": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "onboardingCompleted": {
+          "type": "boolean"
+        },
+        "onboardingSkipped": {
+          "type": "boolean"
+        },
+        "knowledgeShards": {
+          "type": "integer"
+        },
+        "reducedMotion": {
+          "type": "boolean"
+        },
+        "soundEnabled": {
+          "type": "boolean"
+        },
+        "musicEnabled": {
+          "type": "boolean"
+        },
+        "musicVolume": {
+          "type": "number"
+        },
+        "highContrastText": {
+          "type": "boolean"
+        },
+        "language": {
+          "type": "string",
+          "enum": ["en", "id"]
+        },
+        "schemaVersion": {
+          "type": "integer"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "displayName",
+        "email",
+        "avatarId",
+        "onboardingCompleted",
+        "onboardingSkipped",
+        "knowledgeShards",
+        "reducedMotion",
+        "soundEnabled",
+        "highContrastText",
+        "schemaVersion",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "BookProgress": {
+      "title": "BookProgress",
+      "description": "Completion progress summary for each of the four volumes.",
+      "type": "object",
+      "properties": {
+        "bookId": {
+          "type": "string",
+          "maxLength": 40,
+          "enum": ["foundations", "connection", "writers-challenge", "scholars-journal"]
+        },
+        "completedModuleIds": {
+          "type": "array"
+        },
+        "lastModuleId": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "status": {
+          "type": "string",
+          "enum": ["not_started", "in_progress", "completed"]
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["bookId", "completedModuleIds", "status", "updatedAt"]
+    },
+    "LessonProgress": {
+      "title": "LessonProgress",
+      "description": "Unit and challenge mastery status and best score.",
+      "type": "object",
+      "properties": {
+        "lessonId": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "bookId": {
+          "type": "string",
+          "enum": ["foundations", "writers-challenge"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["not_started", "in_progress", "completed"]
+        },
+        "masteryStatus": {
+          "type": "string",
+          "enum": ["not_started", "in_progress", "practised"]
+        },
+        "currentStep": {
+          "type": "integer"
+        },
+        "bestScore": {
+          "type": "integer"
+        },
+        "lastScore": {
+          "type": "integer"
+        },
+        "attemptsCount": {
+          "type": "integer"
+        },
+        "completedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "lastAccessedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "lessonId",
+        "bookId",
+        "status",
+        "masteryStatus",
+        "currentStep",
+        "bestScore",
+        "attemptsCount",
+        "lastAccessedAt",
+        "updatedAt"
+      ]
+    },
+    "ChallengeAttempt": {
+      "title": "ChallengeAttempt",
+      "description": "Draft or evaluated submission in The Writer's Challenge.",
+      "type": "object",
+      "properties": {
+        "attemptId": {
+          "type": "string",
+          "maxLength": 80,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "challengeId": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "trialType": {
+          "type": "string",
+          "enum": ["missing_link", "broken_sentence", "fragmented_passage", "final_trial", "writing_lab"]
+        },
+        "attemptNumber": {
+          "type": "integer"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["draft", "submitted", "completed"]
+        },
+        "answers": {
+          "type": "object"
+        },
+        "responseText": {
+          "type": "string",
+          "maxLength": 4000
+        },
+        "score": {
+          "type": "integer"
+        },
+        "totalQuestions": {
+          "type": "integer"
+        },
+        "correctCount": {
+          "type": "integer"
+        },
+        "shardsEarned": {
+          "type": "integer"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "completedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "attemptId",
+        "challengeId",
+        "trialType",
+        "attemptNumber",
+        "status",
+        "answers",
+        "score",
+        "totalQuestions",
+        "correctCount",
+        "shardsEarned",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "JournalEntry": {
+      "title": "JournalEntry",
+      "description": "Personal writing reflection inside The Scholar's Journal.",
+      "type": "object",
+      "properties": {
+        "entryId": {
+          "type": "string",
+          "maxLength": 80,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 140
+        },
+        "content": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 5000
+        },
+        "linkedConnectorIds": {
+          "type": "array"
+        },
+        "isArchived": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "entryId",
+        "title",
+        "content",
+        "linkedConnectorIds",
+        "isArchived",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CollectionItem": {
+      "title": "CollectionItem",
+      "description": "Unlocked academic connector or bookmarked item.",
+      "type": "object",
+      "properties": {
+        "itemId": {
+          "type": "string",
+          "maxLength": 80,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "itemType": {
+          "type": "string",
+          "enum": ["connector", "bookmark"]
+        },
+        "targetType": {
+          "type": "string",
+          "enum": ["connector", "book", "lesson"]
+        },
+        "targetId": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "masteryStatus": {
+          "type": "string",
+          "enum": ["not_started", "in_progress", "practised"]
+        },
+        "discoveredAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "itemId",
+        "itemType",
+        "targetType",
+        "targetId",
+        "discoveredAt",
+        "updatedAt"
+      ]
+    },
+    "UserAchievement": {
+      "title": "UserAchievement",
+      "description": "Earned Archive achievement milestone.",
+      "type": "object",
+      "properties": {
+        "achievementId": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "unlockedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "progressSnapshot": {
+          "type": "integer"
+        }
+      },
+      "required": ["achievementId", "unlockedAt", "progressSnapshot"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "UserProfile",
+      "description": "Owner-only scholar profile containing preferences, shards, and email PII."
+    },
+    "/users/{userId}/bookProgress/{bookId}": {
+      "schema": "BookProgress",
+      "description": "Per-volume progress records owned by userId."
+    },
+    "/users/{userId}/lessonProgress/{lessonId}": {
+      "schema": "LessonProgress",
+      "description": "Per-unit and per-trial mastery records owned by userId."
+    },
+    "/users/{userId}/challengeAttempts/{attemptId}": {
+      "schema": "ChallengeAttempt",
+      "description": "Draft and completed Trial Chamber submissions owned by userId."
+    },
+    "/users/{userId}/journalEntries/{entryId}": {
+      "schema": "JournalEntry",
+      "description": "Personal writing reflections owned by userId."
+    },
+    "/users/{userId}/collections/{itemId}": {
+      "schema": "CollectionItem",
+      "description": "Unlocked connectors and bookmarks owned by userId."
+    },
+    "/users/{userId}/achievements/{achievementId}": {
+      "schema": "UserAchievement",
+      "description": "Unlocked Archive achievements owned by userId."
+    }
+  }
+}

@@ -1,0 +1,357 @@
+# **02 — Learning Content Blueprint**
+
+The Margin · Version 1.0 · Comprehensive Learning
+
+Kita sudah memeriksa langsung sumber utama dari University of Staffordshire. Panduannya membahas fungsi linking/transition words, penggunaan conjunctions, serta conciseness atau pengurangan kata yang berlebihan.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://libguides.staffs.ac.uk\&sz=32)
+
+Library at University of Staffordshire
+
+
+
+Ada satu keputusan penting untuk blueprint ini: **kita tidak akan menjadikan setiap kata penghubung sebagai satu lesson terpisah.** Kita mengelompokkan materi berdasarkan fungsi dan kebutuhan pengguna, kemudian menambahkan contoh kontekstual, perbedaan penggunaan, dan latihan.
+
+## **1. Struktur besar materi**
+
+## **THE LIBRARY**
+
+Explore by function
+
+**Addition**
+
+Menambahkan ide
+
+**Comparison**
+
+Membandingkan ide
+
+**Contrast & Alternatives**
+
+Kontras dan alternatif
+
+**Cause & Effect**
+
+Sebab dan akibat
+
+**Sequencing**
+
+Urutan ide atau proses
+
+**Examples & Clarification**
+
+Contoh dan penjelasan
+
+**Emphasis & Rephrasing**
+
+Penekanan dan penjelasan ulang
+
+**Summary & Conclusion**
+
+Ringkasan dan kesimpulan
+
+Usulan pengelompokan produk berdasarkan kategori yang dibahas sumber. Beberapa fungsi dapat tumpang tindih; pengelompokan ini tidak berarti setiap connector hanya memiliki satu fungsi.
+
+Selain kategori tersebut, kita akan menyediakan dua materi pendukung:
+
+- **Conjunctions:** cara menghubungkan ide di dalam kalimat.
+- **Conciseness:** cara mengurangi kata atau frasa yang berlebihan agar tulisan lebih ringkas.
+
+Dua materi pendukung ini berasal langsung dari panduan Staffordshire.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://libguides.staffs.ac.uk\&sz=32)
+
+Library at University of Staffordshire
+
+
+## **2. Pemetaan kategori materi**
+
+Agar isi produk tetap setia pada referensi, kita bedakan **kategori asli dari sumber** dan **pengelompokan untuk antarmuka The Margin**.
+
+| Kategori dalam sumber          | Pengelompokan di The Margin        |
+| ------------------------------ | ---------------------------------- |
+| Additional comments or ideas   | Addition                           |
+| Alternatives                   | Contrast & Alternatives            |
+| Analysing results              | Cause & Effect / Analysing Results |
+| Cause / Reason                 | Cause & Effect                     |
+| Compare                        | Comparison                         |
+| Contrast                       | Contrast & Alternatives            |
+| Effect / Result                | Cause & Effect                     |
+| Emphasising earlier statements | Emphasis                           |
+| Introducing examples           | Examples                           |
+| Re-phrasing                    | Clarification & Rephrasing         |
+| Sequencing                     | Sequencing                         |
+| Summary or Conclusion          | Summary & Conclusion               |
+
+Sumber membedakan fungsi-fungsi tersebut dan memberikan contoh kata atau frasa untuk tiap kategori.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://libguides.staffs.ac.uk\&sz=32)
+
+Library at University of Staffordshire
+
+
+
+**Usulan produk:** kategori yang berdekatan digabung di halaman Library supaya navigasinya tidak terlalu padat. Namun, ketika membuka materi, pengguna tetap bisa melihat subfungsi secara terpisah.
+
+Contohnya, *cause/reason*, *effect/result*, dan *analysing results* tidak boleh diajarkan seolah-olah semuanya identik. Kita bisa menempatkannya dalam satu kelompok besar, tetapi penjelasan dan latihan tetap membedakan hubungan maknanya.
+
+## **3. Rancangan lesson**
+
+Setiap lesson menggunakan format yang konsisten. Pengguna jadi tahu bagian mana yang harus dibaca, contoh apa yang perlu diperhatikan, dan kapan mereka siap berlatih.
+
+## **Lesson template**
+
+1. **Learning objective**
+
+   Satu tujuan yang jelas, misalnya memilih connector untuk menunjukkan kontras.
+2. **Function & meaning**
+
+   Penjelasan fungsi dan makna connector dengan bahasa yang mudah dipahami.
+3. **Connector collection**
+
+   Daftar kata atau frasa, arti ringkas, dan konteks penggunaannya.
+4. **Examples in context**
+
+   Contoh kalimat akademik, dengan connector ditandai agar mudah dikenali.
+5. **Usage notes**
+
+   Perbedaan makna, struktur kalimat, formalitas, atau tanda baca jika relevan.
+6. **Common mistakes**
+
+   Contoh penggunaan yang kurang tepat beserta penjelasannya.
+7. **Quick practice**
+
+   Tiga sampai lima pertanyaan untuk mengecek pemahaman sebelum melanjutkan.
+
+Jumlah soal di atas adalah usulan untuk produk, bukan angka yang ditentukan oleh sumber.
+
+### **Contoh lesson: Contrast**
+
+LESSON PREVIEW
+
+# **Showing Contrast**
+
+Learning objective: memilih connector yang menunjukkan pertentangan antargagasan.
+
+However
+
+The method is inexpensive. **However,** it requires more time.
+
+Menunjukkan kontras antara biaya dan waktu yang dibutuhkan.
+
+Although
+
+**Although** the method is inexpensive, it requires more time.
+
+Menghubungkan klausa subordinat dengan klausa utama dalam satu kalimat.
+
+By contrast
+
+The first method is inexpensive. **By contrast,** the second requires a larger budget.
+
+Menyoroti perbedaan antara dua metode.
+
+**Usage note**
+
+*However* sebagai sentence connector umumnya diikuti koma ketika berada di awal kalimat. *Although* memperkenalkan klausa subordinat, sehingga susunan kalimatnya berbeda.
+
+Contoh di atas adalah contoh edukatif yang kita susun untuk The Margin berdasarkan fungsi yang dibahas sumber, bukan kutipan langsung dari halaman referensi.
+
+## **4. Format Connector Explorer**
+
+Selain belajar melalui lesson berurutan, pengguna harus bisa mencari connector tertentu secara langsung.
+
+Setiap connector memiliki detail berupa:
+
+| Elemen             | Isi                                       |
+| ------------------ | ----------------------------------------- |
+| Word / phrase      | Connector yang dipilih                    |
+| Function           | Fungsi utama dan fungsi lain yang relevan |
+| Meaning            | Arti dalam konteks                        |
+| Example            | Contoh kalimat akademik                   |
+| Usage              | Struktur, posisi, atau tanda baca         |
+| Related connectors | Connector lain yang memiliki fungsi mirip |
+| Practice           | Tautan ke latihan terkait                 |
+
+Fitur pencarian dan filter merupakan **usulan fitur produk**, sedangkan daftar connector dan fungsi awalnya berasal dari panduan Staffordshire.
+
+Penting: kita tidak akan menyatakan connector sebagai sinonim sempurna hanya karena berada di kategori yang sama. Sebagai contoh, *because*, *because of*, dan *therefore* berkaitan dengan sebab-akibat, tetapi struktur gramatikal dan fungsi spesifiknya berbeda.
+
+## **5. Materi pendukung**
+
+### **A. Conjunctions**
+
+Sumber secara eksplisit membahas tujuh coordinating conjunctions berikut.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://libguides.staffs.ac.uk\&sz=32)
+
+Library at University of Staffordshire
+
+
+
+| Conjunction | Fungsi menurut sumber                    |
+| ----------- | ---------------------------------------- |
+| for         | Menghubungkan alasan dengan hasil        |
+| and         | Menghubungkan ide yang setara dan serupa |
+| nor         | Menghubungkan dua ide negatif            |
+| but         | Menghubungkan ide setara yang berbeda    |
+| or          | Menghubungkan dua pilihan setara         |
+| yet         | Menghubungkan ide setara yang berkontras |
+| so          | Menghubungkan hasil dengan alasan        |
+
+Untuk The Margin, kita tambahkan contoh penggunaan, struktur kalimat, dan latihan memilih conjunction yang sesuai. Penjelasan tambahan harus diperiksa akurasinya sebelum masuk ke materi final.
+
+### **B. Conciseness**
+
+Bagian ini mengajarkan bahwa tulisan akademik tidak perlu menggunakan frasa panjang jika satu kata dapat menyampaikan makna yang sama. Panduan Staffordshire menyediakan contoh penggantian frasa berlebihan dengan kata yang lebih ringkas.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://libguides.staffs.ac.uk\&sz=32)
+
+Library at University of Staffordshire
+
+
+
+| Instead of                  | Use          |
+| --------------------------- | ------------ |
+| employed the use of         | used         |
+| basic fundamentals          | fundamentals |
+| alternative choices         | alternatives |
+| in as few words as possible | concisely    |
+| look into                   | investigate  |
+| turned down                 | rejected     |
+| got better                  | improved     |
+
+**Usulan pengalaman belajar:** tampilkan kalimat sebelum dan sesudah revisi, lalu minta pengguna memilih versi yang lebih ringkas tanpa mengubah maksud.
+
+Karena fokus utama tugas adalah linking/transition words, materi conciseness sebaiknya menjadi lesson pendukung, bukan mengambil porsi lebih besar dari materi inti.
+
+## **6. Rancangan latihan**
+
+Latihan harus bergerak dari mengenali fungsi sampai menerapkan connector dalam tulisan. Ini membuat pengguna tidak berhenti di hafalan.
+
+**Level 1 — Identify**
+
+Pengguna melihat sebuah kalimat lalu memilih fungsi connector yang dicetak tebal.
+
+Contoh: “The sample was small. However, the findings were consistent.” Apa fungsi *however*?
+
+**Level 2 — Choose**
+
+Pengguna memilih connector yang paling sesuai berdasarkan hubungan makna.
+
+Contoh: “The data were incomplete. \_\_\_, the conclusion must be interpreted cautiously.” Pilihan: Therefore / Similarly / For example.
+
+**Level 3 — Correct**
+
+Pengguna memperbaiki kalimat yang menggunakan connector secara tidak tepat, termasuk masalah struktur atau tanda baca.
+
+**Level 4 — Build a Paragraph**
+
+Pengguna melengkapi atau menyusun paragraf pendek menggunakan connector yang sesuai, lalu mendapatkan evaluasi dan penjelasan.
+
+Empat level tersebut merupakan rancangan pembelajaran kita. Sumber utama mendukung pengajaran fungsi connector dan penggunaannya untuk memperbaiki alur tulisan, tetapi tidak menetapkan level atau format kuis tertentu.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://libguides.staffs.ac.uk\&sz=32)
+
+Library at University of Staffordshire
+
+
+
+### **Contoh latihan paragraf**
+
+WRITING LAB · SAMPLE
+
+**Complete the paragraph**
+
+Online learning provides flexibility for university students. \_\_\_\_\_\_, students can access learning materials from different locations. \_\_\_\_\_\_, studying online requires good time management. \_\_\_\_\_\_, students need to plan their schedules carefully.
+
+Blank 1
+
+For example
+
+However
+
+In conclusion
+
+Blank 2
+
+Similarly
+
+However
+
+For instance
+
+Blank 3
+
+Therefore
+
+Likewise
+
+For example
+
+Check answers
+
+Ini prototipe kecil untuk menunjukkan seperti apa latihan yang akan kita rancang; contoh ini bukan materi yang dikutip dari Staffordshire.
+
+## **7. Aturan penyusunan materi**
+
+Agar seluruh konten konsisten, kita tetapkan aturan berikut.
+
+- **Satu lesson memiliki satu fokus utama.** Hindari memasukkan terlalu banyak fungsi dalam satu penjelasan.
+
+- **Contoh harus kontekstual.** Gunakan situasi akademik seperti penelitian, pendidikan, lingkungan, atau teknologi.
+
+- **Jelaskan perbedaan penggunaan.** Kata-kata dalam kategori yang sama belum tentu bisa saling menggantikan.
+
+- **Ajarkan tata bahasa dan tanda baca saat relevan.** Panduan sumber menyebutkan, misalnya, penggunaan koma setelah transition word di awal kalimat dan batasan penggunaan *because* dalam tabelnya. Detail tersebut perlu dijelaskan dengan konteks yang tepat.&#x20;
+
+  [image](https://www.google.com/s2/favicons?domain=https://libguides.staffs.ac.uk\&sz=32)
+
+  Library at University of Staffordshire
+
+- **Hindari penggunaan berlebihan.** Linking words membantu alur tulisan, tetapi bukan berarti setiap kalimat harus dimulai dengan connector.
+
+- **Pisahkan materi sumber dan pengayaan.** Konten inti mengikuti Staffordshire; contoh baru, perbandingan tambahan, dan latihan adalah materi yang dikembangkan untuk The Margin.
+
+## **8. Rekomendasi struktur lesson final**
+
+Untuk versi pertama, aku menyarankan **12 unit pembelajaran**. Ini jumlah rancangan produk, bukan jumlah kategori yang ditetapkan sumber.
+
+| Unit | Materi                        |
+| ---- | ----------------------------- |
+| 01   | Introduction to Linking Words |
+| 02   | Addition                      |
+| 03   | Comparison                    |
+| 04   | Contrast & Alternatives       |
+| 05   | Cause & Reason                |
+| 06   | Effect & Result               |
+| 07   | Analysing Results             |
+| 08   | Introducing Examples          |
+| 09   | Emphasis                      |
+| 10   | Rephrasing & Clarification    |
+| 11   | Sequencing and Conclusions    |
+| 12   | Conjunctions & Conciseness    |
+
+Unit terakhir menggabungkan dua materi pendukung untuk efisiensi. Latihan paragraf tetap tersedia sebagai bagian dari beberapa unit dan sebagai evaluasi akhir, bukan harus menjadi lesson terpisah.
+
+Sebelum konten final dimasukkan ke aplikasi, semua contoh dan penjelasan perlu ditinjau kembali. Terutama kategori yang berdekatan, struktur grammar, dan tanda baca.
+
+## **Output akhir Blueprint 02**
+
+## **Learning Content Blueprint v1**
+
+Kategori materi dipetakan dari sumber Staffordshire.
+
+Struktur lesson dan format penjelasan ditentukan.
+
+Connector Explorer dirancang.
+
+Latihan dari identifikasi hingga paragraf ditentukan.
+
+Materi pendukung conjunctions dan conciseness dimasukkan.
+
+Konten lengkap beserta semua contoh dan kunci jawaban ditulis dan divalidasi.
+
+**Keputusan penting:** blueprint ini sudah menetapkan struktur konten, tetapi belum berarti seluruh materi siap dipublikasikan. Langkah berikutnya adalah menentukan **03 — Features & Functionality**, yaitu fitur mana yang wajib ada, cara kerja masing-masing fitur, dan bagaimana fitur tersebut mendukung materi yang sudah kita susun.
+
+Kita tetap belum coding sampai blueprint dan keputusan produknya cukup matang.

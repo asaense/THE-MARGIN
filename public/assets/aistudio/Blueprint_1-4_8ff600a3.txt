@@ -1,0 +1,632 @@
+NIHHH 😭 Kita mulai dari **Screen Blueprint 01 — The Grand Archive**, alias halaman utama The Margin.
+
+Ini bukan dashboard kartu-kartu biasa. Halaman utamanya adalah **satu scene perpustakaan fantasy yang bisa dieksplorasi**, dengan buku-buku sebagai pintu masuk ke fitur aplikasi.
+
+# **The Margin — Screen Blueprint 01**
+
+## **1. Tampilan utama: The Grand Archive**
+
+[mixtral-8x22B model | Clarifai - The World's AI](https://images.openai.com/static-rsc-4/-6DgxMTMjIe1PMnZ-nxw0aP06Ddh8sUIni2R4xRI2HmNZAcy2iBngkkatZ6LbwlKSMCpVIcEJk0PhZeMHM1-rd8cqbvOl8iQARn5ayz3kF75kG0y_NVMri63PN6AK6ag9UBwwL5sOe6CjxSjZEXTIseyraFLc0izr9yWNjdYutc?purpose=inline)
+
+[Midjourney V7 はコンセプトアート制作において実用的か？](https://images.openai.com/static-rsc-4/p_sEB8_EBvWP0_tGG0HMnCTQE-RG2GKut8YVpHCY1yIs6zcTWM_kbJ5HOUn1-d3nhpYmNKUYgmzwTvGlBbF_KJj3NTPKSHorkGeMrgE4TiJlR-pOmWM75Bk_suY-m8H_vKqrg7iRxIEr1zPnSHVUqlcxyRReBmRhtXNwkfjnSV8?purpose=inline)
+
+[Images of An ancient and mysterious library containing many arcane and dangerous books about magic. | Deep Dream Generator](https://images.openai.com/static-rsc-4/sCArrQ0CPUtigrGEt_tq2piQp4CpinrEY6qViPbqxtLQc0M_2sbLJqzMcPm2yYwuVSaceT2-eYXe9LReb2_6WG0A5RcmuNX-E4brHN6Bz9Pi5GBvGSIAKn5MHIbKopEBlxW2ULxgcKZRB6gVyV_jHhXPg0CQiAfSCqJ5tjg4Xjk?purpose=inline)
+
+15
+
+Referensi atmosfer dan tata ruang. Bukan mockup final dengan posisi tombol yang sudah ditetapkan.
+
+Bayangkan ketika aplikasi dibuka, pengguna langsung masuk ke ruangan ini. Tidak ada dashboard standar yang menyambut dengan banyak kotak.
+
+### **Susunan elemen layar**
+
+### **THE MARGIN**
+
+Aplikasi · navigasi dan profil
+
+THE GRAND ARCHIVE
+
+# **Welcome, Scholar.**
+
+Your next discovery awaits.
+
+The Foundations
+
+Learn
+
+The Art of Connection
+
+Explore
+
+Writer's Challenge
+
+Practice
+
+LAST OPENED
+
+Continue your journey
+
+Wireframe konseptual — komposisi scene, buku, dan elemen navigasi.
+
+Pada aplikasi sebenarnya, tiga buku tersebut bukan kotak seperti ilustrasi wireframe di atas. Bentuknya akan berupa **buku fisik yang berada di rak dalam ilustrasi perpustakaan**, lengkap dengan judul di punggung buku. Wireframe ini hanya menunjukkan fungsi dan hierarki elemennya.
+
+## **2. Apa yang terjadi saat setiap buku diklik?**
+
+Ini fungsi asli masing-masing buku di dashboard. Nama dan kontennya sudah mengikuti konsep The Margin.
+
+[Gregory Maguire's A Lion Among Men, Signed Edition](https://images.openai.com/static-rsc-4/xm0GFix7-DFNLpH_cltGbawVyf9Xc8BTosAqX_uqoZlD_kJCRRuuAr_Pm9F8MLoa9eEvFafbphWbTYsL3GfrdfUTiC0wcMp9kK5rtGvSkrMqpZ21ID0snnWFOJxnfeIUlAXb-1cuHTZdMuKtxtIdl9zP2VarXSpLUcNudImZryA?purpose=inline)
+
+**BOOK I — The Foundations**
+
+Belajar
+
+Membuka halaman daftar pelajaran dari dasar sampai penerapan.
+
+- Introduction to Linking Words
+- Addition and Comparison
+- Contrast and Alternatives
+- Cause and Effect
+
+Ketika bab dipilih, user masuk ke halaman materi dengan contoh, catatan penggunaan, dan latihan singkat.
+
+[Wahre Abbildung — Johann Carl Koken | Tom W. Ayling](https://images.openai.com/static-rsc-4/EGvW3gHZTYrcWRqyo406mkZ1HmSon7Oz75XFG7y3XN41iPCJ7G9EGSacQjHHQyf6tY2WoSxo62BVRnWpr-bl0RvwG98Sg4vMcythWpwFYpLWDpasZB5YShRzakObyEWt9kqsa2V0ST4KMym2DAqz_w6lAls84bgnRj8JPdenALE?purpose=inline)
+
+**BOOK II — The Art of Connection**
+
+Eksplorasi
+
+Membuka ensiklopedia linking words. User bisa mencari kata, memilih kategori, membaca makna, melihat contoh, dan membandingkan kata yang mirip.
+
+Contoh: memilih *however* menampilkan fungsi contrast, contoh kalimat, dan catatan tanda baca.
+
+[Signed Leatherbound Elantris - 10th Anniversary Edition by Brandon Sanderson | Dragonsteel – Dragonsteel Books](https://images.openai.com/static-rsc-4/urgyw8CdNqGpzMDVSDjRJntwJ0jfgquH9po07WiVHR2puWUAZIJzZpNY25UBc-8krTK-7B5l3-SBhoJc6_N2golF-mg7AEIlY3vCWvM7DhgyIqt6dXpmhieX0Ac40Yh0vUiwcnP3NYDtgTCTKzBFCrqXmSfRkv-zfle02Hv84EQ?purpose=inline)
+
+**BOOK III — The Writer's Challenge**
+
+Tantangan
+
+Membuka latihan dengan beberapa jenis tantangan:
+
+- Pilih connector yang sesuai konteks.
+- Perbaiki kalimat yang kurang tepat.
+- Susun kalimat menjadi paragraf.
+- Baca feedback dan coba lagi.
+
+Jawaban benar memberikan efek visual dan progres; jawaban salah memberi petunjuk yang membantu user belajar.
+
+[Leather Journal Renaissance - Etsy](https://images.openai.com/static-rsc-4/RiNn-JTecgK8hDLw6r443GUw56Q6SRdgjfZ9KwgXqhGXjHYpOVLOtM7MRD7KCEDBCc8PaiBiyrJjkbbEyW-bPRinW7QJLv7tU0RpREwzA52seK4g-PxO-YJFl8gmV2Y6Ckcnu3mHH5_t8dMeNlEQMX8QqoS-Q4u7dK9278KXoEk?purpose=inline)
+
+**BOOK IV — The Scholar's Journal**
+
+Progres
+
+Membuka catatan perjalanan belajar, bab yang selesai, hasil latihan, connector yang sudah ditemukan, dan materi yang perlu dipelajari lagi.
+
+Semua buku tersebut adalah konsep fitur yang akan kita implementasikan, bukan fitur yang sudah berjalan.
+
+## **3. Detail interaksi pada scene utama**
+
+| Objek di perpustakaan | Saat disentuh                                                           |
+| --------------------- | ----------------------------------------------------------------------- |
+| Buku di rak           | Buku menonjol sedikit, judul tampil, lalu panel detail terbuka.         |
+| Rak tertentu          | Kamera atau fokus visual bergeser ke kelompok buku tersebut.            |
+| Meja belajar          | Membuka akses cepat ke pelajaran terakhir dan tugas yang belum selesai. |
+| Pintu bercahaya       | Membawa user ke Trial Chamber untuk latihan.                            |
+| Jurnal di meja        | Membuka ringkasan progres.                                              |
+| Tombol menu           | Menampilkan navigasi, pengaturan, dan bantuan.                          |
+
+Kita juga perlu menyediakan petunjuk berupa label saat objek dipilih. Jadi, user tidak harus menebak fungsi setiap benda hanya dari gambarnya.
+
+## **4. Perbedaan tampilan HP dan laptop**
+
+[urjiko's Content - GameGuardian](https://images.openai.com/static-rsc-4/_WiiYMbSoeiDjKYnY0qGzPJJzE--oN11ynGlf6gpOfsdARUZkfIUu_FLO00Ximpu3FynD3Zdb28ZBgc8f-LAy6BDRjUPsm-ENG_Mlx8DxVUi6HMFFfzlRdCS1fFZs2rYOizqXHnfbFr16W--DcBcql03Jh50KZT-1JKYRQa2sbY?purpose=inline)
+
+**Mobile-first**
+
+Scene memenuhi layar. Buku dapat disentuh, detail tampil dalam panel bawah, dan tombol kembali mudah dijangkau.
+
+[独自開発のAIを活用したストーリー制作サービス 「NovelShaft(ノベルシャフト)」をリリース　 小説執筆やストーリー構築の工程が簡単に | NEWSCAST](https://images.openai.com/static-rsc-4/HTBe3AoxedqKPqgqnp3CP61ilMvJ7x8UijUYABnqJ_ws6_6fA9c-54L-pNWweno3iOIYNk-cXW1dxXnolL8XJUNRaLmc7RyQqGn760jZXUknTTTVTFA5KnHwbPVCt9tX6Yyvvs-YrlBE2AS-weNLctwLBV-NSLgMznau78U6WBg?purpose=inline)
+
+**Desktop**
+
+Scene lebih lebar. Area rak dan meja lebih terlihat, sedangkan panel detail bisa muncul di sisi layar.
+
+Kita tetap harus menjaga teks, navigasi, dan kontrol agar nyaman digunakan di kedua ukuran layar. Ini sejalan dengan pedoman PWA tentang responsivitas, aksesibilitas, performa, dan pengalaman mandiri seperti aplikasi.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://developer.mozilla.org\&sz=32)
+
+MDN+1
+
+
+
+## **5. Yang akan kita kerjakan berikutnya**
+
+Blueprint halaman utama ini menetapkan:
+
+- Scene perpustakaan sebagai dashboard.
+- Empat buku utama dengan fungsi yang berbeda.
+- Objek interaktif dengan respons yang jelas.
+- Panel detail dan navigasi kembali.
+- Adaptasi layar HP dan desktop.
+
+
+Okeee, lanjut! Kita masuk ke **Screen Blueprint 02 — Book Preview & Chapter Selection** untuk The Margin. 📚
+
+Di layar ini, user sudah mengetuk salah satu buku di perpustakaan. Kita mau transisinya terasa seperti membuka buku di dalam game fantasy, bukan masuk ke halaman website biasa.
+
+Tujuan layar ini ada tiga:
+
+- Bikin user merasa sedang menemukan sebuah buku penting di dunia The Margin.
+- Menjelaskan isi buku sebelum user mulai belajar.
+- Membuat pemilihan bab terasa seperti menjelajahi koleksi pengetahuan, bukan melihat daftar menu biasa.
+
+## **1. Layar Book Preview**
+
+[There is a book open on a table in a library - SeaArt AI](https://images.openai.com/static-rsc-4/WKXzeVk9yC14kOJoW6csPFdIRop9_AcEbLSarXf8RcHx0TIYREpJFI1bpzHK73kYO3R7EA4Cgu236LPApm2a8dug6NQl8G30ZMJI6kIXJ2PuxvxtFaKxpUhcXKAcQrlq4xzAxmED-by1pZ6GBsDI7R8XpiASEUrqQBO8Dr5BwrQ?purpose=inline)
+
+[Ariana and the Elder Codex](https://images.openai.com/static-rsc-4/3k9xypw6CnQ1wKMy3GLk5BIjoi3vEk2ZDq57BVaO3S8822BAown9fiHdCRhABdD_VO_mfU-Ma9Fwvnaweou7wpm6gzGVlCL9dI-qy1VidlY7tB0xKS9pOuuYXTkRz-QDfKXNk_Rpq_vFPS1Z9I-mB8Qud_J3qCk0WlriNN4Vbso?purpose=inline)
+
+[⚔️FANTASY RPG UI ASSET PACK \[EVERDUSK\] | GameDev Market](https://images.openai.com/static-rsc-4/dQR7BkR9nxg__JgEMyWVgyDfdKAMAL5xCGXufpTvXKI2SXPxZIMFgCCijo-MmpXRlOOifCEezp5ds1ihWTuWADXKjaavG0AFdBmztRoN-JsQ3C9mrjlUwHt4Yp6F2iEIUz1KIW5CtJ2AT5wEU_1Jo8KnoAlcotWhF3JZIwd1aS4?purpose=inline)
+
+10
+
+Saat buku dipilih, scene tidak langsung menghilang. Buku yang dipilih menjadi fokus, lalu panel detail muncul di atas suasana perpustakaan.
+
+Contohnya, user memilih **The Foundations**.
+
+VOLUME I · THE GRAND ARCHIVE
+
+[1856 A Residence In Tasmania by Capt. H. Butler Stoney Australian Hist | Antique Books Australia](https://images.openai.com/static-rsc-4/_Ez1bE49XFwHWVhMXgJldp34pW5-6oVYMhe-hZ1KuujfKqD8qXQcvJDUFxDjDSa0f809psUn5bh_WSQIBFubfUG-exAb_BkGDwpWuGkePtYGgtAmg2r_sjlF_kjsRPH90XFENFATnT1MHVXdHczjiz7ibYFGfJcSIl8Sc_b6Ut0?purpose=inline)
+
+# **The Foundations**
+
+THE ART OF ACADEMIC WRITING
+
+Discover how ideas connect, flow, and form meaningful academic writing.
+
+### **12**
+
+Lessons
+
+### **Beginner**
+
+Difficulty
+
+### **0%**
+
+Progress
+
+OPEN BOOK  →
+
+Contoh visual dan data konseptual, belum merupakan aplikasi yang berjalan.
+
+### **Perilaku layar**
+
+- **Animasi masuk:** buku membesar sedikit, lalu panel detail muncul.
+- **Bookmark:** menyimpan buku sebagai favorit.
+- **Open Book:** membuka daftar bab.
+- **Back:** mengembalikan user ke scene perpustakaan, idealnya dengan posisi visual yang tetap konsisten.
+
+Detail buku seperti jumlah bab dan tingkat kesulitan harus berasal dari konten yang benar-benar kita buat, bukan angka dekoratif yang tidak sesuai.
+
+## **2. Layar Chapter Selection**
+
+Setelah menekan **Open Book**, user melihat bab-bab di dalam buku.
+
+THE FOUNDATIONS
+
+## **Choose a chapter**
+
+Your journey through academic writing begins here.
+
+### **01**
+
+The Beginning
+
+Introduction to Linking Words
+
+START HERE
+
+### **02**
+
+Adding Ideas
+
+Addition and supporting points
+
+CHAPTER 02
+
+### **03**
+
+Finding Similarities
+
+Comparison and relationships
+
+CHAPTER 03
+
+### **04**
+
+The Turning Point
+
+Contrast and alternatives
+
+CHAPTER 04
+
+### **05**
+
+Cause & Consequence
+
+Reasons, effects, and results
+
+CHAPTER 05
+
+Daftar di atas adalah contoh awal. Blueprint konten tetap akan menentukan seluruh bab secara lengkap.
+
+Bab tidak perlu tampil sebagai daftar standar di versi final. Kita bisa membingkainya seperti halaman indeks buku tua, dengan ilustrasi kecil atau simbol khusus untuk setiap topik. Namun, judul dan deskripsinya harus tetap terbaca dengan jelas.
+
+## **3. Apa yang terjadi saat bab dipilih?**
+
+Alur berikutnya:
+
+**Chapter Selection**
+
+Pilih topik yang ingin dipelajari
+
+**Lesson Introduction**
+
+Tujuan belajar dan pengantar singkat
+
+**Interactive Lesson**
+
+Contoh, penjelasan, interaksi, dan latihan
+
+**Chapter Complete**
+
+Feedback, hasil, dan pembaruan progres
+
+Setiap layar punya fungsi sendiri, tetapi semuanya tetap terasa berada dalam satu dunia yang sama.
+
+## **4. Aturan teknis untuk implementasinya nanti**
+
+Kita pertahankan batas realistis untuk PWA:
+
+- Animasi dan parallax memakai CSS, dengan JavaScript untuk mengatur status interaksi.
+- Setiap buku dan bab memiliki identitas serta tujuan navigasi yang jelas.
+- Tombol kembali mempertahankan konteks agar user tidak merasa dilempar ke halaman baru yang terpisah.
+- Tampilan detail menyesuaikan layar HP dan desktop.
+- Aset gambar dioptimalkan agar scene tidak terlalu berat.
+- Navigasi dan konten inti tetap bisa digunakan tanpa harus mengandalkan animasi.
+
+PWA memang bisa dibuat terasa seperti aplikasi melalui tampilan mandiri, ikon aplikasi, responsivitas, dan navigasi yang konsisten; tetapi kualitas pengalaman tetap perlu diuji pada perangkat dan browser yang ditargetkan.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://developer.mozilla.org\&sz=32)
+
+MDN+1
+
+Lanjuttt 😭🔥 Sekarang kita desain bagian paling penting dari The Margin: **Screen Blueprint 03 — The Interactive Lesson**.
+
+Di sinilah kita membuktikan kalau The Margin bukan cuma game visual yang keren, tetapi aplikasi belajar yang benar-benar interaktif. User tetap berada dalam dunia fantasy, tetapi ketika mulai belajar, mereka bisa membaca, mencoba, bereksperimen, mendapatkan feedback, dan menyelesaikan quest.
+
+# **Blueprint 03 — The Interactive Lesson**
+
+## **1. Konsep layar: The Learning Sanctum**
+
+Bayangin setelah memilih satu bab, buku terbuka di atas meja belajar di dalam perpustakaan. Halaman buku menjadi area materi, sementara ruangan fantasy tetap terlihat sebagai latar.
+
+[Arcane Academy Desk by brackenthedare on DeviantArt](https://images.openai.com/static-rsc-4/RmLdEDNwkP2H4OaL-X3Ma7FFqVc036j7R84P8WB8CnI4zntqupScU8yX5G2eQNGX4p3f9JEJ7bGip-I0cb8sxqX1AwYVFBs_75gPZ8ySgtkYm___wF9xQmMuDMarGZQl0RmcVM_J_UEIddfs-t2cf_QwVL825IlBApagyRnJGo4?purpose=inline)
+
+[Fantasy Writing Prompts | Chapter Blog](https://images.openai.com/static-rsc-4/eb93gb_LB1CjzT2Tcgl7a49UoocJCejKoKpgJZR8tRJcHvA6wZEY5_zCEgHqmYeNy1u_COvAU8D-5W3KN8xv2XVi2HTOVvsn3ND3CSg6CtDuf8169CX4Jcm9NINNyWRd5ZKoMKJkkR8OeXrbOqglUHq9JHr-wTnWVQHVpH7TQ8I?purpose=inline)
+
+[TLI Compendium](https://images.openai.com/static-rsc-4/8fhsqAiNGymYIge0lJM9JVOVDf3CpxMQMDNGNwHI0FaIVoXWr66F56kn_iNz8HjGRijEuh5IV92lAorfIvjQ-LU07Ed7aSxMo6RpEW2c1dChpM33BkVFzRqXEZFkJBbceetJvHNIZ1BjxCTI-g16FX43Jt0qtjuxCmoOgnvuel8?purpose=inline)
+
+12
+
+Referensi suasana dan antarmuka. Tata letak final akan disesuaikan untuk layar HP.
+
+Prinsip utamanya: **lingkungan terasa seperti game, tetapi materi belajar tetap menjadi fokus utama.**
+
+## **2. Susunan layar belajar**
+
+Ini rancangan konten yang akan tampil di dalam *The Learning Sanctum*.
+
+THE FOUNDATIONS · CHAPTER 04
+
+LESSON 04
+
+# **The Art of Contrast**
+
+Learn how writers connect ideas that differ or oppose one another.
+
+DISCOVER
+
+### **What is contrast?**
+
+Contrast connectors show a difference between ideas.
+
+Example
+
+The method is inexpensive.
+
+However,
+
+it requires more time.
+
+TRY IT
+
+### **Complete the sentence**
+
+The experiment was carefully planned. \_\_\_, the results were inconclusive.
+
+A. However
+
+B. Furthermore
+
+Pilih jawaban untuk melihat feedback.
+
+Lesson progress
+
+2 of 5 steps
+
+Ilustrasi struktur layar, bukan fitur interaktif yang sudah berjalan.
+
+### **Bagian-bagian layar**
+
+1. **Header:** tombol kembali, nama bab, dan bookmark.
+2. **Lesson introduction:** judul dan tujuan belajar.
+3. **Discover:** penjelasan singkat dan contoh kalimat.
+4. **Try It:** interaksi langsung untuk menguji pemahaman.
+5. **Progress:** penanda langkah yang sudah diselesaikan.
+
+Materi ditampilkan dalam potongan kecil, dengan satu fokus utama pada setiap tahap. Ini membantu menghindari layar HP yang terlalu padat dan menjaga perhatian pada pelajaran.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://doi.org\&sz=32)
+
+DOI+1
+
+
+
+## **3. Interaksi yang benar-benar dilakukan user**
+
+Aku ingin setiap lesson menggunakan alur yang konsisten.
+
+**Step 1 — Discover**
+
+User membaca definisi singkat dan melihat contoh dalam konteks akademik.
+
+**Step 2 — Interact**
+
+User mengetuk kata yang disorot untuk melihat fungsi, makna, atau catatan tanda bacanya.
+
+**Step 3 — Practice**
+
+User memilih connector yang sesuai, memperbaiki kalimat, atau menyusun potongan paragraf.
+
+**Step 4 — Feedback**
+
+Jawaban benar mendapat penjelasan dan animasi keberhasilan. Jawaban salah mendapat petunjuk serta kesempatan mencoba lagi.
+
+**Step 5 — Complete**
+
+User melihat rangkuman, hasil latihan, dan tombol untuk melanjutkan ke tahap berikutnya.
+
+## **4. Unsur game tanpa mengganggu pembelajaran**
+
+- **Quest objective:** setiap pelajaran memiliki tujuan yang jelas.
+- **Magical feedback:** efek cahaya atau simbol muncul saat user menyelesaikan tantangan.
+- **Knowledge unlocked:** connector baru masuk ke koleksi jurnal setelah dipelajari.
+- **Progression:** bab berikutnya dapat direkomendasikan setelah bab sebelumnya selesai.
+- **Resume learning:** user bisa melanjutkan dari langkah terakhir yang tersimpan.
+
+Animasi harus memperjelas aksi dan hasilnya, bukan sekadar hiasan. Penelitian mengenai UI aplikasi belajar mobile juga mengingatkan bahwa terlalu banyak animasi dan informasi yang tidak relevan dapat menambah beban kognitif.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.mdpi.com\&sz=32)
+
+mdpi.com+1
+
+
+
+## **5. Batas implementasi untuk versi pertama**
+
+Semua interaksi di atas bisa dibuat dengan HTML, CSS, dan JavaScript tanpa harus menggunakan game engine.
+
+| Kebutuhan                   | Implementasi awal             |
+| --------------------------- | ----------------------------- |
+| Buku dan halaman materi     | HTML dan CSS                  |
+| Animasi interaksi           | CSS transitions dan keyframes |
+| Soal, jawaban, dan feedback | JavaScript                    |
+| Progres dan bookmark        | `localStorage`                |
+| Transisi antar-layar        | JavaScript dan CSS            |
+| Tampilan instalasi aplikasi | PWA                           |
+
+Kita belum membutuhkan AI untuk menilai esai, server multiplayer, atau dunia 3D penuh. Fokus versi pertama adalah satu pengalaman belajar yang utuh, berfungsi, dan sudah diuji.
+
+**Screen Blueprint 03 selesai sebagai rancangan awal.**
+
+
+Oke, lanjuttt. Kita masuk ke **Screen Blueprint 04 — The Trial Chamber**, bagian tempat user menguji pemahaman linking words dengan tantangan yang berasa kayak quest di game RPG, bukan sekadar kuis biasa.
+
+# **Screen Blueprint 04 — The Trial Chamber**
+
+[Ultra Unlimited | Consciousness Technology Infrastructure — Ultra Unlimited](https://images.openai.com/static-rsc-4/3Ttg0flo9Cv0FBUkSTylL4s28IU1dpML3eva7rLp_JpIJK3cma66wysKr6YrE4P5FgzGgEtobYNVUNXR4-3YTsbs0GGOXXJmwCJvwyC8kOQr-UwMp8fflfgHAHmsp1VcYfdCh2gu-azdQIBMqKknqiPoqvR5E3dZJfRAkSURAd8?purpose=inline)
+
+[Hydall's Library Building / Landmark in Golwildom, The Broken Kingdom | World Anvil](https://images.openai.com/static-rsc-4/lYkxS0sGWbO1DzU8SwTmPyx-yCJVDaTVchCw8ZH5nZB9MZUgbf6caITe4YI1i5TanAjdAzeGVbUWA-yHz4zcoaH7pGrKqa9xLT8BB6l3kf9MZ4C8WGQyED_BSDExqF7jHDlV5Yd1bG6Q2gZvyE5vfluNl1TJSPCvybx0sKf-uJA?purpose=inline)
+
+[How to Write a Plot Twist That Actually Works (Without Cheating Your Reader)](https://images.openai.com/static-rsc-4/fQ24iFCMmYeOwEeGZ-TKpyPW5wKi_C7ghI8tciZ4dNZRACh0D_fduLfCchy_vf60Ag-ovXcVhj0HGAhuFMHmfekBxZcazqU5SGry5uMFjRLb6yltzF_3B_cleFyXbbNcrUR4VrkXJbiCDE2dw_Hvs5XALZSieuheJCSeZDBWurk?purpose=inline)
+
+14
+
+## **1. Konsep utama**
+
+Nama area: **The Trial Chamber**
+
+Fungsi: menguji apakah user bisa memilih dan menggunakan linking words sesuai konteks dalam academic writing.
+
+User masuk ke ruangan ujian kuno yang punya beberapa *trials*. Setiap tantangan mewakili kemampuan tertentu. Semakin banyak tantangan yang diselesaikan, semakin banyak pengetahuan yang terbuka di *Scholar’s Journal*.
+
+Bedanya dengan kuis biasa: tantangan dikemas sebagai misi, tetapi pertanyaannya tetap jelas dan fokus ke materi.
+
+## **2. Tampilan layar**
+
+[Blessed Upgrade Scroll Guide: Maximize Your Gear Success - The Saturday Blessings](https://images.openai.com/static-rsc-4/hrAX9gkBsSsJjSnF09Rkwvyu5WCcbihPUkpNW2d6PegSD_NEp0RHEbidZay7j6KOEcGjAfoMVYJ1XkTcwfT85BF9jT_zyqBSPUVMvyb3DgYIKo48qdd0B9-LxEmOijR6xIJI612YiHtc0w4W3wDyLf_ZtJK_9mg3DlwpIdkwjJY?purpose=inline)
+
+**A. Quest Board**
+
+Berisi daftar tantangan yang tersedia, tingkat kesulitan, dan progres penyelesaian.
+
+- *The Missing Link* — pilih linking word yang tepat.
+- *The Broken Sentence* — perbaiki penggunaan connector.
+- *The Fragmented Passage* — susun kalimat menjadi paragraf yang koheren.
+- *The Final Trial* — selesaikan tantangan gabungan.
+
+[Enchanted Magical Book | Captivating Aura & Mystical Secrets | AI Art Generator | Easy-Peasy.AI](https://images.openai.com/static-rsc-4/2YsTY97JF7xtcH2Af9lgVoQBP3vchCJCDqLf6D_8w5lqKyvm1K-50RGKPDVj0oQtu0szSPv8iEXn0S_Y9yLqb2TZDJmmioojY1X0zhu0m8z6CWbxmnyeLYnD9LXc5WzkBJKWU3rzu6yaK3cq2hQYlrpGn7j1QTl3ylc1r4T4mC0?purpose=inline)
+
+**B. Challenge Area**
+
+Saat memilih misi, layar berganti ke area tantangan. Pertanyaan ditampilkan di atas panel seperti perkamen, dengan opsi jawaban yang bisa ditekan.
+
+Ada indikator tahap, instruksi singkat, dan tombol *Hint* jika user membutuhkan bantuan.
+
+[Enchanted Treasure Chests Leonardo Ai Prompt | PromptBase](https://images.openai.com/static-rsc-4/_gXxuXjHBoq7JOLBOH0b68ws8SgWOKSomT9vvqgXQenw5MuMeN1UskyYxYQK8EjR78NsKntz5qPEu10UdbA8lCtb4NibnugJQ7UIhdYBhW5A7phQ6Za5Pu7QiHxNTawzIFbXm0CD6rt-bl8Z9kjD_EejKu95P7UneRq-U6ka2E8?purpose=inline)
+
+**C. Trial Result**
+
+Setelah menjawab, user menerima penjelasan, skor, dan hadiah progres. Jawaban salah bukan berarti langsung gagal; user bisa memahami alasannya lalu mencoba lagi.
+
+## **3. Detail interaksi setiap challenge**
+
+[How to paint magical glowing runes | Creative Bloq](https://images.openai.com/static-rsc-4/cYCmWQHFmhAshJTWxzt2vhgptalLUXF5bDQ8XEz4-4mpvq0s59fTDVrs_fwNBJCiksXVzRYEt4saIapBotNQs1qfI4kxCSX5ipBtDSdV2gClKIuBKkAkBcWi-3Z-eXIzVdmo0Zy7Wgi-oDgG_EnjynW5-91IX1-KOqBN0kxX8iY?purpose=inline)
+
+**Trial I — The Missing Link**
+
+Pemula
+
+Memilih linking word berdasarkan konteks.
+
+Contoh soal:
+
+*Online learning is flexible. \_\_\_, students need to manage their time carefully.*
+
+Furthermore
+
+However
+
+For example
+
+Check Answer
+
+[Disguise Self | Monsters and Magic](https://images.openai.com/static-rsc-4/7z--B1nPefms3EqIOMB6pSNlyMmXIFbP3yxwrKoopeSIOcXTxndvB1x9vVseBRslh8wL1XiTGX8ZDqs-Zlz106vrNi-5-BxJmqfKyvLw19-LHjl9pStFiqJZtPITOj5tGh9fTt4SeuRbV4mkx6Zq0oPVnjGmmJVQED9beCnd0cw?purpose=inline)
+
+**Trial II — The Broken Sentence**
+
+Menengah
+
+Memperbaiki connector yang tidak sesuai.
+
+Contoh soal:
+
+*The study was carefully designed. For example, the results were unreliable.*
+
+Tugas user: mengganti *For example* dengan connector yang menunjukkan kontras.
+
+Jawaban yang diharapkan: **However**.
+
+Feedback juga menjelaskan kenapa *For example* kurang tepat: connector itu memperkenalkan contoh, bukan menunjukkan pertentangan.
+
+[The Infinite Tale Returns! - by Chris Mullendore](https://images.openai.com/static-rsc-4/3psQPtZGXpIDgOsQIm6rQAwriLkKp-HKTIlVe1zOWwokrY3xfh4HzfShtcXdeCYffSknz7A8M7E_OdLEM1vv3Sz73YHuQJMTLnknDFar9D3YWO35Bj2ztYG9nuwIPy_4Gceh7SseJM9ubGQxtdpwOG7mj_gsafEoDV06-ZU-U10?purpose=inline)
+
+**Trial III — The Fragmented Passage**
+
+Menengah–Lanjut
+
+Membangun alur paragraf yang koheren.
+
+User menyusun beberapa kalimat berdasarkan urutan logis, lalu memilih connector yang menghubungkan ide-idenya.
+
+Tantangannya bukan cuma menghafal arti kata, tetapi memahami bagaimana satu ide berhubungan dengan ide berikutnya.
+
+[Deadwood City Adventure, A CYOA ChatGPT4+DALL-E3 Text-Based RPG | by Dave Hallmon | Medium](https://images.openai.com/static-rsc-4/SDEdS-OOw7InUMuJmLpS9ffqYeEfppd7RZZLbdhwCQNkMvqrO-cXVucNgCyM80SMhQp2ifOza2uxJSNjobK1RRrecyZyCWcsBCkisGp6d2f8xAL1IYICoOyjLQaV3wwqC3oFBoFNIFZ6LjsQtzJYUCh5BIMOJwO-tEXINBRpSgo?purpose=inline)
+
+**Trial IV — The Final Trial**
+
+Tantangan akhir
+
+Menggabungkan beberapa kemampuan.
+
+User menyelesaikan satu paragraf pendek yang membutuhkan connector untuk penambahan ide, kontras, contoh, dan kesimpulan.
+
+Penilaian mempertimbangkan ketepatan pilihan dan koherensi, bukan kecepatan saja.
+
+## **4. Sistem feedback dan reward**
+
+Setelah menjawab, user mendapat tiga hal:
+
+- **Result:** jawaban tepat atau perlu diperbaiki.
+- **Reason:** penjelasan fungsi connector dalam konteks tersebut.
+- **Next step:** lanjut, coba lagi, atau buka materi terkait.
+
+Feedback sebaiknya menjelaskan alasan jawaban benar atau salah, bukan hanya menampilkan skor. Riset tentang feedback dalam pembelajaran berbasis komputer menemukan bahwa penjelasan yang lebih terperinci dapat lebih bermanfaat dibandingkan sekadar memberi tahu benar atau salah.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://journals.sagepub.com\&sz=32)
+
+Sage Journals+1
+
+
+
+Reward yang bisa dipakai:
+
+- **Knowledge Shards:** poin progres dari menyelesaikan tantangan.
+- **Connector Discovery:** connector baru tercatat di *Scholar’s Journal*.
+- **Trial Completion:** tanda bahwa satu tantangan selesai.
+- **Mastery Record:** catatan topik yang sudah dikuasai dan yang masih perlu dilatih.
+
+Jangan memberi hukuman berlebihan untuk jawaban salah. Fokusnya adalah belajar sampai paham.
+
+## **5. Alur user**
+
+**The Grand Archive** — masuk ke Trial Chamber
+
+Pilih quest dan tingkat kesulitan
+
+Kerjakan soal dan gunakan hint bila perlu
+
+Terima feedback dan perbaiki jawaban
+
+Hasil disimpan ke Scholar’s Journal
+
+## **6. Implementasi teknis**
+
+Karena The Margin dibuat dengan HTML, CSS, dan JavaScript statis:
+
+| Fitur               | Implementasi                          |
+| ------------------- | ------------------------------------- |
+| Soal dan opsi       | Data soal dalam JavaScript            |
+| Pemeriksaan jawaban | Fungsi JavaScript                     |
+| Feedback            | Panel dinamis berdasarkan jawaban     |
+| Progress quest      | `localStorage`                        |
+| Animasi reward      | CSS transitions/keyframes             |
+| Pindah area         | Navigasi antarlayar dengan JavaScript |
+| Tampilan HP         | Responsive CSS                        |
+| Dukungan PWA        | Manifest, ikon, dan service worker    |
+
+**Catatan penting:** skor, progress, dan reward di versi awal hanya disimpan secara lokal pada perangkat/browser. Belum ada akun atau sinkronisasi lintas perangkat.
+
+## **7. Kriteria sebelum lanjut ke desain visual**
+
+**Trial Chamber checklist**
+
+0/6
+
+Setiap quest punya tujuan belajar yang jelas.
+
+Jawaban salah tetap mendapat penjelasan yang membantu.
+
+User dapat mencoba kembali tanpa kehilangan seluruh progres.
+
+Teks dan tombol tetap nyaman digunakan di HP.
+
+Animasi tidak menghalangi soal atau feedback.
+
+Progress tersimpan setelah halaman dibuka kembali.
+
+## **Berikutnya: Screen Blueprint 05 — The Scholar’s Journal**
+
+Di layar berikutnya kita rancang jurnal progres yang menyimpan connector yang sudah ditemukan, lesson completion, hasil trial, dan topik yang perlu dipelajari lagi—tetap dengan nuansa RPG, bukan dashboard statistik biasa.

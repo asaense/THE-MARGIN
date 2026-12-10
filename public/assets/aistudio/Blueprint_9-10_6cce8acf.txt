@@ -1,0 +1,695 @@
+Okeee, kita lanjut CONNEXT! 🔥
+
+Blueprint UI/UX 01–08 sudah menjadi fondasi desain **The Margin**. Sekarang kita masuk ke tahap lanjutan sebelum coding, dengan urutan yang jelas supaya nanti implementasinya di AI Studio → GitHub → Vercel tetap terarah.
+
+Urutan berikutnya:
+
+**Blueprint 09 — Login & Sign Up**
+
+Kita kerjakan sekarang
+
+Registrasi, login, Google Sign-In, reset password, session, dan pengalaman pengguna saat masuk pertama kali.
+
+**Blueprint 10 — Firebase & Struktur Data**
+
+Authentication, Firestore, struktur dokumen, sinkronisasi progres, dan Security Rules.
+
+**Blueprint 11 — Overall User Flow**
+
+Alur dari pertama membuka aplikasi sampai belajar, berlatih, menyimpan progres, dan kembali lagi.
+
+**Blueprint 12 — Technical Blueprint**
+
+Arsitektur PWA, komponen, struktur proyek, integrasi Firebase, keamanan, dan rencana implementasi.
+
+Kita tetap mempertahankan arah desain yang sudah dipilih: **The Margin sebagai PWA yang bisa diinstal, dengan dunia interaktif bergaya hybrid 2.5D**, bukan dashboard biasa. Empat buku utama tetap menjadi pintu masuk fitur: The Foundations, The Art of Connection, The Writer’s Challenge, dan Scholar’s Journal.
+
+# **BLUEPRINT 09 — LOGIN & SIGN UP**
+
+Project: CONNEXT · Product: The Margin · Phase: UI/UX Blueprint · Status: Draft spesifikasi sebelum coding
+
+## **1. Tujuan halaman**
+
+Halaman autentikasi harus membuat pengguna bisa masuk ke The Margin dengan mudah, tanpa menghilangkan atmosfer dunia literasi yang sudah dibangun.
+
+Login bukan sekadar form di atas background polos. Halaman ini merupakan **pintu masuk menuju dunia The Margin**.
+
+Tujuan utamanya:
+
+- Pengguna baru dapat membuat akun.
+- Pengguna lama dapat masuk kembali.
+- Pengguna dapat memulihkan akses jika lupa password.
+- Progres belajar tersimpan pada akun masing-masing.
+- Pengguna bisa logout dan mengelola sesi secara aman.
+
+## **2. Konsep visual dan layout**
+
+[Old Library with Arched Window and Dark Wood Shelves — Free Interior Image Free AI Image - PAKUTASO](https://images.openai.com/static-rsc-4/U6TRO_kKO7oUGwciGGbhMLpO9BsvyVLcFQckYFXydpqtjFm6w90afSPilxah1VXYmlh_hw672olXo9IzlYSOhE1_vXZppEwpnw2LL4gzsjb5XxmrqsIeigdD0MnuAYkWufmyrzmcypt8rMxJpFn6gf1DXgXkO2E8Ton2EbSd6y0?purpose=inline)
+
+[pakutaso.com](https://www.pakutaso.com/en/20250524131post-43749.html?utm_source=chatgpt.com)
+
+AUTHENTICATION · CONCEPT
+
+# **Enter The Margin**
+
+*Every great journey begins with a single page.*
+
+Visual referensi atmosfer. Ini bukan mockup final atau aset yang sudah ditetapkan.
+
+**Arah desain:**
+
+- Background berupa sudut perpustakaan The Margin yang gelap, hangat, dan sinematik.
+- Cahaya keemasan sebagai fokus visual.
+- Form berada dalam panel yang terbaca jelas di atas background.
+- Ornamen buku, partikel halus, dan animasi secukupnya.
+- Tampilan responsif untuk HP dan desktop.
+- Form tetap menjadi fokus utama, bukan dekorasi.
+
+Untuk HP, form ditampilkan dalam satu kolom. Untuk desktop, ilustrasi perpustakaan dapat mengambil sisi kiri, sementara panel autentikasi berada di sisi kanan.
+
+## **3. Halaman yang harus tersedia**
+
+[Quiet Wealth Society](https://images.openai.com/static-rsc-4/SNQDHQxcBNYJ9lDEATbVqpBmIIEMuzq5AcT3dq_LC6PGj3uMZLtcGBcQAyTAeUE35yNksBRx6PBRcImO5IYe5khpAiin_W1U2ZHn9B6cB47rMbgvrcVJVAhAMoqkC-CcC_2gznvgj07pNq67xaeQx4p48oIkdek1fs7mpUf9vZM?purpose=inline)
+
+**09A — Login**
+
+Pengguna yang sudah mempunyai akun dapat masuk menggunakan email dan password atau Google.
+
+CTA utama: Enter The Margin
+
+[Daily UI #062 - Sign Up Form by Katyayani Singh on Dribbble](https://images.openai.com/static-rsc-4/rm91t-OD2sZ6-XYAAQI9XO39V3Xy6dHyroNtHoPLAqQNOfyFP2QA5XfiSRsYNMeEnYFEjoXjpeQ6ns3gQLp8_QINK3qIrsQzTR1Uiq_0NIly0fsym--TjRH0RMOmlgbwxFmmQ-2rTnuXcWeUJTyvmLMQn_gAW5Es9o0wArT8xmE?purpose=inline)
+
+**09B — Sign Up**
+
+Form registrasi akun baru dengan identitas dasar pengguna.
+
+CTA utama: Create My Account
+
+[Галерея Темной Академии | Эстетические Фото и Вдохновение - imageupload.app](https://images.openai.com/static-rsc-4/sfG4L5fURYjv9JC4407K0tgg0B46d24hHZ-VKfFp_rITBhIhhkc9ch7sHdBRBRtIICHX6ZnuHvgo94dI_j5m43GRTYmR9ZE2YatAxSGAu9tZTJ66b3iDt6PSbgpSts0MJTzvgX-5OA2wbBzvh3fK2QE6oCXfbwwM-w3-9jBRDCc?purpose=inline)
+
+**09C — Forgot Password**
+
+Pengguna memasukkan email untuk menerima tautan reset password.
+
+CTA utama: Send Reset Link
+
+## **4. Blueprint 09A — Login**
+
+Urutan elemen dari atas ke bawah:
+
+[There is a book open on a table in a library - SeaArt AI](https://images.openai.com/static-rsc-4/WKXzeVk9yC14kOJoW6csPFdIRop9_AcEbLSarXf8RcHx0TIYREpJFI1bpzHK73kYO3R7EA4Cgu236LPApm2a8dug6NQl8G30ZMJI6kIXJ2PuxvxtFaKxpUhcXKAcQrlq4xzAxmED-by1pZ6GBsDI7R8XpiASEUrqQBO8Dr5BwrQ?purpose=inline)
+
+# **The Margin**
+
+Welcome back, Scholar.
+
+Email Address
+
+you\@example.com
+
+Password
+
+Enter your password
+
+Forgot password?
+
+Enter The Margin
+
+OR CONTINUE WITH
+
+Continue with Google
+
+New to The Margin? Create an account
+
+Contoh wireframe konseptual. Belum terhubung ke Firebase dan bukan form autentikasi yang berfungsi.
+
+### **Detail interaksi**
+
+| Elemen               | Perilaku                                           |
+| -------------------- | -------------------------------------------------- |
+| Email                | Menerima alamat email dan validasi format          |
+| Password             | Input tersembunyi dengan tombol tampil/sembunyikan |
+| Forgot password      | Membuka halaman reset password                     |
+| Enter The Margin     | Memvalidasi form, kemudian memanggil Firebase Auth |
+| Continue with Google | Memulai Google Sign-In melalui Firebase            |
+| Create an account    | Beralih ke halaman Sign Up                         |
+
+Ketika login berhasil, pengguna diarahkan ke Grand Archive. Jika sesi masih valid ketika aplikasi dibuka kembali, pengguna tidak perlu login berulang kali.
+
+## **5. Blueprint 09B — Sign Up**
+
+Form registrasi harus cukup sederhana agar pengguna tidak merasa sedang mengisi formulir panjang.
+
+# **Begin Your Journey**
+
+Create your Scholar identity.
+
+Display Name
+
+How should we call you?
+
+Email Address
+
+you\@example.com
+
+Password
+
+Create a password
+
+Confirm Password
+
+Enter your password again
+
+Create My Account
+
+Already a Scholar? Log in
+
+### **Aturan registrasi**
+
+- **Display Name:** wajib diisi, dengan panjang dan karakter yang dibatasi secara wajar.
+- **Email:** wajib dan harus memiliki format yang valid.
+- **Password:** wajib dan harus memenuhi kebijakan minimum keamanan yang ditentukan saat implementasi.
+- **Confirm Password:** harus cocok dengan password.
+- Email yang sudah terdaftar harus menghasilkan pesan yang jelas.
+- Tombol submit menampilkan loading selama proses berjalan.
+- Form tidak boleh membuat akun baru jika validasi gagal.
+
+Setelah pendaftaran berhasil, aplikasi membuat profil pengguna dan mengarahkan pengguna menuju pengalaman awal The Margin.
+
+**Catatan penting:** Firebase Authentication menangani kredensial. Display name dan data profil lainnya disimpan pada dokumen profil di Firestore, bukan sebagai pengganti autentikasi.
+
+## **6. Blueprint 09C — Forgot Password**
+
+Alurnya dibuat singkat:
+
+1. Pengguna memilih **Forgot password?**
+2. Halaman meminta alamat email.
+3. Pengguna memilih **Send Reset Link**.
+4. Firebase mengirim email reset jika sesuai dengan konfigurasi proyek.
+5. Aplikasi menampilkan konfirmasi bahwa instruksi reset telah diminta.
+
+Pesan konfirmasi sebaiknya tidak mengungkap apakah suatu alamat email terdaftar. Ini membantu mengurangi risiko penyalahgunaan untuk memeriksa keberadaan akun.
+
+Tautan reset harus menggunakan konfigurasi domain yang benar dan membawa pengguna ke alur pemulihan yang valid.
+
+## **7. Blueprint 09D — First-Time Experience**
+
+Setelah berhasil mendaftar, pengguna tidak seharusnya langsung dilempar ke dashboard kosong.
+
+Alur yang direkomendasikan:
+
+**Create Account**
+
+Firebase Authentication
+
+**Create Scholar Profile**
+
+Display name, UID, timestamps
+
+**Welcome to The Margin**
+
+Pengenalan singkat dunia dan cara menjelajah
+
+[独自開発のAIを活用したストーリー制作サービス 「NovelShaft(ノベルシャフト)」をリリース　 小説執筆やストーリー構築の工程が簡単に | NEWSCAST](https://images.openai.com/static-rsc-4/HTBe3AoxedqKPqgqnp3CP61ilMvJ7x8UijUYABnqJ_ws6_6fA9c-54L-pNWweno3iOIYNk-cXW1dxXnolL8XJUNRaLmc7RyQqGn760jZXUknTTTVTFA5KnHwbPVCt9tX6Yyvvs-YrlBE2AS-weNLctwLBV-NSLgMznau78U6WBg?purpose=inline)
+
+[newscast.jp](https://newscast.jp/smart/news/3819410?utm_source=chatgpt.com)
+
+**Grand Archive**
+
+Pengguna mulai menjelajah empat buku utama.
+
+Tutorial awal sebaiknya bisa dilewati. Status tutorial selesai atau dilewati disimpan supaya pengguna tidak perlu mengulanginya setiap kali login.
+
+Untuk Google Sign-In, aplikasi harus menangani dua kondisi: akun baru dan akun yang sudah pernah dibuat. Jika proses autentikasi gagal setelah akun berhasil dibuat, aplikasi juga perlu menangani kemungkinan profil belum selesai dibuat tanpa menciptakan profil duplikat.
+
+## **8. Blueprint 09E — Authentication States**
+
+Halaman autentikasi bukan hanya tampilan normal. Semua kondisi berikut perlu dirancang sebelum coding.
+
+| Kondisi                       | Respons UI                                                    |
+| ----------------------------- | ------------------------------------------------------------- |
+| Form kosong                   | Tampilkan validasi saat submit                                |
+| Email tidak valid             | Tampilkan pesan di dekat input                                |
+| Password salah                | Tampilkan pesan error yang aman dan jelas                     |
+| Akun belum tersedia           | Beri petunjuk untuk mendaftar tanpa membocorkan data sensitif |
+| Sedang login                  | Tombol loading dan cegah submit berulang                      |
+| Internet bermasalah           | Tampilkan pesan koneksi dan opsi mencoba lagi                 |
+| Google Sign-In dibatalkan     | Kembali ke form tanpa menganggapnya sebagai kegagalan fatal   |
+| Login berhasil                | Arahkan ke Grand Archive                                      |
+| Sesi kedaluwarsa atau dicabut | Tangani autentikasi ulang sesuai kebutuhan                    |
+| Reset password diminta        | Tampilkan konfirmasi generik                                  |
+
+Pesan error tidak boleh menampilkan stack trace, token, konfigurasi internal, atau informasi sensitif lainnya.
+
+## **9. Blueprint 09F — Hubungan dengan Profile dan Settings**
+
+Login harus terintegrasi dengan dua bagian UI/UX yang sudah dibuat sebelumnya.
+
+**Profile — Scholar Identity**
+
+Menampilkan display name, avatar, email, perjalanan belajar, koleksi, dan badge. Edit profil memperbarui data pengguna yang sesuai di Firestore.
+
+**Settings — Account & Security**
+
+Menyediakan pengelolaan akun, logout, pengaturan tampilan, preferensi belajar, dan data/sinkronisasi sesuai blueprint Settings.
+
+Ketentuan tambahan:
+
+- Logout harus benar-benar memanggil Firebase sign-out.
+- Mengubah email atau password mengikuti proses verifikasi dan autentikasi ulang yang sesuai.
+- Penghapusan akun harus melalui konfirmasi eksplisit dan prosedur penghapusan data yang telah ditentukan.
+- UI tidak boleh menganggap pengguna sudah login hanya karena nama profil tersimpan secara lokal.
+
+## **10. Blueprint 09G — Security & Technical Requirements**
+
+| Komponen       | Ketentuan                                                                 |
+| -------------- | ------------------------------------------------------------------------- |
+| Authentication | Firebase Authentication                                                   |
+| Metode login   | Email/password dan Google                                                 |
+| Profil         | Firestore, satu dokumen per UID                                           |
+| Session        | Dikelola oleh SDK Firebase                                                |
+| Password       | Tidak disimpan di Firestore                                               |
+| Data privat    | Diakses berdasarkan UID pengguna yang terautentikasi                      |
+| Security Rules | Validasi identitas dan izin baca/tulis pada server                        |
+| Environment    | Konfigurasi proyek melalui environment yang sesuai                        |
+| Domain         | Domain produksi dan domain pengujian harus dikonfigurasi sesuai kebutuhan |
+
+Firebase Web API key bukan pengganti aturan keamanan. Perlindungan data bergantung pada Security Rules, konfigurasi Authentication, validasi data, serta pembatasan akses yang tepat.
+
+Untuk aplikasi yang dibangun sebagai PWA dengan HTML/CSS/JS, seluruh alur autentikasi perlu dirancang agar kompatibel dengan browser dan perangkat mobile. Metode Google Sign-In harus dipilih berdasarkan lingkungan deployment, terutama karena alur popup dan redirect dapat berperilaku berbeda di browser mobile.
+
+## **11. Checklist sebelum Blueprint 09 dianggap final**
+
+### **Implementation readiness**
+
+0/8
+
+Login email dan password
+
+Validasi, loading, error, sukses
+
+Registrasi akun
+
+Display name, email, password, konfirmasi
+
+Google Sign-In
+
+Akun baru dan akun lama
+
+Forgot password
+
+Pengiriman email reset dan konfirmasi
+
+Session persistence
+
+Membuka kembali aplikasi tanpa login berulang
+
+First-time onboarding
+
+Profil Scholar dan pengenalan awal
+
+Integrasi Profile & Settings
+
+Edit profil, logout, keamanan akun
+
+Security & edge cases
+
+UID, Security Rules, kegagalan jaringan
+
+Salin checklist
+
+Checklist tersebut merupakan alat pemantauan, bukan bukti bahwa fitur sudah diimplementasikan atau diuji.
+
+## **Hasil Blueprint 09**
+
+Blueprint ini menetapkan cakupan halaman Login, Sign Up, Forgot Password, first-time experience, session, serta integrasi dengan Profile dan Settings.
+
+**Belum ada coding atau konfigurasi Firebase baru yang dilakukan pada tahap ini.** Detail implementasi akan diturunkan ke blueprint teknis agar tidak terjadi ketidaksesuaian antara desain dan kode.
+
+Berikutnya kita lanjut ke **BLUEPRINT 10 — Firebase & Struktur Data**. Di sana kita tetapkan struktur koleksi Firestore, dokumen profil Scholar, penyimpanan progres empat buku, hasil latihan, koleksi badge, aturan akses pengguna, dan bagaimana semua data tersebut tersambung ke UI The Margin.
+
+Oke, lanjut ke **BLUEPRINT 10 — Firebase & Struktur Data** untuk CONNEXT: The Margin. 🔥
+
+Di tahap ini, kita menetapkan bagaimana akun pengguna, profil Scholar, progres belajar, hasil latihan, dan koleksi disimpan supaya nanti seluruh UI/UX terhubung ke data yang benar.
+
+Prinsip utamanya: **setiap pengguna memiliki data sendiri, progres tersimpan lintas sesi, dan akses data dilindungi oleh Firebase Security Rules.**
+
+# **10.1 — Arsitektur Firebase**
+
+**The Margin PWA**
+
+AI Studio → GitHub → Vercel
+
+Firebase Web SDK
+
+**Firebase Authentication**
+
+Identitas akun, login, registrasi, session.
+
+**Cloud Firestore**
+
+Profil, progres, latihan, jurnal, koleksi.
+
+**Firestore Security Rules**
+
+Memastikan pengguna hanya dapat membaca dan mengubah dokumen yang diizinkan. Validasi dilakukan oleh Firebase, bukan hanya oleh UI.
+
+### **Pembagian tanggung jawab**
+
+| Layanan                 | Tugas                                        |
+| ----------------------- | -------------------------------------------- |
+| Firebase Authentication | Mengelola identitas dan kredensial pengguna  |
+| Cloud Firestore         | Menyimpan data profil dan aktivitas          |
+| Firebase Security Rules | Membatasi akses baca dan tulis               |
+| Vercel                  | Menyajikan aplikasi web yang sudah di-deploy |
+| GitHub                  | Menyimpan source code dan riwayat perubahan  |
+
+Vercel tidak menggantikan Firebase. Ketika aplikasi diperbarui melalui AI Studio dan GitHub, perubahan kode perlu di-deploy agar versi produksi berubah. Data pengguna di Firestore tetap tersimpan selama proyek dan datanya tidak dihapus.
+
+# **10.2 — Struktur koleksi Firestore**
+
+Kita menggunakan pola **data per pengguna**, dengan UID Firebase sebagai identitas utama. Ini lebih sederhana untuk tahap awal daripada membuat sistem database yang terlalu kompleks.
+
+**users/{uid}**
+
+Dokumen profil utama. Satu pengguna memiliki satu dokumen berdasarkan UID Authentication.
+
+progress
+
+Progres empat buku dan aktivitas belajar
+
+challengeAttempts
+
+Riwayat pengerjaan Writer’s Challenge
+
+journalEntries
+
+Catatan dan refleksi Scholar’s Journal
+
+collections
+
+Item atau karya yang disimpan
+
+achievements
+
+Badge dan pencapaian pengguna
+
+Nama di atas merupakan rancangan awal. Koleksi yang menjadi subcollection berada di bawah dokumen `users/{uid}`. Artinya, path lengkapnya berbentuk `users/{uid}/progress/{documentId}` dan seterusnya.
+
+## **10.3 — Dokumen profil Scholar**
+
+Dokumen: `users/{uid}`
+
+| Field                 | Tipe        | Fungsi                                      |
+| --------------------- | ----------- | ------------------------------------------- |
+| `displayName`         | String      | Nama yang ditampilkan                       |
+| `email`               | String      | Email profil, disinkronkan sesuai kebutuhan |
+| `photoURL`            | String/null | URL avatar                                  |
+| `createdAt`           | Timestamp   | Waktu akun dibuat                           |
+| `updatedAt`           | Timestamp   | Perubahan profil terakhir                   |
+| `onboardingCompleted` | Boolean     | Status tutorial awal                        |
+| `preferences`         | Map         | Tema dan preferensi pengguna                |
+| `schemaVersion`       | Number      | Versi skema data                            |
+
+UID dokumen adalah identitas yang menjadi acuan, bukan email atau display name. Email dapat berubah, sedangkan UID tetap menjadi pengenal akun.
+
+Password **tidak boleh disimpan** dalam dokumen ini. Pengelolaan password dilakukan oleh Firebase Authentication.
+
+## **10.4 — Struktur progres empat buku**
+
+Empat buku utama tetap menggunakan identitas fitur yang konsisten dengan blueprint UI/UX:
+
+[Dark Academia  – Weekend Wanderlust Soap Co](https://images.openai.com/static-rsc-4/OYJvTW0z3FomliwswI6685H2SPo6eNgDau4wJQmjlzqWlxnWY1I_Lr5VCFdooKX-Le1iOAtwqJR8nuzUedLeYH7LvlEbKs2Nhw7Y6c0hPgvtesMJNLohkUpLEt5ZpS-P7JE60tGxB2WT84emPGxe6u8A5D6H5IbbTYrhdc598OU?purpose=inline)
+
+**The Foundations**
+
+Materi dasar, modul yang selesai, dan progres belajar.
+
+bookId: `foundations`
+
+[Gems of Literature Elegant, Rare and Suggestive Victorian 19th Century – The Vintage Bookworm UK](https://images.openai.com/static-rsc-4/GDOzhMNdQ4YMwmgAC87w5q2PpUBflS4IJFzpHueKn0wGrVKr13-01Pfj8oaC0krnsTgxlyAPZuF92V4e1KrD3klT7TSZVuaZA8xXSvd0SS3fVXJtGfgCew3ijgo2hduo2Vz3rGmrpdiufgsT5XJQWUlCjtbmXhyMuEqMCEfstPc?purpose=inline)
+
+**The Art of Connection**
+
+Modul komunikasi dan aktivitas interaktif yang diselesaikan.
+
+bookId: `connection`
+
+[Vintage Victorian Botanical Fern Notebook, Dark Academia Journal Gift for Writers & Nature Lovers - Etsy](https://images.openai.com/static-rsc-4/BoH6kOqWTz62pJvT3-A_RB48IVqCRBugCMNqMs_pIEbjUUE2NGUDUlohxxXfMLRkNM5yjgJPCxc_aa-zE62hxmoJ5-QKPss9ID6YYvKkSe4tDmtWM2VFi2YQDRETm9gYEA7f6Apc5_CwxcsbXqlVXdtNe8MJU5RkiAx03oug-fU?purpose=inline)
+
+**The Writer’s Challenge**
+
+Percobaan latihan, status pengerjaan, dan hasil yang relevan.
+
+bookId: `writers-challenge`
+
+[Fiction.live](https://images.openai.com/static-rsc-4/ovXJM_sLNE2Ib3VQHMYhdAATVKMJIYo6cm0dZ_yl41YA_t18Eo9pc40CiMO74AjQsBZ2nB2RPpJk0rNhq6OmoZSAE4TBIskcAP5h8XJZOsdpI3dFsBdECZ5H_SXDI978k41lCbDweQ4i-0zfJnFZdopW5rkPUV5d_ZwW1Zu5WmU?purpose=inline)
+
+**Scholar’s Journal**
+
+Catatan pribadi, refleksi, dan tanggal pembaruan.
+
+bookId: `scholars-journal`
+
+Setiap dokumen progres dapat menggunakan struktur dasar berikut:
+
+```
+{
+  bookId: "foundations",
+  completedModuleIds: [],
+  lastModuleId: null,
+  status: "not_started",
+  updatedAt: serverTimestamp()
+}
+```
+
+Nilai `bookId` di atas hanya contoh untuk satu dokumen. Setiap buku memiliki dokumen progres tersendiri. Daftar modul dan validasi ID modul harus mengacu pada katalog konten aplikasi, bukan dibuat bebas oleh pengguna.
+
+**Penting:** persentase progres sebaiknya dihitung dari jumlah modul yang benar-benar selesai dibandingkan jumlah modul yang tersedia. Jangan menyimpan angka progres yang dapat diedit sembarangan lalu memperlakukannya sebagai bukti penyelesaian.
+
+# **10.5 — Struktur data untuk fitur lainnya**
+
+### **A. Writer’s Challenge**
+
+Path: `users/{uid}/challengeAttempts/{attemptId}`
+
+| Field         | Tipe      | Fungsi                                 |
+| ------------- | --------- | -------------------------------------- |
+| `challengeId` | String    | Identitas soal atau tantangan          |
+| `response`    | String    | Jawaban atau tulisan pengguna          |
+| `status`      | String    | `draft`, `submitted`, atau `completed` |
+| `createdAt`   | Timestamp | Waktu percobaan dibuat                 |
+| `updatedAt`   | Timestamp | Pembaruan terakhir                     |
+
+Riwayat pengerjaan disimpan terpisah agar satu tantangan bisa memiliki beberapa percobaan. Jika ada penilaian otomatis atau skor, aturan perhitungan dan validasinya perlu ditentukan tersendiri; jangan mempercayai skor yang dikirim langsung oleh client.
+
+### **B. Scholar’s Journal**
+
+Path: `users/{uid}/journalEntries/{entryId}`
+
+| Field        | Tipe      | Fungsi           |
+| ------------ | --------- | ---------------- |
+| `title`      | String    | Judul catatan    |
+| `content`    | String    | Isi refleksi     |
+| `createdAt`  | Timestamp | Waktu dibuat     |
+| `updatedAt`  | Timestamp | Waktu diperbarui |
+| `isArchived` | Boolean   | Status arsip     |
+
+Jurnal bersifat privat. Secara default, hanya pemilik akun yang boleh membaca, membuat, mengubah, atau menghapus catatannya.
+
+### **C. Collections**
+
+Path: `users/{uid}/collections/{itemId}`
+
+Menyimpan referensi item yang disimpan pengguna, misalnya artikel, modul, atau karya. Gunakan `itemType` dan `itemId` untuk menunjuk ke konten yang sebenarnya, sehingga isi konten tidak perlu diduplikasi pada setiap pengguna.
+
+### **D. Achievements**
+
+Path: `users/{uid}/achievements/{achievementId}`
+
+Menyimpan ID badge, waktu diperoleh, dan metadata pencapaian yang diperlukan.
+
+Jika badge memberikan hak istimewa atau menunjukkan pencapaian resmi, pemberiannya harus divalidasi oleh lingkungan tepercaya, bukan hanya oleh kode frontend.
+
+# **10.6 — Katalog konten dan data pengguna harus terpisah**
+
+Tidak semua data perlu disimpan per akun. Materi buku yang sama seharusnya tidak disalin ke database setiap kali seseorang mendaftar.
+
+**Katalog konten bersama**
+
+Materi, daftar modul, deskripsi tantangan, ID badge, dan metadata buku. Konten publik yang statis bisa disimpan sebagai data aplikasi atau koleksi bersama yang hanya bisa dibaca sesuai aturan.
+
+**Data privat pengguna**
+
+Progres, jawaban, jurnal, koleksi, dan preferensi. Data ini harus dipisahkan berdasarkan UID serta dibatasi melalui Security Rules.
+
+Dengan pemisahan ini, memperbarui materi tidak perlu mengubah data progres setiap pengguna.
+
+# **10.7 — Firebase Security Rules**
+
+Ini bagian yang sangat penting. Menyembunyikan tombol atau halaman di frontend **tidak cukup untuk melindungi database**.
+
+Aturan di bawah adalah contoh awal untuk struktur `users/{uid}`. Aturan ini membatasi akses profil berdasarkan UID, tetapi belum menjadi aturan final untuk semua subcollection CONNEXT.
+
+```
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner(uid) {
+      return request.auth != null
+        && request.auth.uid == uid;
+    }
+
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+
+      allow create: if isOwner(uid)
+        && request.resource.data.keys().hasOnly([
+          'displayName',
+          'email',
+          'photoURL',
+          'createdAt',
+          'updatedAt',
+          'onboardingCompleted',
+          'preferences',
+          'schemaVersion'
+        ]);
+
+      allow update: if isOwner(uid)
+        && request.resource.data.diff(
+          resource.data
+        ).affectedKeys().hasOnly([
+          'displayName',
+          'photoURL',
+          'updatedAt',
+          'onboardingCompleted',
+          'preferences',
+          'schemaVersion'
+        ]);
+
+      allow delete: if false;
+    }
+  }
+}
+```
+
+Aturan ini masih berupa fondasi. Sebelum digunakan di produksi, perlu ditambahkan validasi tipe dan panjang field, pembatasan nilai yang boleh diubah, validasi timestamp dan versi skema, serta aturan terpisah untuk setiap subcollection. Field `email` juga perlu disinkronkan dengan sumber identitas yang tepercaya; jangan menganggap email dalam dokumen profil sebagai bukti identitas.
+
+Subcollection tidak otomatis terlindungi hanya karena berada di dalam `users/{uid}`. Masing-masing memerlukan aturan eksplisit. Jangan menerapkan izin tulis global yang membuka seluruh database untuk pengguna yang sudah login.
+
+## **10.8 — Siklus penyimpanan data**
+
+**Pengguna melakukan aktivitas**
+
+Menyelesaikan modul, menulis jurnal, atau mengerjakan tantangan
+
+**Validasi di aplikasi**
+
+Periksa input dan perubahan yang diizinkan
+
+**Cloud Firestore**
+
+Kirim perubahan ke dokumen yang sesuai
+
+**Security Rules memeriksa akses**
+
+Permintaan ditolak jika tidak memenuhi aturan
+
+**UI diperbarui**
+
+Status tersimpan atau pesan gagal ditampilkan
+
+Jangan tampilkan pesan “tersimpan” sebelum operasi berhasil dikonfirmasi sesuai mekanisme yang dipakai. Jika offline, UI boleh menampilkan status tertunda apabila mekanisme cache dan sinkronisasi memang sudah dikonfigurasi.
+
+# **10.9 — Sinkronisasi, offline, dan performa**
+
+Karena The Margin merupakan PWA, kita perlu membedakan tiga kondisi penyimpanan:
+
+- **Online:** data berhasil disimpan ke Firestore dan dapat disinkronkan lintas perangkat.
+- **Offline:** aplikasi dapat menampilkan data cache yang tersedia, tetapi perubahan belum tentu tersinkronisasi.
+- **Gagal menyimpan:** pengguna menerima pesan yang jelas dan dapat mencoba kembali.
+
+Firestore mendukung persistence offline pada platform yang kompatibel, tetapi konfigurasi cache web harus dipilih secara hati-hati. Cache persisten pada perangkat bersama dapat menimbulkan risiko privasi. Jangan menganggap semua data otomatis tersedia offline atau bahwa perubahan offline selalu langsung tersimpan di server.
+
+Untuk menjaga performa:
+
+- Gunakan pagination untuk daftar jurnal atau riwayat latihan yang panjang.
+- Hindari membaca seluruh dokumen pengguna setiap kali halaman dibuka.
+- Gunakan listener realtime hanya jika fitur benar-benar membutuhkannya.
+- Tambahkan indeks Firestore sesuai query yang digunakan.
+- Gunakan server timestamp untuk waktu pembuatan dan pembaruan.
+- Hindari menyimpan salinan data yang sama pada banyak lokasi tanpa kebutuhan yang jelas.
+
+# **10.10 — Keputusan arsitektur yang ditetapkan**
+
+**Authentication**
+
+Firebase Authentication sebagai sistem identitas utama.
+
+**Database**
+
+Cloud Firestore sebagai database utama profil dan progres.
+
+**Identitas pengguna**
+
+UID Firebase menjadi kunci dokumen profil.
+
+**Isolasi data**
+
+Data privat dipisahkan per pengguna.
+
+**Empat buku**
+
+Katalog konten terpisah dari progres pengguna.
+
+**Keamanan**
+
+Security Rules spesifik untuk setiap koleksi dan jenis operasi.
+
+**Deployment**
+
+Vercel untuk aplikasi web; Firebase untuk autentikasi dan database.
+
+## **Checklist kesiapan Blueprint 10**
+
+### **Database readiness**
+
+0/9
+
+Struktur profil users/{uid}
+
+Struktur progres empat buku
+
+Struktur Writer’s Challenge
+
+Struktur Scholar’s Journal
+
+Struktur Collections dan Achievements
+
+Aturan akses privat per UID
+
+Validasi data dan penanganan error
+
+Rencana sinkronisasi dan offline
+
+Rencana indeks dan pengujian keamanan
+
+Checklist desain, bukan status konfigurasi Firebase yang sudah diterapkan.
+
+## **Berikutnya: BLUEPRINT 11 — Overall User Flow**
+
+Setelah struktur autentikasi dan database ditentukan, kita petakan perjalanan pengguna secara menyeluruh agar tidak ada halaman yang terputus.
+
+Blueprint 11 akan mencakup:
+
+1. Pengguna baru → Sign Up → pembuatan profil → onboarding.
+2. Pengguna lama → Login → kembali ke progres terakhir.
+3. Grand Archive → empat buku utama → aktivitas masing-masing.
+4. Menyelesaikan modul → menyimpan progres → memperbarui Profile.
+5. Menulis jurnal, mengerjakan tantangan, dan memperoleh pencapaian.
+6. Navigasi Settings, logout, sesi kedaluwarsa, serta penanganan error.
+7. Diagram alur normal dan kondisi alternatif sebelum implementasi.
+
+**Catatan status:** Blueprint 10 sudah menetapkan rancangan awal arsitektur dan struktur data. Koleksi, field, dan contoh Security Rules masih harus diselaraskan dengan source code CONNEXT yang sebenarnya sebelum diterapkan ke Firebase.
